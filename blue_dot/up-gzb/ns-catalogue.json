@@ -34,6 +34,21 @@
       "channels": [
         {
           "channel": "email",
+          "template_key": "guardian.action"
+        },
+        {
+          "channel": "sms",
+          "template_key": "login_otp"
+        }
+      ],
+      "domain": null,
+      "event_type": "guardian.otp.action_accept",
+      "mode": "first_available"
+    },
+    {
+      "channels": [
+        {
+          "channel": "email",
           "template_key": "guardian.action_bulk"
         },
         {
@@ -43,6 +58,21 @@
       ],
       "domain": null,
       "event_type": "guardian.otp.action_bulk",
+      "mode": "first_available"
+    },
+    {
+      "channels": [
+        {
+          "channel": "email",
+          "template_key": "guardian.action"
+        },
+        {
+          "channel": "sms",
+          "template_key": "login_otp"
+        }
+      ],
+      "domain": null,
+      "event_type": "guardian.otp.action_initiate",
       "mode": "first_available"
     },
     {
@@ -1504,6 +1534,91 @@
           "name": "siteUrl",
           "required": true,
           "type": "url"
+        }
+      ]
+    },
+    {
+      "approval_ref": "DLT 1777179601735910001 (Rojgar2)",
+      "body_text": "{{message}} is the OTP to verify your phone number on Rojgar Mitra https://rojgarmitra.org.in. Please do not share this with anyone. This is valid for 5 mins. – ROJMRT",
+      "channel": "sms",
+      "provider": "muzztech",
+      "provider_template_id": "1777179601735910001",
+      "sender_id": "ROJMRT",
+      "template_key": "aggregator_signin_otp",
+      "variables": [
+        {
+          "name": "message",
+          "required": true,
+          "sensitive": true,
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "approval_ref": "DLT 1777179601739203418 (rojgar)",
+      "body_text": "{{message}} is the OTP to verify your phone number on Rojgar Mitra https://rojgarmitra.org.in . Do not share with anyone. Valid for 5 mins. Read the Terms of Use and Privacy Policy on the app carefully. – ROJMRT",
+      "channel": "sms",
+      "provider": "muzztech",
+      "provider_template_id": "1777179601739203418",
+      "sender_id": "ROJMRT",
+      "template_key": "aggregator_signup_otp",
+      "variables": [
+        {
+          "name": "message",
+          "required": true,
+          "sensitive": true,
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "approval_ref": "DLT 1777179601735910001 (Rojgar2)",
+      "body_text": "{{message}} is the OTP to verify your phone number on Rojgar Mitra https://rojgarmitra.org.in. Please do not share this with anyone. This is valid for 5 mins. – ROJMRT",
+      "channel": "sms",
+      "provider": "muzztech",
+      "provider_template_id": "1777179601735910001",
+      "sender_id": "ROJMRT",
+      "template_key": "login_otp",
+      "variables": [
+        {
+          "name": "message",
+          "required": true,
+          "sensitive": true,
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "approval_ref": "DLT 1777179601735910001 (Rojgar2)",
+      "body_text": "{{message}} is the OTP to verify your phone number on Rojgar Mitra https://rojgarmitra.org.in. Please do not share this with anyone. This is valid for 5 mins. – ROJMRT",
+      "channel": "sms",
+      "provider": "muzztech",
+      "provider_template_id": "1777179601735910001",
+      "sender_id": "ROJMRT",
+      "template_key": "signals_signin_otp",
+      "variables": [
+        {
+          "name": "message",
+          "required": true,
+          "sensitive": true,
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "approval_ref": "DLT 1777179601739203418 (rojgar)",
+      "body_text": "{{message}} is the OTP to verify your phone number on Rojgar Mitra https://rojgarmitra.org.in . Do not share with anyone. Valid for 5 mins. Read the Terms of Use and Privacy Policy on the app carefully. – ROJMRT",
+      "channel": "sms",
+      "provider": "muzztech",
+      "provider_template_id": "1777179601739203418",
+      "sender_id": "ROJMRT",
+      "template_key": "signals_signup_otp",
+      "variables": [
+        {
+          "name": "message",
+          "required": true,
+          "sensitive": true,
+          "type": "string"
         }
       ]
     },
