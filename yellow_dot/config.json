@@ -1,0 +1,14 @@
+{
+  "domains": {
+    "student": {
+      "verification": {
+        "enabled": false
+      }
+    },
+    "individual_tutor_weera_counsellor": {
+      "verification": {
+        "enabled": false
+      }
+    }
+  }
+}
