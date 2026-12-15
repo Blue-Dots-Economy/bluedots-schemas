@@ -34,6 +34,21 @@
       "channels": [
         {
           "channel": "email",
+          "template_key": "guardian.action"
+        },
+        {
+          "channel": "sms",
+          "template_key": "login_otp"
+        }
+      ],
+      "domain": null,
+      "event_type": "guardian.otp.action_accept",
+      "mode": "first_available"
+    },
+    {
+      "channels": [
+        {
+          "channel": "email",
           "template_key": "guardian.action_bulk"
         },
         {
@@ -43,6 +58,21 @@
       ],
       "domain": null,
       "event_type": "guardian.otp.action_bulk",
+      "mode": "first_available"
+    },
+    {
+      "channels": [
+        {
+          "channel": "email",
+          "template_key": "guardian.action"
+        },
+        {
+          "channel": "sms",
+          "template_key": "login_otp"
+        }
+      ],
+      "domain": null,
+      "event_type": "guardian.otp.action_initiate",
       "mode": "first_available"
     },
     {
