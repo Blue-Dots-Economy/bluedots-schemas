@@ -1,6 +1,6 @@
 {
   "display_name": "Blue Dot",
-  "description": "Jobs and hiring network.",
+  "description": "Jobs and hiring network. Variant for the exchange schema-transformation test (R1.9): provider job posting 2.0.",
   "schema_standard": "https://json-schema.org/draft/2020-12/schema",
   "pause_enabled": true,
   "domains": [
@@ -968,10 +968,10 @@
         }
       ],
       "item_schemas": {
-        "job_posting_1.0": {
+        "job_posting_2.0": {
           "$schema": "https://json-schema.org/draft/2020-12/schema",
-          "title": "Job Posting 1.0",
-          "display_name_field": "jobProviderName",
+          "title": "Job Posting 2.0",
+          "display_name_field": "employerName",
           "type": "object",
           "additionalProperties": false,
           "x-form-layout": {
@@ -979,20 +979,20 @@
               {
                 "title": "Job Details",
                 "fields": [
-                  "jobProviderName",
-                  "jobProviderLocation",
-                  "role",
+                  "employerName",
+                  "workLocation",
+                  "jobRole",
                   "title",
-                  "positions",
-                  "natureOfJob"
+                  "numberOfOpenings",
+                  "employmentType"
                 ]
               },
               {
                 "title": "Hiring Contact",
                 "fields": [
-                  "hiringManagerName",
-                  "hiringManagerPhoneNumber",
-                  "hiringManagerEmail"
+                  "contactPersonName",
+                  "contactPhone",
+                  "contactEmail"
                 ]
               },
               {
@@ -1000,8 +1000,6 @@
                 "fields": [
                   "stipendMin",
                   "stipendMax",
-                  "salaryMin",
-                  "salaryMax",
                   "taskRateMin",
                   "taskRateMax"
                 ]
@@ -1031,19 +1029,16 @@
                   "genderPreference",
                   "exServicemanPreferred",
                   "pwdCandidateWelcome",
-                  "isGovernmentJob",
                   "category"
                 ]
               }
             ],
             "twoColumn": [
-              "hiringManagerPhoneNumber",
-              "hiringManagerEmail",
-              "positions",
+              "contactPhone",
+              "contactEmail",
+              "numberOfOpenings",
               "stipendMin",
               "stipendMax",
-              "salaryMin",
-              "salaryMax",
               "taskRateMin",
               "taskRateMax",
               "minExperienceYears",
@@ -1051,68 +1046,68 @@
             ]
           },
           "required": [
-            "jobProviderName",
-            "role",
-            "jobProviderLocation",
-            "hiringManagerName",
-            "hiringManagerPhoneNumber",
-            "positions",
-            "natureOfJob"
+            "employerName",
+            "jobRole",
+            "workLocation",
+            "contactPersonName",
+            "contactPhone",
+            "numberOfOpenings",
+            "employmentType"
           ],
           "properties": {
-            "jobProviderName": {
+            "employerName": {
               "type": "string",
               "title": "Company Name",
               "minLength": 1,
               "vectorize": true
             },
-            "jobProviderLocation": {
+            "workLocation": {
               "type": "string",
               "title": "Job Location",
               "location": "primary",
               "private": true
             },
-            "hiringManagerName": {
+            "contactPersonName": {
               "type": "string",
               "title": "Hiring Manager Name",
               "minLength": 1,
               "private": true
             },
-            "hiringManagerPhoneNumber": {
+            "contactPhone": {
               "type": "string",
               "title": "Hiring Manager Mobile Number",
               "private": true
             },
-            "hiringManagerEmail": {
+            "contactEmail": {
               "type": "string",
               "title": "Hiring Manager Email",
               "private": true
             },
-            "role": {
+            "jobRole": {
               "type": "string",
               "title": "Role",
               "minLength": 1,
               "vectorize": true,
               "vector_weight": 2
             },
-            "positions": {
+            "numberOfOpenings": {
               "type": "integer",
               "title": "Open Positions",
               "minimum": 1
             },
-            "natureOfJob": {
+            "employmentType": {
               "vectorize": true,
               "type": "string",
-              "title": "Nature of Job",
+              "title": "Employment Type",
               "enum": [
-                "Full-time",
-                "Part-time",
-                "Contract",
-                "Internship",
-                "Freelance",
-                "Apprenticeship",
-                "Flexible",
-                "Not Available"
+                "FULL_TIME",
+                "PART_TIME",
+                "CONTRACT",
+                "INTERNSHIP",
+                "FREELANCE",
+                "APPRENTICESHIP",
+                "FLEXIBLE",
+                "NOT_AVAILABLE"
               ],
               "filterable": true
             },
@@ -1124,52 +1119,6 @@
             "stipendMax": {
               "type": "number",
               "title": "Monthly In-hand Stipend (INR) max",
-              "minimum": 0
-            },
-            "salaryMin": {
-              "type": "number",
-              "title": "Annual Salary (INR) min",
-              "minimum": 0,
-              "filterable": true,
-              "x-range-filter": {
-                "title": "Salary Ranges",
-                "max_field": "salaryMax",
-                "buckets": [
-                  {
-                    "label": "0-3 LPA",
-                    "min": 0,
-                    "max": 300000
-                  },
-                  {
-                    "label": "3-6 LPA",
-                    "min": 300000,
-                    "max": 600000
-                  },
-                  {
-                    "label": "6-10 LPA",
-                    "min": 600000,
-                    "max": 1000000
-                  },
-                  {
-                    "label": "10-15 LPA",
-                    "min": 1000000,
-                    "max": 1500000
-                  },
-                  {
-                    "label": "15-25 LPA",
-                    "min": 1500000,
-                    "max": 2500000
-                  },
-                  {
-                    "label": "25+ LPA",
-                    "min": 2500000
-                  }
-                ]
-              }
-            },
-            "salaryMax": {
-              "type": "number",
-              "title": "Annual Salary (INR) max",
               "minimum": 0
             },
             "taskRateMin": {
@@ -1569,7 +1518,7 @@
                 ]
               }
             },
-            "ncsJobId": {
+            "externalJobId": {
               "type": "string",
               "title": "NCS Job ID",
               "description": "Original NCS job post ID for reference"
@@ -1621,12 +1570,6 @@
               "description": "Whether the job welcomes PWD / differently abled candidates (from NCS pwd_candidate_welcome column)",
               "filterable": true
             },
-            "isGovernmentJob": {
-              "type": "boolean",
-              "title": "Government Job",
-              "description": "Whether this is a government/PSU job (from NCS is_government_job column)",
-              "filterable": false
-            },
             "category": {
               "type": "string",
               "title": "Reservation Category",
@@ -1643,6 +1586,39 @@
                 "MNC",
                 "Any"
               ]
+            },
+            "salary": {
+              "type": "object",
+              "title": "Annual Salary (INR)",
+              "properties": {
+                "min": {
+                  "type": "number",
+                  "title": "Minimum",
+                  "minimum": 0
+                },
+                "max": {
+                  "type": "number",
+                  "title": "Maximum",
+                  "minimum": 0
+                },
+                "currency": {
+                  "type": "string",
+                  "title": "Currency",
+                  "enum": [
+                    "INR"
+                  ],
+                  "default": "INR"
+                }
+              }
+            },
+            "sector": {
+              "type": "string",
+              "title": "Sector",
+              "enum": [
+                "GOVERNMENT",
+                "PRIVATE"
+              ],
+              "filterable": true
             }
           }
         }
@@ -1658,16 +1634,15 @@
         "body": "Seekers can see and apply to your postings only once your profile is live. Add the details below to reach candidates."
       },
       "card": {
-        "title_field": "jobProviderName",
-        "avatar_from": "jobProviderName",
+        "title_field": "employerName",
+        "avatar_from": "employerName",
         "default_fields": [
-          "role",
-          "jobProviderLocation",
-          "natureOfJob",
-          "positions",
-          "ncsJobId",
+          "jobRole",
+          "workLocation",
+          "employmentType",
+          "numberOfOpenings",
+          "externalJobId",
           "genderPreference",
-          "isGovernmentJob",
           "exServicemanPreferred",
           "pwdCandidateWelcome",
           "category",
@@ -1675,9 +1650,9 @@
         ]
       },
       "contact_fields": {
-        "name": "jobProviderName",
-        "phone": "hiringManagerPhoneNumber",
-        "email": "hiringManagerEmail"
+        "name": "employerName",
+        "phone": "contactPhone",
+        "email": "contactEmail"
       },
       "dashboard_tiles": {
         "profile": [
