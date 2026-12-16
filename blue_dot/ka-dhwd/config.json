@@ -1,0 +1,19 @@
+{
+  "domains": {
+    "seeker": {
+      "verification": {
+        "enabled": false
+      }
+    },
+    "provider": {
+      "verification": {
+        "enabled": false
+      }
+    },
+    "service_provider": {
+      "verification": {
+        "enabled": false
+      }
+    }
+  }
+}

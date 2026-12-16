@@ -1,0 +1,9 @@
+{
+  "domains": {
+    "practitioner": {
+      "verification": {
+        "enabled": false
+      }
+    }
+  }
+}
