@@ -889,7 +889,7 @@
           }
         ]
       },
-      "max_profiles_per_user": 999999
+      "profile_limits": { "live": 200, "total": 300 }
     },
     {
       "description": "Employers and recruiters posting jobs.",
@@ -1709,7 +1709,7 @@
           }
         ]
       },
-      "max_profiles_per_user": 999999
+      "profile_limits": { "live": 999999, "total": 999999 }
     }
   ],
   "instances": [
@@ -1934,6 +1934,5 @@
       "reject": "Rejected",
       "cancel": "Cancelled"
     }
-  },
-  "max_profiles_per_user": 999999
+  }
 }
