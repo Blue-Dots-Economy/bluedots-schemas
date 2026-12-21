@@ -435,6 +435,7 @@
         "default_fields": ["provider_category", "services_offered", "service_cities", "disabilities_served"]
       },
       "contact_fields": { "name": "contact_name", "phone": "contact_phone", "email": "contact_email" },
+      "named_contacts": [{ "role": "contact_person", "phone": "contact_phone", "email": "contact_email" }],
       "dashboard_tiles": {
         "profile": [
           { "field": "total_items", "label": "Profiles Registered" },
