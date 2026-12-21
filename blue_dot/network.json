@@ -1336,6 +1336,399 @@
           { "field": "avg_actions_per_user", "label": "Avg Actions per User" }
         ]
       }
+    },
+    {
+      "description": "Training institutes, employment exchanges and support organisations offering skilling, placement and career services.",
+      "minimum_cache_ttl_seconds": 300,
+      "status_rules": [
+        { "status": "new",      "label": "New",      "description": "Listing created within the last 7 days",                     "when": { "item_age_days": { "lte": 7 } } },
+        { "status": "active",   "label": "Active",   "description": "Received enquiries and answered one in the last 30 days",    "when": { "all": [ { "count": { "buckets": ["create"], "gt": 0 } }, { "days_since_last": { "buckets": ["accept", "reject"], "lte": 30 } } ] } },
+        { "status": "at_risk",  "label": "At Risk",  "description": "No enquiry accepted or rejected for 30–90 days",             "when": { "all": [ { "count": { "buckets": ["create"], "gt": 0 } }, { "days_since_last": { "buckets": ["accept", "reject"], "between": [31, 90] } } ] } },
+        { "status": "inactive", "label": "Inactive", "description": "No activity for 90+ days",                                   "when": "default" }
+      ],
+      "item_schemas": {
+        "profile_1.0": {
+          "$schema": "https://json-schema.org/draft/2020-12/schema",
+          "title": "Service Provider Profile 1.0",
+          "display_name_field": "organisationName",
+          "type": "object",
+          "additionalProperties": false,
+          "x-form-layout": {
+            "sections": [
+              {
+                "title": "About the Organisation",
+                "fields": [
+                  "organisationName",
+                  "website",
+                  "ownershipType",
+                  "institutionType",
+                  "institutionSubTypeEducational",
+                  "institutionSubTypeNonEducational"
+                ]
+              },
+              {
+                "title": "Contact",
+                "fields": [
+                  "contactPersonName",
+                  "contactPhoneNumber",
+                  "contactEmail"
+                ]
+              },
+              {
+                "title": "Who You Serve",
+                "fields": [
+                  "whoCanContact",
+                  "targetSeekersEducational",
+                  "targetSeekersNonEducational"
+                ]
+              },
+              {
+                "title": "What You Offer",
+                "fields": [
+                  "servicesEducationalForSeekers",
+                  "servicesEducationalForProviders",
+                  "servicesNonEducationalForSeekers",
+                  "servicesNonEducationalForProviders",
+                  "costToBeneficiary",
+                  "serviceDescription"
+                ]
+              },
+              {
+                "title": "Where You Operate",
+                "fields": [
+                  "serviceAreas",
+                  "officialAddress"
+                ]
+              }
+            ],
+            "twoColumn": [
+              "contactPhoneNumber",
+              "contactEmail"
+            ]
+          },
+          "required": [
+            "contactPersonName",
+            "contactPhoneNumber"
+          ],
+          "properties": {
+            "contactPersonName": {
+              "type": "string",
+              "title": "Contact Person Name",
+              "minLength": 1,
+              "private": true
+            },
+            "contactPhoneNumber": {
+              "type": "string",
+              "pattern": "^\\+[1-9][0-9]{9,14}$",
+              "title": "Contact Phone Number",
+              "private": true
+            },
+            "contactEmail": {
+              "type": "string",
+              "format": "email",
+              "title": "Contact Email",
+              "private": true
+            },
+            "organisationName": {
+              "type": "string",
+              "title": "Organisation Name",
+              "vectorize": true
+            },
+            "website": {
+              "vectorize": true,
+              "type": "string",
+              "format": "uri",
+              "title": "Website"
+            },
+            "ownershipType": {
+              "vectorize": true,
+              "type": "string",
+              "title": "Ownership / Management Type",
+              "enum": [
+                "Private",
+                "Government",
+                "NGO",
+                "Other"
+              ]
+            },
+            "institutionType": {
+              "vectorize": true,
+              "type": "array",
+              "title": "Institution Type",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "Educational",
+                  "Non-Educational"
+                ]
+              }
+            },
+            "institutionSubTypeEducational": {
+              "vectorize": true,
+              "type": "array",
+              "title": "Institution Sub-Type (Educational)",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "School",
+                  "PU College",
+                  "College",
+                  "ITI",
+                  "Other Vocational Training",
+                  "Polytechnic",
+                  "Diploma",
+                  "Certification",
+                  "Learned Informally",
+                  "Other"
+                ]
+              },
+              "x-show-if": {
+                "institutionType": [
+                  "Educational"
+                ]
+              }
+            },
+            "institutionSubTypeNonEducational": {
+              "vectorize": true,
+              "type": "array",
+              "title": "Institution Sub-Type (Non-Educational)",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "Employment Exchange",
+                  "Placement Agency",
+                  "Community Group",
+                  "Individual Trainer / Counsellor",
+                  "Business consultants",
+                  "Financial-service providers",
+                  "Legal and compliance-service providers",
+                  "Marketing-service providers",
+                  "Technology providers",
+                  "Mentors",
+                  "Incubators",
+                  "Career counsellors",
+                  "Relevant gig and professional-service providers",
+                  "Background-verification providers",
+                  "Other"
+                ]
+              },
+              "x-show-if": {
+                "institutionType": [
+                  "Non-Educational"
+                ]
+              }
+            },
+            "whoCanContact": {
+              "vectorize": true,
+              "type": "array",
+              "title": "Who can contact you for services?",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "Job Seekers",
+                  "Job Providers"
+                ]
+              }
+            },
+            "targetSeekersEducational": {
+              "vectorize": true,
+              "type": "array",
+              "title": "What type of job seekers are you looking to serve?",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "School graduates (10th / 12th)",
+                  "ITI / Vocational graduates",
+                  "Polytechnic / Diploma holders",
+                  "College graduates",
+                  "Experienced workers",
+                  "All job seekers"
+                ]
+              },
+              "x-show-if": {
+                "institutionType": [
+                  "Educational"
+                ],
+                "whoCanContact": [
+                  "Job Seekers"
+                ]
+              }
+            },
+            "targetSeekersNonEducational": {
+              "vectorize": true,
+              "type": "array",
+              "title": "What type of job providers are you looking to serve?",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "MSMEs"
+                ]
+              },
+              "x-show-if": {
+                "institutionType": [
+                  "Non-Educational"
+                ],
+                "whoCanContact": [
+                  "Job Providers"
+                ]
+              }
+            },
+            "servicesEducationalForSeekers": {
+              "vectorize": true,
+              "type": "array",
+              "title": "What services do you offer to job seekers? (Educational)",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "Skilling & Vocational Training",
+                  "Job Placement Assistance",
+                  "Career Counseling & Interview Prep",
+                  "Candidate Verification"
+                ]
+              },
+              "x-show-if": {
+                "institutionType": [
+                  "Educational"
+                ],
+                "whoCanContact": [
+                  "Job Seekers"
+                ]
+              },
+              "vector_weight": 2
+            },
+            "servicesEducationalForProviders": {
+              "vectorize": true,
+              "type": "array",
+              "title": "What services do you offer to job providers? (Educational)",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "Skilling & Vocational Training",
+                  "Apprenticeship Program",
+                  "Career Counseling & Interview Prep",
+                  "Financial Aid / Scheme Enrolment",
+                  "Other Support (Accommodation / Travel)",
+                  "Hiring",
+                  "Candidate Verification"
+                ]
+              },
+              "x-show-if": {
+                "institutionType": [
+                  "Educational"
+                ],
+                "whoCanContact": [
+                  "Job Providers"
+                ]
+              },
+              "vector_weight": 2
+            },
+            "servicesNonEducationalForSeekers": {
+              "vectorize": true,
+              "type": "array",
+              "title": "What services do you offer to job seekers? (Non-Educational)",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "Financial Aid / Scheme Enrolment",
+                  "Other Support (Accommodation / Travel)"
+                ]
+              },
+              "x-show-if": {
+                "institutionType": [
+                  "Non-Educational"
+                ],
+                "whoCanContact": [
+                  "Job Seekers"
+                ]
+              },
+              "vector_weight": 2
+            },
+            "servicesNonEducationalForProviders": {
+              "vectorize": true,
+              "type": "array",
+              "title": "What services do you offer to job providers? (Non-Educational)",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "IT & Tech Services",
+                  "Marketing & Sales Support",
+                  "Training & Coaching",
+                  "Engineering & Design",
+                  "Repair & Maintenance",
+                  "Construction & Building",
+                  "Admin & Document Support"
+                ]
+              },
+              "x-show-if": {
+                "institutionType": [
+                  "Non-Educational"
+                ],
+                "whoCanContact": [
+                  "Job Providers"
+                ]
+              },
+              "vector_weight": 2
+            },
+            "serviceAreas": {
+              "vectorize": true,
+              "type": "array",
+              "title": "In which pincodes / areas / localities, and cities do you provide the service?",
+              "location": "primary",
+              "items": {
+                "type": "string"
+              }
+            },
+            "officialAddress": {
+              "type": "string",
+              "title": "What is your official address?",
+              "location": "secondary",
+              "private": true
+            },
+            "costToBeneficiary": {
+              "vectorize": true,
+              "type": "string",
+              "title": "Cost to Beneficiary",
+              "enum": [
+                "Free",
+                "Subsidised / Government-funded",
+                "Paid"
+              ]
+            },
+            "serviceDescription": {
+              "type": "string",
+              "title": "Share more details about the service, opportunity or support provided.",
+              "vectorize": true
+            }
+          }
+        }
+      },
+      "id": "service_provider",
+      "profile_limits": { "live": 200, "total": 300 },
+      "go_live_required": ["schema_required", "consent_required"],
+      "my_items_label": "My Services",
+      "guardian_consent_required": false,
+      "profile_completion_prompt": {
+        "heading": "Complete your listing to reach job seekers",
+        "body": "Seekers can find and contact your organisation only once your listing is live. Add the details below to appear on the discovery map."
+      },
+      "card": {
+        "title_field": "organisationName",
+        "avatar_from": "organisationName",
+        "default_fields": ["institutionType", "costToBeneficiary", "ownershipType", "serviceAreas"]
+      },
+      "contact_fields": { "name": "contactPersonName", "phone": "contactPhoneNumber", "email": "contactEmail" },
+      "dashboard_tiles": {
+        "profile": [
+          { "field": "total_items", "label": "Services Registered" },
+          { "field": "complete_profiles", "label": "Services Complete" },
+          { "field": "has_applications", "label": "Received Enquiries" }
+        ],
+        "user": [
+          { "field": "total_users", "label": "Total Service Providers" },
+          { "field": "avg_items_per_user", "label": "Avg Profiles per User" },
+          { "field": "avg_actions_per_user", "label": "Avg Actions per User" }
+        ]
+      }
     }
   ],
   "instances": [
@@ -1350,6 +1743,12 @@
       "instance_url": "http://localhost:2742",
       "custom_item_schema_urls": {},
       "domain_id": "provider"
+    },
+    {
+      "instance_name": "Blue Dot Service Provider Local",
+      "instance_url": "http://localhost:2742",
+      "custom_item_schema_urls": {},
+      "domain_id": "service_provider"
     }
   ],
   "actions": {
@@ -1411,7 +1810,7 @@
       ]
     },
     "connect": {
-      "description": "Lets a provider connect with another provider (partnership / referral) or reach out to a seeker (interview invitation). Either party can initiate; the receiver can accept or reject.",
+      "description": "Lets participants reach out to one another outside the application flow: provider to provider (partnership / referral), provider to seeker (interview invitation), seeker to service provider (service enquiry), service provider to seeker (programme offer), and provider to service provider either way (sourcing trained candidates). Either party can initiate; the receiver can accept or reject.",
       "interactions": [
         {
           "from_network": "blue_dot",
@@ -1485,6 +1884,225 @@
           },
           "reveals_pii_on_status": ["accepted", "completed"],
           "export": { "requester_domains": ["provider"] }
+        },
+        {
+          "from_network": "blue_dot",
+          "from_domain": "seeker",
+          "to_network": "blue_dot",
+          "to_domain": "service_provider",
+          "column_fields": {
+            "from": ["educationCategory", "workExperience", "natureOfJobsInterestedIn", "languageSpoken"],
+            "to": ["organisationName", "institutionType", "serviceAreas"]
+          },
+          "requirement_schema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "title": "Service Enquiry Requirement",
+            "type": "object",
+            "additionalProperties": false,
+            "required": [],
+            "properties": {}
+          },
+          "event_schema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "title": "Service Enquiry Event",
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "status",
+              "remark"
+            ],
+            "properties": {
+              "status": {
+                "type": "string",
+                "enum": [
+                  "created",
+                  "accepted",
+                  "completed",
+                  "rejected",
+                  "cancelled"
+                ]
+              },
+              "remark": {
+                "type": "string"
+              }
+            }
+          },
+          "metric_categories": {
+            "create": ["created"],
+            "accept": ["accepted"],
+            "reject": ["rejected"],
+            "cancel": ["cancelled"]
+          },
+          "reveals_pii_on_status": ["accepted", "completed"],
+          "export": { "requester_domains": ["service_provider"] }
+        },
+        {
+          "from_network": "blue_dot",
+          "from_domain": "service_provider",
+          "to_network": "blue_dot",
+          "to_domain": "seeker",
+          "column_fields": {
+            "from": ["organisationName", "institutionType", "serviceAreas"],
+            "to": ["educationCategory", "workExperience", "natureOfJobsInterestedIn", "languageSpoken"]
+          },
+          "requirement_schema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "title": "Service Offer Requirement",
+            "type": "object",
+            "additionalProperties": false,
+            "required": [],
+            "properties": {
+              "message": {
+                "type": "string",
+                "title": "Message to the job seeker"
+              }
+            }
+          },
+          "event_schema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "title": "Service Offer Event",
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "status",
+              "remark"
+            ],
+            "properties": {
+              "status": {
+                "type": "string",
+                "enum": [
+                  "created",
+                  "accepted",
+                  "completed",
+                  "rejected",
+                  "cancelled"
+                ]
+              },
+              "remark": {
+                "type": "string"
+              }
+            }
+          },
+          "metric_categories": {
+            "create": ["created"],
+            "accept": ["accepted"],
+            "reject": ["rejected"],
+            "cancel": ["cancelled"]
+          },
+          "reveals_pii_on_status": ["accepted", "completed"],
+          "export": { "requester_domains": ["service_provider"] }
+        },
+        {
+          "from_network": "blue_dot",
+          "from_domain": "provider",
+          "to_network": "blue_dot",
+          "to_domain": "service_provider",
+          "column_fields": {
+            "from": ["role", "natureOfJob", "positions"],
+            "to": ["organisationName", "institutionType", "serviceAreas"]
+          },
+          "requirement_schema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "title": "Employer To Service Provider Connect Requirement",
+            "type": "object",
+            "additionalProperties": false,
+            "required": [],
+            "properties": {
+              "message": {
+                "type": "string",
+                "title": "Message to the organisation"
+              }
+            }
+          },
+          "event_schema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "title": "Employer To Service Provider Connect Event",
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "status",
+              "remark"
+            ],
+            "properties": {
+              "status": {
+                "type": "string",
+                "enum": [
+                  "created",
+                  "accepted",
+                  "completed",
+                  "rejected",
+                  "cancelled"
+                ]
+              },
+              "remark": {
+                "type": "string"
+              }
+            }
+          },
+          "metric_categories": {
+            "create": ["created"],
+            "accept": ["accepted"],
+            "reject": ["rejected"],
+            "cancel": ["cancelled"]
+          },
+          "reveals_pii_on_status": ["accepted", "completed"],
+          "export": { "requester_domains": ["provider", "service_provider"] }
+        },
+        {
+          "from_network": "blue_dot",
+          "from_domain": "service_provider",
+          "to_network": "blue_dot",
+          "to_domain": "provider",
+          "column_fields": {
+            "from": ["organisationName", "institutionType", "serviceAreas"],
+            "to": ["role", "natureOfJob", "positions"]
+          },
+          "requirement_schema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "title": "Service Provider To Employer Connect Requirement",
+            "type": "object",
+            "additionalProperties": false,
+            "required": [],
+            "properties": {
+              "message": {
+                "type": "string",
+                "title": "Message to the employer"
+              }
+            }
+          },
+          "event_schema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "title": "Service Provider To Employer Connect Event",
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "status",
+              "remark"
+            ],
+            "properties": {
+              "status": {
+                "type": "string",
+                "enum": [
+                  "created",
+                  "accepted",
+                  "completed",
+                  "rejected",
+                  "cancelled"
+                ]
+              },
+              "remark": {
+                "type": "string"
+              }
+            }
+          },
+          "metric_categories": {
+            "create": ["created"],
+            "accept": ["accepted"],
+            "reject": ["rejected"],
+            "cancel": ["cancelled"]
+          },
+          "reveals_pii_on_status": ["accepted", "completed"],
+          "export": { "requester_domains": ["provider", "service_provider"] }
         }
       ]
     }

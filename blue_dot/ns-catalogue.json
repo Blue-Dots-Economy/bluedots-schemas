@@ -490,6 +490,186 @@
       "domain": "seeker",
       "event_type": "user.welcome",
       "mode": "all"
+    },
+    {
+      "channels": [
+        {
+          "channel": "email",
+          "template_key": "action.apply.provider.inbound_request"
+        }
+      ],
+      "domain": "service_provider",
+      "event_type": "action.apply.inbound_request",
+      "mode": "all"
+    },
+    {
+      "channels": [
+        {
+          "channel": "email",
+          "template_key": "action.apply.provider.inbound_status"
+        }
+      ],
+      "domain": "service_provider",
+      "event_type": "action.apply.inbound_status",
+      "mode": "all"
+    },
+    {
+      "channels": [
+        {
+          "channel": "email",
+          "template_key": "action.apply.provider.outbound_request"
+        }
+      ],
+      "domain": "service_provider",
+      "event_type": "action.apply.outbound_request",
+      "mode": "all"
+    },
+    {
+      "channels": [
+        {
+          "channel": "email",
+          "template_key": "action.apply.provider.outbound_status"
+        }
+      ],
+      "domain": "service_provider",
+      "event_type": "action.apply.outbound_status",
+      "mode": "all"
+    },
+    {
+      "channels": [
+        {
+          "channel": "email",
+          "template_key": "retire.cancel"
+        }
+      ],
+      "domain": "service_provider",
+      "event_type": "action.cancelled_by_retire",
+      "mode": "all"
+    },
+    {
+      "channels": [
+        {
+          "channel": "email",
+          "template_key": "action.connect.provider.inbound_request"
+        }
+      ],
+      "domain": "service_provider",
+      "event_type": "action.connect.inbound_request",
+      "mode": "all"
+    },
+    {
+      "channels": [
+        {
+          "channel": "email",
+          "template_key": "action.connect.provider.inbound_status"
+        }
+      ],
+      "domain": "service_provider",
+      "event_type": "action.connect.inbound_status",
+      "mode": "all"
+    },
+    {
+      "channels": [
+        {
+          "channel": "email",
+          "template_key": "action.connect.provider.outbound_request"
+        }
+      ],
+      "domain": "service_provider",
+      "event_type": "action.connect.outbound_request",
+      "mode": "all"
+    },
+    {
+      "channels": [
+        {
+          "channel": "email",
+          "template_key": "action.connect.provider.outbound_status"
+        }
+      ],
+      "domain": "service_provider",
+      "event_type": "action.connect.outbound_status",
+      "mode": "all"
+    },
+    {
+      "channels": [
+        {
+          "channel": "email",
+          "template_key": "offer.create"
+        }
+      ],
+      "domain": "service_provider",
+      "event_type": "item.created",
+      "mode": "all"
+    },
+    {
+      "channels": [
+        {
+          "channel": "email",
+          "template_key": "offer.create_incomplete"
+        }
+      ],
+      "domain": "service_provider",
+      "event_type": "item.created_draft",
+      "mode": "all"
+    },
+    {
+      "channels": [
+        {
+          "channel": "email",
+          "template_key": "account.aggregator_init.provider"
+        }
+      ],
+      "domain": "service_provider",
+      "event_type": "item.onboarded_by_aggregator",
+      "mode": "all"
+    },
+    {
+      "channels": [
+        {
+          "channel": "email",
+          "template_key": "offer.pause"
+        }
+      ],
+      "domain": "service_provider",
+      "event_type": "item.paused",
+      "mode": "all"
+    },
+    {
+      "channels": [
+        {
+          "channel": "email",
+          "template_key": "offer.retire"
+        }
+      ],
+      "domain": "service_provider",
+      "event_type": "item.retired",
+      "mode": "all"
+    },
+    {
+      "channels": [
+        {
+          "channel": "email",
+          "template_key": "offer.update"
+        }
+      ],
+      "domain": "service_provider",
+      "event_type": "item.updated",
+      "mode": "all"
+    },
+    {
+      "channels": [
+        {
+          "channel": "email",
+          "template_key": "welcome.provider"
+        },
+        {
+          "channel": "whatsapp",
+          "template_key": "welcome"
+        }
+      ],
+      "domain": "service_provider",
+      "event_type": "user.welcome",
+      "mode": "all"
     }
   ],
   "templates": [
