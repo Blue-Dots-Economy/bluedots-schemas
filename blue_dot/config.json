@@ -2,12 +2,30 @@
   "domains": {
     "seeker": {
       "verification": {
-        "enabled": false
+        "enabled": true,
+        "fields": {
+          "required": [
+            "name",
+            "location",
+            "phone"
+          ],
+          "optional": []
+        }
       }
     },
     "provider": {
       "verification": {
-        "enabled": false
+        "enabled": true,
+        "fields": {
+          "required": [
+            "hiringManagerName",
+            "jobProviderLocation",
+            "hiringManagerPhoneNumber",
+            "jobProviderName",
+            "hiringManagerEmail"
+          ],
+          "optional": []
+        }
       }
     }
   }
