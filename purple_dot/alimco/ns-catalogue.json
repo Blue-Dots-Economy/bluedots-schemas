@@ -109,6 +109,17 @@
       "channels": [
         {
           "channel": "email",
+          "template_key": "guardian.handover"
+        }
+      ],
+      "domain": null,
+      "event_type": "guardian.profiles_handed_over",
+      "mode": "all"
+    },
+    {
+      "channels": [
+        {
+          "channel": "email",
           "template_key": "support.request"
         }
       ],
@@ -846,6 +857,29 @@
         },
         {
           "name": "parentName",
+          "required": true,
+          "type": "string"
+        },
+        {
+          "name": "teamName",
+          "required": true,
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "body_html": "\n  <div style=\"font-family: Arial, sans-serif; font-size: 15px; color: #333;\">\n    <p>Hello,</p><p>Your ward {{childName}} has turned 18 and signed in to their own account. The {{profileCount}} profile(s) you created for them now belong to that account.</p><p>You no longer manage these profiles, and no action is needed from you.</p><p>Team {{teamName}}</p>\n  </div>",
+      "channel": "email",
+      "subject": "Your ward's profiles now belong to their own account",
+      "template_key": "guardian.handover",
+      "variables": [
+        {
+          "name": "childName",
+          "required": false,
+          "type": "string"
+        },
+        {
+          "name": "profileCount",
           "required": true,
           "type": "string"
         },
