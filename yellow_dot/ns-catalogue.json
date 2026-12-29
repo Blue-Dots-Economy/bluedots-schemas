@@ -1100,7 +1100,7 @@
       ]
     },
     {
-      "body_html": "\n  <div style=\"font-family: Arial, sans-serif; font-size: 15px; color: #333;\">\n    <p>Hi!</p>\n    <p>You have been added as the {{roleName}} on a listing. Sign in with this phone number or email to view the listing, keep it up to date and respond to the people who apply.</p><p>If you do not know this listing, you can ignore this message.</p>\n    <p style=\"margin: 20px 0;\">\n      <a href=\"{{ctaUrl}}\" style=\"background-color:#d97706;color:#ffffff;text-decoration:none;padding:10px 18px;border-radius:6px;display:inline-block;\">Sign in to view the listing</a>\n    </p>\n    <p style=\"font-size:13px;color:#555;\">Or open this link: <a href=\"{{ctaUrl}}\" style=\"color:#d97706;\">{{ctaUrl}}</a></p>\n    <p style=\"margin-top:24px;\">Thanks,<br/>Team {{teamName}}</p>\n  </div>",
+      "body_html": "\n  <div style=\"font-family: Arial, sans-serif; font-size: 15px; color: #333;\">\n    <p>Hi!</p>\n    <p>You have been added as the {{roleName}} on a listing. You do not need to sign up: sign in with this email address, or the phone number given on the listing, to view the listing, keep it up to date and respond to the people who apply. The first time you sign in, you will be asked to accept the terms.</p><p>If you do not know this listing, you can ignore this message.</p>\n    <p style=\"margin: 20px 0;\">\n      <a href=\"{{ctaUrl}}\" style=\"background-color:#d97706;color:#ffffff;text-decoration:none;padding:10px 18px;border-radius:6px;display:inline-block;\">Sign in to view the listing</a>\n    </p>\n    <p style=\"font-size:13px;color:#555;\">Or open this link: <a href=\"{{ctaUrl}}\" style=\"color:#d97706;\">{{ctaUrl}}</a></p>\n    <p style=\"margin-top:24px;\">Thanks,<br/>Team {{teamName}}</p>\n  </div>",
       "channel": "email",
       "subject": "You have been added to a listing",
       "template_key": "profile.contact_added",
@@ -1381,5 +1381,5 @@
       ]
     }
   ],
-  "version": "4bc931a-20261228"
+  "version": "08e4960-20261229"
 }
