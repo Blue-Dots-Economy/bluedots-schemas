@@ -1,0 +1,575 @@
+{
+  "policies": [
+    {
+      "channels": [
+        {
+          "channel": "email",
+          "template_key": "aggregator.campaign.message"
+        }
+      ],
+      "domain": null,
+      "event_type": "aggregator.campaign.message",
+      "mode": "first_available"
+    },
+    {
+      "channels": [
+        {
+          "channel": "email",
+          "template_key": "aggregator.export.ready"
+        }
+      ],
+      "domain": null,
+      "event_type": "aggregator.export.ready",
+      "mode": "first_available"
+    },
+    {
+      "channels": [
+        {
+          "channel": "email",
+          "template_key": "aggregator.invite.coordinator"
+        }
+      ],
+      "domain": null,
+      "event_type": "aggregator.invite.coordinator",
+      "mode": "first_available"
+    },
+    {
+      "channels": [
+        {
+          "channel": "email",
+          "template_key": "aggregator.invite.coordinator.named"
+        }
+      ],
+      "domain": null,
+      "event_type": "aggregator.invite.coordinator.named",
+      "mode": "first_available"
+    },
+    {
+      "channels": [
+        {
+          "channel": "email",
+          "template_key": "aggregator.invite.existing_account"
+        }
+      ],
+      "domain": null,
+      "event_type": "aggregator.invite.existing_account",
+      "mode": "first_available"
+    },
+    {
+      "channels": [
+        {
+          "channel": "email",
+          "template_key": "aggregator.invite.org"
+        }
+      ],
+      "domain": null,
+      "event_type": "aggregator.invite.org",
+      "mode": "first_available"
+    },
+    {
+      "channels": [
+        {
+          "channel": "email",
+          "template_key": "aggregator.invite.org.named"
+        }
+      ],
+      "domain": null,
+      "event_type": "aggregator.invite.org.named",
+      "mode": "first_available"
+    },
+    {
+      "channels": [
+        {
+          "channel": "email",
+          "template_key": "aggregator.joined.coordinator"
+        }
+      ],
+      "domain": null,
+      "event_type": "aggregator.joined.coordinator",
+      "mode": "first_available"
+    },
+    {
+      "channels": [
+        {
+          "channel": "email",
+          "template_key": "aggregator.joined.org"
+        }
+      ],
+      "domain": null,
+      "event_type": "aggregator.joined.org",
+      "mode": "first_available"
+    },
+    {
+      "channels": [
+        {
+          "channel": "email",
+          "template_key": "aggregator.org.admin_action"
+        }
+      ],
+      "domain": null,
+      "event_type": "aggregator.org.admin_action",
+      "mode": "first_available"
+    },
+    {
+      "channels": [
+        {
+          "channel": "email",
+          "template_key": "aggregator.org.known_as"
+        }
+      ],
+      "domain": null,
+      "event_type": "aggregator.org.known_as",
+      "mode": "first_available"
+    },
+    {
+      "channels": [
+        {
+          "channel": "email",
+          "template_key": "aggregator.support.request"
+        }
+      ],
+      "domain": null,
+      "event_type": "aggregator.support.request",
+      "mode": "first_available"
+    },
+    {
+      "channels": [
+        {
+          "channel": "email",
+          "template_key": "aggregator.support.request.with_attachments"
+        }
+      ],
+      "domain": null,
+      "event_type": "aggregator.support.request.with_attachments",
+      "mode": "first_available"
+    }
+  ],
+  "templates": [
+    {
+      "body_html": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Purple Dots</title>\n</head>\n<body style=\"margin:0;padding:0;background:#f7f8fb;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;color:#0b1020;\">\n<span style=\"display:none;visibility:hidden;opacity:0;color:transparent;height:0;width:0;\">{{subject}}</span>\n<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"background:#f7f8fb;padding:32px 16px;\">\n  <tr>\n    <td align=\"center\">\n      <table role=\"presentation\" width=\"560\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"max-width:560px;background:#ffffff;border:1px solid #e8eaf1;border-radius:14px;overflow:hidden;\">\n        <tr>\n          <td style=\"padding:24px 28px;border-bottom:1px solid #e8eaf1;\">\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n              <tr>\n                <td style=\"vertical-align:middle;\">\n                  <div style=\"font-weight:700;font-size:18px;letter-spacing:-0.01em;color:#0b1020;\">Purple Dots</div>\n                  <div style=\"font-size:12px;color:#475069;margin-top:2px;\">Purple Dot Aggregator Portal</div>\n                </td>\n              </tr>\n            </table>\n          </td>\n        </tr>\n        <tr>\n          <td style=\"padding:28px;\">\n            <h1 style=\"font-size:22px;font-weight:700;letter-spacing:-0.01em;margin:0 0 12px;color:#0b1020;\">\n  {{subject}}\n</h1>\n<p style=\"margin:0;font-size:14px;color:#475069;line-height:1.55;white-space:pre-wrap;\">{{body}}</p>\n          </td>\n        </tr>\n        <tr>\n          <td style=\"padding:18px 28px;border-top:1px solid #e8eaf1;font-size:12px;color:#475069;\">\n            Sent by Purple Dot Aggregator Portal. If you received this in error, ignore it.\n          </td>\n        </tr>\n      </table>\n    </td>\n  </tr>\n</table>\n</body>\n</html>",
+      "body_text": "{{subject}}\n\n{{body}}\n\nSent by Purple Dot Aggregator Portal. If you received this in error, ignore it.\n",
+      "channel": "email",
+      "subject": "{{subject}}",
+      "template_key": "aggregator.campaign.message",
+      "variables": [
+        {
+          "name": "body",
+          "required": true,
+          "sensitive": true,
+          "type": "string"
+        },
+        {
+          "name": "subject",
+          "required": true,
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "body_html": "<div style=\"font-family:sans-serif;font-size:14px;line-height:1.5\"><p>A participant PII export is ready.</p><ul><li>Requested by org: <strong>{{orgId}}</strong></li><li>Purpose: {{purpose}}</li><li>Records exported: <strong>{{exported}}</strong></li><li>Skipped (not found / not owned): <strong>{{skipped}}</strong></li></ul><p><a href=\"{{downloadUrl}}\">Download the export</a> before <strong>{{expiresAt}}</strong>.</p><p style=\"color:#a00\">After that the link stops working and the file is <strong>permanently deleted</strong> from storage — so download it now. The file contains personal data; do not forward this link.</p></div>",
+      "body_text": "A participant PII export is ready.\n\nRequested by org: {{orgId}}\nPurpose: {{purpose}}\nRecords exported: {{exported}}\nSkipped (not found / not owned): {{skipped}}\n\nDownload it before {{expiresAt}}:\n{{downloadUrl}}\n\nAfter that the link stops working and the file is permanently deleted from storage — so download it now. The file contains personal data; do not forward this link.",
+      "channel": "email",
+      "subject": "PII export ready — {{exported}} records",
+      "template_key": "aggregator.export.ready",
+      "variables": [
+        {
+          "name": "downloadUrl",
+          "required": true,
+          "sensitive": true,
+          "type": "url"
+        },
+        {
+          "name": "expiresAt",
+          "required": true,
+          "type": "string"
+        },
+        {
+          "name": "exported",
+          "required": true,
+          "type": "string"
+        },
+        {
+          "name": "orgId",
+          "required": true,
+          "type": "string"
+        },
+        {
+          "name": "purpose",
+          "required": true,
+          "type": "string"
+        },
+        {
+          "name": "skipped",
+          "required": true,
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "body_html": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Purple Dots</title>\n</head>\n<body style=\"margin:0;padding:0;background:#f7f8fb;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;color:#0b1020;\">\n<span style=\"display:none;visibility:hidden;opacity:0;color:transparent;height:0;width:0;\">{{orgName}} invited you to join Purple Dots as a user</span>\n<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"background:#f7f8fb;padding:32px 16px;\">\n  <tr>\n    <td align=\"center\">\n      <table role=\"presentation\" width=\"560\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"max-width:560px;background:#ffffff;border:1px solid #e8eaf1;border-radius:14px;overflow:hidden;\">\n        <tr>\n          <td style=\"padding:24px 28px;border-bottom:1px solid #e8eaf1;\">\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n              <tr>\n                <td style=\"vertical-align:middle;\">\n                  <div style=\"font-weight:700;font-size:18px;letter-spacing:-0.01em;color:#0b1020;\">Purple Dots</div>\n                  <div style=\"font-size:12px;color:#475069;margin-top:2px;\">Purple Dot Aggregator Portal</div>\n                </td>\n              </tr>\n            </table>\n          </td>\n        </tr>\n        <tr>\n          <td style=\"padding:28px;\">\n            <h1 style=\"font-size:22px;font-weight:700;letter-spacing:-0.01em;margin:0 0 12px;color:#0b1020;\">\n  You're invited to join {{orgName}}.\n</h1>\n<p style=\"margin:0 0 14px;font-size:14px;color:#475069;line-height:1.55;\">\n  Hello, <strong>{{orgName}}</strong> ({{inviterEmail}}) has invited you to register as a user on Purple Dot Aggregator Portal.\n</p>\n<p style=\"margin:0 0 14px;font-size:14px;color:#475069;line-height:1.55;\">\n  As a user you'll help {{orgName}} register and support participants on Purple Dots.\n</p>\n<div style=\"margin:0 0 18px;\">\n  <a href=\"{{inviteUrl}}\" style=\"display:inline-block;background:#4c29c3;color:#ffffff;text-decoration:none;padding:12px 22px;border-radius:10px;font-weight:600;font-size:14px;\">Register as a user</a>\n</div>\n<p style=\"margin:0 0 14px;font-size:14px;color:#475069;line-height:1.55;\">\n  This invite is personal to this email address and expires on <strong>{{expiresOn}}</strong>. Register with the email address this message was sent to.\n</p>\n<p style=\"margin:0 0 22px;font-size:14px;color:#475069;line-height:1.55;\">\n  After you register, we send a one-time code to this email address. Enter it to verify the address and sign in; no further approval is needed.\n</p>\n<p style=\"margin:0;font-size:12px;color:#7c84a6;line-height:1.55;\">\n  Didn't expect this? You can ignore this email — no account is created until you register.\n</p>\n          </td>\n        </tr>\n        <tr>\n          <td style=\"padding:18px 28px;border-top:1px solid #e8eaf1;font-size:12px;color:#475069;\">\n            Sent by Purple Dot Aggregator Portal. If you received this in error, ignore it.\n          </td>\n        </tr>\n      </table>\n    </td>\n  </tr>\n</table>\n</body>\n</html>",
+      "body_text": "You're invited to join {{orgName}}.\n\nHello, {{orgName}} ({{inviterEmail}}) has invited you to register as a user on Purple Dot Aggregator Portal.\n\nAs a user you'll help {{orgName}} register and support participants on Purple Dots.\n\nRegister as a user: {{inviteUrl}}\n\nThis invite is personal to this email address and expires on {{expiresOn}}. Register with the email address this message was sent to.\n\nAfter you register, we send a one-time code to this email address. Enter it to verify the address and sign in; no further approval is needed.\n\nDidn't expect this? You can ignore this email — no account is created until you register.\n\nSent by Purple Dot Aggregator Portal.\n",
+      "channel": "email",
+      "subject": "{{orgName}} invited you to join Purple Dots as a user",
+      "template_key": "aggregator.invite.coordinator",
+      "variables": [
+        {
+          "name": "expiresOn",
+          "required": true,
+          "type": "string"
+        },
+        {
+          "name": "inviteUrl",
+          "required": true,
+          "sensitive": true,
+          "type": "url"
+        },
+        {
+          "name": "inviterEmail",
+          "required": true,
+          "type": "string"
+        },
+        {
+          "name": "orgName",
+          "required": true,
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "body_html": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Purple Dots</title>\n</head>\n<body style=\"margin:0;padding:0;background:#f7f8fb;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;color:#0b1020;\">\n<span style=\"display:none;visibility:hidden;opacity:0;color:transparent;height:0;width:0;\">{{orgName}} invited you to join Purple Dots as a user</span>\n<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"background:#f7f8fb;padding:32px 16px;\">\n  <tr>\n    <td align=\"center\">\n      <table role=\"presentation\" width=\"560\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"max-width:560px;background:#ffffff;border:1px solid #e8eaf1;border-radius:14px;overflow:hidden;\">\n        <tr>\n          <td style=\"padding:24px 28px;border-bottom:1px solid #e8eaf1;\">\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n              <tr>\n                <td style=\"vertical-align:middle;\">\n                  <div style=\"font-weight:700;font-size:18px;letter-spacing:-0.01em;color:#0b1020;\">Purple Dots</div>\n                  <div style=\"font-size:12px;color:#475069;margin-top:2px;\">Purple Dot Aggregator Portal</div>\n                </td>\n              </tr>\n            </table>\n          </td>\n        </tr>\n        <tr>\n          <td style=\"padding:28px;\">\n            <h1 style=\"font-size:22px;font-weight:700;letter-spacing:-0.01em;margin:0 0 12px;color:#0b1020;\">\n  You're invited to join {{orgName}}.\n</h1>\n<p style=\"margin:0 0 14px;font-size:14px;color:#475069;line-height:1.55;\">\n  Hi {{recipientName}}, <strong>{{orgName}}</strong> ({{inviterEmail}}) has invited you to register as a user on Purple Dot Aggregator Portal.\n</p>\n<p style=\"margin:0 0 14px;font-size:14px;color:#475069;line-height:1.55;\">\n  As a user you'll help {{orgName}} register and support participants on Purple Dots.\n</p>\n<div style=\"margin:0 0 18px;\">\n  <a href=\"{{inviteUrl}}\" style=\"display:inline-block;background:#4c29c3;color:#ffffff;text-decoration:none;padding:12px 22px;border-radius:10px;font-weight:600;font-size:14px;\">Register as a user</a>\n</div>\n<p style=\"margin:0 0 14px;font-size:14px;color:#475069;line-height:1.55;\">\n  This invite is personal to this email address and expires on <strong>{{expiresOn}}</strong>. Register with the email address this message was sent to.\n</p>\n<p style=\"margin:0 0 22px;font-size:14px;color:#475069;line-height:1.55;\">\n  After you register, we send a one-time code to this email address. Enter it to verify the address and sign in; no further approval is needed.\n</p>\n<p style=\"margin:0;font-size:12px;color:#7c84a6;line-height:1.55;\">\n  Didn't expect this? You can ignore this email — no account is created until you register.\n</p>\n          </td>\n        </tr>\n        <tr>\n          <td style=\"padding:18px 28px;border-top:1px solid #e8eaf1;font-size:12px;color:#475069;\">\n            Sent by Purple Dot Aggregator Portal. If you received this in error, ignore it.\n          </td>\n        </tr>\n      </table>\n    </td>\n  </tr>\n</table>\n</body>\n</html>",
+      "body_text": "You're invited to join {{orgName}}.\n\nHi {{recipientName}}, {{orgName}} ({{inviterEmail}}) has invited you to register as a user on Purple Dot Aggregator Portal.\n\nAs a user you'll help {{orgName}} register and support participants on Purple Dots.\n\nRegister as a user: {{inviteUrl}}\n\nThis invite is personal to this email address and expires on {{expiresOn}}. Register with the email address this message was sent to.\n\nAfter you register, we send a one-time code to this email address. Enter it to verify the address and sign in; no further approval is needed.\n\nDidn't expect this? You can ignore this email — no account is created until you register.\n\nSent by Purple Dot Aggregator Portal.\n",
+      "channel": "email",
+      "subject": "{{orgName}} invited you to join Purple Dots as a user",
+      "template_key": "aggregator.invite.coordinator.named",
+      "variables": [
+        {
+          "name": "expiresOn",
+          "required": true,
+          "type": "string"
+        },
+        {
+          "name": "inviteUrl",
+          "required": true,
+          "sensitive": true,
+          "type": "url"
+        },
+        {
+          "name": "inviterEmail",
+          "required": true,
+          "type": "string"
+        },
+        {
+          "name": "orgName",
+          "required": true,
+          "type": "string"
+        },
+        {
+          "name": "recipientName",
+          "required": true,
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "body_html": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Purple Dots</title>\n</head>\n<body style=\"margin:0;padding:0;background:#f7f8fb;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;color:#0b1020;\">\n<span style=\"display:none;visibility:hidden;opacity:0;color:transparent;height:0;width:0;\">You were invited to {{orgName}}</span>\n<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"background:#f7f8fb;padding:32px 16px;\">\n  <tr>\n    <td align=\"center\">\n      <table role=\"presentation\" width=\"560\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"max-width:560px;background:#ffffff;border:1px solid #e8eaf1;border-radius:14px;overflow:hidden;\">\n        <tr>\n          <td style=\"padding:24px 28px;border-bottom:1px solid #e8eaf1;\">\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n              <tr>\n                <td style=\"vertical-align:middle;\">\n                  <div style=\"font-weight:700;font-size:18px;letter-spacing:-0.01em;color:#0b1020;\">Purple Dots</div>\n                  <div style=\"font-size:12px;color:#475069;margin-top:2px;\">Purple Dot Aggregator Portal</div>\n                </td>\n              </tr>\n            </table>\n          </td>\n        </tr>\n        <tr>\n          <td style=\"padding:28px;\">\n            <h1 style=\"font-size:22px;font-weight:700;letter-spacing:-0.01em;margin:0 0 12px;color:#0b1020;\">\n  You already have an account.\n</h1>\n<p style=\"margin:0 0 14px;font-size:14px;color:#475069;line-height:1.55;\">\n  <strong>{{orgName}}</strong> invited this address to join Purple Dot Aggregator Portal as a user, but it already belongs to an account here, so there is nothing to register.\n</p>\n<div style=\"margin:0 0 18px;\">\n  <a href=\"{{signInUrl}}\" style=\"display:inline-block;background:#4c29c3;color:#ffffff;text-decoration:none;padding:12px 22px;border-radius:10px;font-weight:600;font-size:14px;\">Sign in</a>\n</div>\n<p style=\"margin:0 0 22px;font-size:14px;color:#475069;line-height:1.55;\">\n  Sign in with this email address; we'll send you a one-time code. If you meant to join {{orgName}} instead, reply to the person who invited you.\n</p>\n<p style=\"margin:0;font-size:12px;color:#7c84a6;line-height:1.55;\">\n  Didn't expect this? You can safely ignore this email — nothing changed.\n</p>\n          </td>\n        </tr>\n        <tr>\n          <td style=\"padding:18px 28px;border-top:1px solid #e8eaf1;font-size:12px;color:#475069;\">\n            Sent by Purple Dot Aggregator Portal. If you received this in error, ignore it.\n          </td>\n        </tr>\n      </table>\n    </td>\n  </tr>\n</table>\n</body>\n</html>",
+      "body_text": "You already have an account.\n\n{{orgName}} invited this address to join Purple Dot Aggregator Portal as a user, but it already belongs to an account here, so there is nothing to register.\n\nSign in: {{signInUrl}}\n\nSign in with this email address; we'll send you a one-time code. If you meant to join {{orgName}} instead, reply to the person who invited you.\n\nDidn't expect this? You can safely ignore this email — nothing changed.\n\nSent by Purple Dot Aggregator Portal.\n",
+      "channel": "email",
+      "subject": "You were invited to {{orgName}}",
+      "template_key": "aggregator.invite.existing_account",
+      "variables": [
+        {
+          "name": "orgName",
+          "required": true,
+          "type": "string"
+        },
+        {
+          "name": "signInUrl",
+          "required": true,
+          "type": "url"
+        }
+      ]
+    },
+    {
+      "body_html": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Purple Dots</title>\n</head>\n<body style=\"margin:0;padding:0;background:#f7f8fb;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;color:#0b1020;\">\n<span style=\"display:none;visibility:hidden;opacity:0;color:transparent;height:0;width:0;\">{{orgName}} invited you to register your organisation on Purple Dots</span>\n<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"background:#f7f8fb;padding:32px 16px;\">\n  <tr>\n    <td align=\"center\">\n      <table role=\"presentation\" width=\"560\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"max-width:560px;background:#ffffff;border:1px solid #e8eaf1;border-radius:14px;overflow:hidden;\">\n        <tr>\n          <td style=\"padding:24px 28px;border-bottom:1px solid #e8eaf1;\">\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n              <tr>\n                <td style=\"vertical-align:middle;\">\n                  <div style=\"font-weight:700;font-size:18px;letter-spacing:-0.01em;color:#0b1020;\">Purple Dots</div>\n                  <div style=\"font-size:12px;color:#475069;margin-top:2px;\">Purple Dot Aggregator Portal</div>\n                </td>\n              </tr>\n            </table>\n          </td>\n        </tr>\n        <tr>\n          <td style=\"padding:28px;\">\n            <h1 style=\"font-size:22px;font-weight:700;letter-spacing:-0.01em;margin:0 0 12px;color:#0b1020;\">\n  Register your organisation under {{orgName}}.\n</h1>\n<p style=\"margin:0 0 14px;font-size:14px;color:#475069;line-height:1.55;\">\n  Hello, <strong>{{orgName}}</strong> ({{inviterEmail}}) has invited you to register your organisation on Purple Dot Aggregator Portal.\n</p>\n<p style=\"margin:0 0 14px;font-size:14px;color:#475069;line-height:1.55;\">\n  Your organisation will sit under {{orgName}}. You can invite your own team and other organisations once you are in.\n</p>\n<div style=\"margin:0 0 18px;\">\n  <a href=\"{{inviteUrl}}\" style=\"display:inline-block;background:#4c29c3;color:#ffffff;text-decoration:none;padding:12px 22px;border-radius:10px;font-weight:600;font-size:14px;\">Register your organisation</a>\n</div>\n<p style=\"margin:0 0 14px;font-size:14px;color:#475069;line-height:1.55;\">\n  This invite is personal to this email address and expires on <strong>{{expiresOn}}</strong>. Register with the email address this message was sent to.\n</p>\n<p style=\"margin:0 0 22px;font-size:14px;color:#475069;line-height:1.55;\">\n  After you register, we send a one-time code to this email address. Enter it to verify the address and sign in; no further approval is needed.\n</p>\n<p style=\"margin:0;font-size:12px;color:#7c84a6;line-height:1.55;\">\n  Didn't expect this? You can ignore this email. No account is created until you register.\n</p>\n          </td>\n        </tr>\n        <tr>\n          <td style=\"padding:18px 28px;border-top:1px solid #e8eaf1;font-size:12px;color:#475069;\">\n            Sent by Purple Dot Aggregator Portal. If you received this in error, ignore it.\n          </td>\n        </tr>\n      </table>\n    </td>\n  </tr>\n</table>\n</body>\n</html>",
+      "body_text": "Register your organisation under {{orgName}}.\n\nHello, {{orgName}} ({{inviterEmail}}) has invited you to register your organisation on Purple Dot Aggregator Portal.\n\nYour organisation will sit under {{orgName}}. You can invite your own team and other organisations once you are in.\n\nRegister your organisation: {{inviteUrl}}\n\nThis invite is personal to this email address and expires on {{expiresOn}}. Register with the email address this message was sent to.\n\nAfter you register, we send a one-time code to this email address. Enter it to verify the address and sign in; no further approval is needed.\n\nDidn't expect this? You can ignore this email. No account is created until you register.\n\nSent by Purple Dot Aggregator Portal.\n",
+      "channel": "email",
+      "subject": "{{orgName}} invited you to register your organisation on Purple Dots",
+      "template_key": "aggregator.invite.org",
+      "variables": [
+        {
+          "name": "expiresOn",
+          "required": true,
+          "type": "string"
+        },
+        {
+          "name": "inviteUrl",
+          "required": true,
+          "sensitive": true,
+          "type": "url"
+        },
+        {
+          "name": "inviterEmail",
+          "required": true,
+          "type": "string"
+        },
+        {
+          "name": "orgName",
+          "required": true,
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "body_html": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Purple Dots</title>\n</head>\n<body style=\"margin:0;padding:0;background:#f7f8fb;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;color:#0b1020;\">\n<span style=\"display:none;visibility:hidden;opacity:0;color:transparent;height:0;width:0;\">{{orgName}} invited you to register your organisation on Purple Dots</span>\n<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"background:#f7f8fb;padding:32px 16px;\">\n  <tr>\n    <td align=\"center\">\n      <table role=\"presentation\" width=\"560\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"max-width:560px;background:#ffffff;border:1px solid #e8eaf1;border-radius:14px;overflow:hidden;\">\n        <tr>\n          <td style=\"padding:24px 28px;border-bottom:1px solid #e8eaf1;\">\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n              <tr>\n                <td style=\"vertical-align:middle;\">\n                  <div style=\"font-weight:700;font-size:18px;letter-spacing:-0.01em;color:#0b1020;\">Purple Dots</div>\n                  <div style=\"font-size:12px;color:#475069;margin-top:2px;\">Purple Dot Aggregator Portal</div>\n                </td>\n              </tr>\n            </table>\n          </td>\n        </tr>\n        <tr>\n          <td style=\"padding:28px;\">\n            <h1 style=\"font-size:22px;font-weight:700;letter-spacing:-0.01em;margin:0 0 12px;color:#0b1020;\">\n  Register your organisation under {{orgName}}.\n</h1>\n<p style=\"margin:0 0 14px;font-size:14px;color:#475069;line-height:1.55;\">\n  Hi {{recipientName}}, <strong>{{orgName}}</strong> ({{inviterEmail}}) has invited you to register your organisation on Purple Dot Aggregator Portal.\n</p>\n<p style=\"margin:0 0 14px;font-size:14px;color:#475069;line-height:1.55;\">\n  Your organisation will sit under {{orgName}}. You can invite your own team and other organisations once you are in.\n</p>\n<div style=\"margin:0 0 18px;\">\n  <a href=\"{{inviteUrl}}\" style=\"display:inline-block;background:#4c29c3;color:#ffffff;text-decoration:none;padding:12px 22px;border-radius:10px;font-weight:600;font-size:14px;\">Register your organisation</a>\n</div>\n<p style=\"margin:0 0 14px;font-size:14px;color:#475069;line-height:1.55;\">\n  This invite is personal to this email address and expires on <strong>{{expiresOn}}</strong>. Register with the email address this message was sent to.\n</p>\n<p style=\"margin:0 0 22px;font-size:14px;color:#475069;line-height:1.55;\">\n  After you register, we send a one-time code to this email address. Enter it to verify the address and sign in; no further approval is needed.\n</p>\n<p style=\"margin:0;font-size:12px;color:#7c84a6;line-height:1.55;\">\n  Didn't expect this? You can ignore this email. No account is created until you register.\n</p>\n          </td>\n        </tr>\n        <tr>\n          <td style=\"padding:18px 28px;border-top:1px solid #e8eaf1;font-size:12px;color:#475069;\">\n            Sent by Purple Dot Aggregator Portal. If you received this in error, ignore it.\n          </td>\n        </tr>\n      </table>\n    </td>\n  </tr>\n</table>\n</body>\n</html>",
+      "body_text": "Register your organisation under {{orgName}}.\n\nHi {{recipientName}}, {{orgName}} ({{inviterEmail}}) has invited you to register your organisation on Purple Dot Aggregator Portal.\n\nYour organisation will sit under {{orgName}}. You can invite your own team and other organisations once you are in.\n\nRegister your organisation: {{inviteUrl}}\n\nThis invite is personal to this email address and expires on {{expiresOn}}. Register with the email address this message was sent to.\n\nAfter you register, we send a one-time code to this email address. Enter it to verify the address and sign in; no further approval is needed.\n\nDidn't expect this? You can ignore this email. No account is created until you register.\n\nSent by Purple Dot Aggregator Portal.\n",
+      "channel": "email",
+      "subject": "{{orgName}} invited you to register your organisation on Purple Dots",
+      "template_key": "aggregator.invite.org.named",
+      "variables": [
+        {
+          "name": "expiresOn",
+          "required": true,
+          "type": "string"
+        },
+        {
+          "name": "inviteUrl",
+          "required": true,
+          "sensitive": true,
+          "type": "url"
+        },
+        {
+          "name": "inviterEmail",
+          "required": true,
+          "type": "string"
+        },
+        {
+          "name": "orgName",
+          "required": true,
+          "type": "string"
+        },
+        {
+          "name": "recipientName",
+          "required": true,
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "body_html": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Purple Dots</title>\n</head>\n<body style=\"margin:0;padding:0;background:#f7f8fb;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;color:#0b1020;\">\n<span style=\"display:none;visibility:hidden;opacity:0;color:transparent;height:0;width:0;\">{{joinerName}} has joined {{orgName}} on Purple Dots</span>\n<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"background:#f7f8fb;padding:32px 16px;\">\n  <tr>\n    <td align=\"center\">\n      <table role=\"presentation\" width=\"560\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"max-width:560px;background:#ffffff;border:1px solid #e8eaf1;border-radius:14px;overflow:hidden;\">\n        <tr>\n          <td style=\"padding:24px 28px;border-bottom:1px solid #e8eaf1;\">\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n              <tr>\n                <td style=\"vertical-align:middle;\">\n                  <div style=\"font-weight:700;font-size:18px;letter-spacing:-0.01em;color:#0b1020;\">Purple Dots</div>\n                  <div style=\"font-size:12px;color:#475069;margin-top:2px;\">Purple Dot Aggregator Portal</div>\n                </td>\n              </tr>\n            </table>\n          </td>\n        </tr>\n        <tr>\n          <td style=\"padding:28px;\">\n            <h1 style=\"font-size:22px;font-weight:700;letter-spacing:-0.01em;margin:0 0 12px;color:#0b1020;\">\n  {{joinerName}} has joined {{orgName}}.\n</h1>\n<p style=\"margin:0 0 22px;font-size:14px;color:#475069;line-height:1.55;\">\n  {{joinerName}} ({{joinerEmail}}) accepted your invitation and verified their email. They can now sign in and onboard seekers and providers for <strong>{{orgName}}</strong>.\n</p>\n<div style=\"margin:0 0 18px;\">\n  <a href=\"{{consoleUrl}}\" style=\"display:inline-block;background:#4c29c3;color:#ffffff;text-decoration:none;padding:12px 22px;border-radius:10px;font-weight:600;font-size:14px;\">Open your team</a>\n</div>\n          </td>\n        </tr>\n        <tr>\n          <td style=\"padding:18px 28px;border-top:1px solid #e8eaf1;font-size:12px;color:#475069;\">\n            Sent by Purple Dot Aggregator Portal. If you received this in error, ignore it.\n          </td>\n        </tr>\n      </table>\n    </td>\n  </tr>\n</table>\n</body>\n</html>",
+      "body_text": "{{joinerName}} has joined {{orgName}}.\n\n{{joinerName}} ({{joinerEmail}}) accepted your invitation and verified their email. They can now sign in and onboard seekers and providers for {{orgName}}.\n\nOpen your team: {{consoleUrl}}\n\nSent by Purple Dot Aggregator Portal.\n",
+      "channel": "email",
+      "subject": "{{joinerName}} has joined {{orgName}} on Purple Dots",
+      "template_key": "aggregator.joined.coordinator",
+      "variables": [
+        {
+          "name": "consoleUrl",
+          "required": true,
+          "type": "url"
+        },
+        {
+          "name": "joinerEmail",
+          "required": true,
+          "type": "string"
+        },
+        {
+          "name": "joinerName",
+          "required": true,
+          "type": "string"
+        },
+        {
+          "name": "orgName",
+          "required": true,
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "body_html": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Purple Dots</title>\n</head>\n<body style=\"margin:0;padding:0;background:#f7f8fb;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;color:#0b1020;\">\n<span style=\"display:none;visibility:hidden;opacity:0;color:transparent;height:0;width:0;\">{{orgName}} has joined Purple Dots</span>\n<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"background:#f7f8fb;padding:32px 16px;\">\n  <tr>\n    <td align=\"center\">\n      <table role=\"presentation\" width=\"560\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"max-width:560px;background:#ffffff;border:1px solid #e8eaf1;border-radius:14px;overflow:hidden;\">\n        <tr>\n          <td style=\"padding:24px 28px;border-bottom:1px solid #e8eaf1;\">\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n              <tr>\n                <td style=\"vertical-align:middle;\">\n                  <div style=\"font-weight:700;font-size:18px;letter-spacing:-0.01em;color:#0b1020;\">Purple Dots</div>\n                  <div style=\"font-size:12px;color:#475069;margin-top:2px;\">Purple Dot Aggregator Portal</div>\n                </td>\n              </tr>\n            </table>\n          </td>\n        </tr>\n        <tr>\n          <td style=\"padding:28px;\">\n            <h1 style=\"font-size:22px;font-weight:700;letter-spacing:-0.01em;margin:0 0 12px;color:#0b1020;\">\n  {{orgName}} has joined under {{parentName}}.\n</h1>\n<p style=\"margin:0 0 22px;font-size:14px;color:#475069;line-height:1.55;\">\n  <strong>{{orgName}}</strong> ({{ownerEmail}}) accepted your invitation and verified its email. It is now an active organisation under {{parentName}}.\n</p>\n<div style=\"margin:0 0 18px;\">\n  <a href=\"{{consoleUrl}}\" style=\"display:inline-block;background:#4c29c3;color:#ffffff;text-decoration:none;padding:12px 22px;border-radius:10px;font-weight:600;font-size:14px;\">Open your organisations</a>\n</div>\n          </td>\n        </tr>\n        <tr>\n          <td style=\"padding:18px 28px;border-top:1px solid #e8eaf1;font-size:12px;color:#475069;\">\n            Sent by Purple Dot Aggregator Portal. If you received this in error, ignore it.\n          </td>\n        </tr>\n      </table>\n    </td>\n  </tr>\n</table>\n</body>\n</html>",
+      "body_text": "{{orgName}} has joined under {{parentName}}.\n\n{{orgName}} ({{ownerEmail}}) accepted your invitation and verified its email. It is now an active organisation under {{parentName}}.\n\nOpen your organisations: {{consoleUrl}}\n\nSent by Purple Dot Aggregator Portal.\n",
+      "channel": "email",
+      "subject": "{{orgName}} has joined Purple Dots",
+      "template_key": "aggregator.joined.org",
+      "variables": [
+        {
+          "name": "consoleUrl",
+          "required": true,
+          "type": "url"
+        },
+        {
+          "name": "orgName",
+          "required": true,
+          "type": "string"
+        },
+        {
+          "name": "ownerEmail",
+          "required": true,
+          "type": "string"
+        },
+        {
+          "name": "parentName",
+          "required": true,
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "body_html": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Purple Dots</title>\n</head>\n<body style=\"margin:0;padding:0;background:#f7f8fb;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;color:#0b1020;\">\n<span style=\"display:none;visibility:hidden;opacity:0;color:transparent;height:0;width:0;\">Purple Dots: a change to {{orgName}}</span>\n<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"background:#f7f8fb;padding:32px 16px;\">\n  <tr>\n    <td align=\"center\">\n      <table role=\"presentation\" width=\"560\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"max-width:560px;background:#ffffff;border:1px solid #e8eaf1;border-radius:14px;overflow:hidden;\">\n        <tr>\n          <td style=\"padding:24px 28px;border-bottom:1px solid #e8eaf1;\">\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n              <tr>\n                <td style=\"vertical-align:middle;\">\n                  <div style=\"font-weight:700;font-size:18px;letter-spacing:-0.01em;color:#0b1020;\">Purple Dots</div>\n                  <div style=\"font-size:12px;color:#475069;margin-top:2px;\">Purple Dot Aggregator Portal</div>\n                </td>\n              </tr>\n            </table>\n          </td>\n        </tr>\n        <tr>\n          <td style=\"padding:28px;\">\n            <h1 style=\"font-size:22px;font-weight:700;letter-spacing:-0.01em;margin:0 0 12px;color:#0b1020;\">\n  The network administrator made a change.\n</h1>\n<p style=\"margin:0 0 14px;font-size:14px;color:#475069;line-height:1.55;\">\n  The Purple Dot Aggregator Portal network administrator made this change to <strong>{{orgName}}</strong>: {{action}}.\n</p>\n<div style=\"margin:0 0 18px;\">\n  <a href=\"{{consoleUrl}}\" style=\"display:inline-block;background:#4c29c3;color:#ffffff;text-decoration:none;padding:12px 22px;border-radius:10px;font-weight:600;font-size:14px;\">Review in the console</a>\n</div>\n<p style=\"margin:0;font-size:12px;color:#7c84a6;line-height:1.55;\">\n  You receive this because you manage {{orgName}}. No action is needed if the change was expected.\n</p>\n          </td>\n        </tr>\n        <tr>\n          <td style=\"padding:18px 28px;border-top:1px solid #e8eaf1;font-size:12px;color:#475069;\">\n            Sent by Purple Dot Aggregator Portal. If you received this in error, ignore it.\n          </td>\n        </tr>\n      </table>\n    </td>\n  </tr>\n</table>\n</body>\n</html>",
+      "body_text": "The network administrator made a change.\n\nThe Purple Dot Aggregator Portal network administrator made this change to {{orgName}}: {{action}}.\n\nReview in the console: {{consoleUrl}}\n\nYou receive this because you manage {{orgName}}. No action is needed if the change was expected.\n\nSent by Purple Dot Aggregator Portal.\n",
+      "channel": "email",
+      "subject": "Purple Dots: a change to {{orgName}}",
+      "template_key": "aggregator.org.admin_action",
+      "variables": [
+        {
+          "name": "action",
+          "required": true,
+          "type": "string"
+        },
+        {
+          "name": "consoleUrl",
+          "required": true,
+          "type": "url"
+        },
+        {
+          "name": "orgName",
+          "required": true,
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "body_html": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Purple Dots</title>\n</head>\n<body style=\"margin:0;padding:0;background:#f7f8fb;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;color:#0b1020;\">\n<span style=\"display:none;visibility:hidden;opacity:0;color:transparent;height:0;width:0;\">Purple Dots: a change to {{orgName}}</span>\n<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"background:#f7f8fb;padding:32px 16px;\">\n  <tr>\n    <td align=\"center\">\n      <table role=\"presentation\" width=\"560\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"max-width:560px;background:#ffffff;border:1px solid #e8eaf1;border-radius:14px;overflow:hidden;\">\n        <tr>\n          <td style=\"padding:24px 28px;border-bottom:1px solid #e8eaf1;\">\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n              <tr>\n                <td style=\"vertical-align:middle;\">\n                  <div style=\"font-weight:700;font-size:18px;letter-spacing:-0.01em;color:#0b1020;\">Purple Dots</div>\n                  <div style=\"font-size:12px;color:#475069;margin-top:2px;\">Purple Dot Aggregator Portal</div>\n                </td>\n              </tr>\n            </table>\n          </td>\n        </tr>\n        <tr>\n          <td style=\"padding:28px;\">\n            <h1 style=\"font-size:22px;font-weight:700;letter-spacing:-0.01em;margin:0 0 12px;color:#0b1020;\">\n  The owner of {{parentName}} made a change.\n</h1>\n<p style=\"margin:0 0 14px;font-size:14px;color:#475069;line-height:1.55;\">\n  The owner of <strong>{{parentName}}</strong> changed what <strong>{{orgName}}</strong> is known as.\n</p>\n<div style=\"margin:0 0 18px;\">\n  <a href=\"{{consoleUrl}}\" style=\"display:inline-block;background:#4c29c3;color:#ffffff;text-decoration:none;padding:12px 22px;border-radius:10px;font-weight:600;font-size:14px;\">Review in the console</a>\n</div>\n<p style=\"margin:0;font-size:12px;color:#7c84a6;line-height:1.55;\">\n  You receive this because you manage {{orgName}}. No action is needed if the change was expected.\n</p>\n          </td>\n        </tr>\n        <tr>\n          <td style=\"padding:18px 28px;border-top:1px solid #e8eaf1;font-size:12px;color:#475069;\">\n            Sent by Purple Dot Aggregator Portal. If you received this in error, ignore it.\n          </td>\n        </tr>\n      </table>\n    </td>\n  </tr>\n</table>\n</body>\n</html>",
+      "body_text": "The owner of {{parentName}} made a change.\n\nThe owner of {{parentName}} changed what {{orgName}} is known as.\n\nReview in the console: {{consoleUrl}}\n\nYou receive this because you manage {{orgName}}. No action is needed if the change was expected.\n\nSent by Purple Dot Aggregator Portal.\n",
+      "channel": "email",
+      "subject": "Purple Dots: a change to {{orgName}}",
+      "template_key": "aggregator.org.known_as",
+      "variables": [
+        {
+          "name": "consoleUrl",
+          "required": true,
+          "type": "url"
+        },
+        {
+          "name": "orgName",
+          "required": true,
+          "type": "string"
+        },
+        {
+          "name": "parentName",
+          "required": true,
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "body_html": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Purple Dots</title>\n</head>\n<body style=\"margin:0;padding:0;background:#f7f8fb;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;color:#0b1020;\">\n<span style=\"display:none;visibility:hidden;opacity:0;color:transparent;height:0;width:0;\">Issue Number: {{reference}} — {{type}} from {{name}} from {{link}}</span>\n<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"background:#f7f8fb;padding:32px 16px;\">\n  <tr>\n    <td align=\"center\">\n      <table role=\"presentation\" width=\"560\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"max-width:560px;background:#ffffff;border:1px solid #e8eaf1;border-radius:14px;overflow:hidden;\">\n        <tr>\n          <td style=\"padding:24px 28px;border-bottom:1px solid #e8eaf1;\">\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n              <tr>\n                <td style=\"vertical-align:middle;\">\n                  <div style=\"font-weight:700;font-size:18px;letter-spacing:-0.01em;color:#0b1020;\">Purple Dots</div>\n                  <div style=\"font-size:12px;color:#475069;margin-top:2px;\">Purple Dot Aggregator Portal</div>\n                </td>\n              </tr>\n            </table>\n          </td>\n        </tr>\n        <tr>\n          <td style=\"padding:28px;\">\n            \n<h1 style=\"font-size:20px;font-weight:700;margin:0 0 8px;color:#0b1020;\">The below {{type}} has been raised by {{name}}</h1>\n<div style=\"margin:2px 0;font-size:13px;color:#475069;\">Issue Number: <strong style=\"color:#0b1020;\">{{reference}}</strong></div>\n<div style=\"margin:2px 0 12px;font-size:13px;color:#475069;\">Raised from <a href=\"{{link}}\" style=\"color:#0b1020;\">{{link}}</a></div>\n<div style=\"margin:12px 0;padding:14px;background:#f7f8fb;border-radius:10px;font-size:14px;color:#0b1020;line-height:1.5;white-space:pre-wrap;\">{{details}}</div>\n<div style=\"font-size:14px;font-weight:600;color:#0b1020;margin:18px 0 6px;\">Contact details</div>\n<table style=\"border-collapse:collapse;font-size:13px;\"><tr><td style=\"padding:6px 0;color:#475069;width:120px;\">Name</td><td style=\"padding:6px 0;color:#0b1020;\">{{name}}</td></tr><tr><td style=\"padding:6px 0;color:#475069;width:120px;\">Phone</td><td style=\"padding:6px 0;color:#0b1020;\">{{phone}}</td></tr><tr><td style=\"padding:6px 0;color:#475069;width:120px;\">Email</td><td style=\"padding:6px 0;color:#0b1020;\">{{email}}</td></tr></table>\n<div style=\"margin:12px 0;font-size:13px;color:#475069;\">Consent to share contact: <strong style=\"color:#0b1020;\">Yes</strong></div>\n\n<div style=\"margin:2px 0 18px;font-size:12px;color:#475069;\">Submitted at: {{submittedAt}}</div>\n<div style=\"font-size:14px;color:#0b1020;line-height:1.5;\">Regards,<br>Team Purple Dots</div>\n          </td>\n        </tr>\n        <tr>\n          <td style=\"padding:18px 28px;border-top:1px solid #e8eaf1;font-size:12px;color:#475069;\">\n            Sent by Purple Dot Aggregator Portal. If you received this in error, ignore it.\n          </td>\n        </tr>\n      </table>\n    </td>\n  </tr>\n</table>\n</body>\n</html>",
+      "body_text": "Issue Number: {{reference}} — {{type}} from {{name}} from {{link}}\n\nThe below {{type}} has been raised by {{name}}\n\nIssue Number: {{reference}}\nRaised from: {{link}}\n\n{{details}}\n\nContact details\nName:  {{name}}\nPhone: {{phone}}\nEmail: {{email}}\n\nConsent to share contact: Yes\nSubmitted at: {{submittedAt}}\n\nRegards,\nTeam Purple Dots",
+      "channel": "email",
+      "subject": "Issue Number: {{reference}} — {{type}} from {{name}} from {{link}}",
+      "template_key": "aggregator.support.request",
+      "variables": [
+        {
+          "name": "details",
+          "required": true,
+          "sensitive": true,
+          "type": "string"
+        },
+        {
+          "name": "email",
+          "required": true,
+          "type": "string"
+        },
+        {
+          "name": "link",
+          "required": true,
+          "type": "url"
+        },
+        {
+          "name": "name",
+          "required": true,
+          "type": "string"
+        },
+        {
+          "name": "phone",
+          "required": true,
+          "type": "string"
+        },
+        {
+          "name": "reference",
+          "required": true,
+          "type": "string"
+        },
+        {
+          "name": "submittedAt",
+          "required": true,
+          "type": "string"
+        },
+        {
+          "name": "type",
+          "required": true,
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "body_html": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Purple Dots</title>\n</head>\n<body style=\"margin:0;padding:0;background:#f7f8fb;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;color:#0b1020;\">\n<span style=\"display:none;visibility:hidden;opacity:0;color:transparent;height:0;width:0;\">Issue Number: {{reference}} — {{type}} from {{name}} from {{link}}</span>\n<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"background:#f7f8fb;padding:32px 16px;\">\n  <tr>\n    <td align=\"center\">\n      <table role=\"presentation\" width=\"560\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"max-width:560px;background:#ffffff;border:1px solid #e8eaf1;border-radius:14px;overflow:hidden;\">\n        <tr>\n          <td style=\"padding:24px 28px;border-bottom:1px solid #e8eaf1;\">\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n              <tr>\n                <td style=\"vertical-align:middle;\">\n                  <div style=\"font-weight:700;font-size:18px;letter-spacing:-0.01em;color:#0b1020;\">Purple Dots</div>\n                  <div style=\"font-size:12px;color:#475069;margin-top:2px;\">Purple Dot Aggregator Portal</div>\n                </td>\n              </tr>\n            </table>\n          </td>\n        </tr>\n        <tr>\n          <td style=\"padding:28px;\">\n            \n<h1 style=\"font-size:20px;font-weight:700;margin:0 0 8px;color:#0b1020;\">The below {{type}} has been raised by {{name}}</h1>\n<div style=\"margin:2px 0;font-size:13px;color:#475069;\">Issue Number: <strong style=\"color:#0b1020;\">{{reference}}</strong></div>\n<div style=\"margin:2px 0 12px;font-size:13px;color:#475069;\">Raised from <a href=\"{{link}}\" style=\"color:#0b1020;\">{{link}}</a></div>\n<div style=\"margin:12px 0;padding:14px;background:#f7f8fb;border-radius:10px;font-size:14px;color:#0b1020;line-height:1.5;white-space:pre-wrap;\">{{details}}</div>\n<div style=\"font-size:14px;font-weight:600;color:#0b1020;margin:18px 0 6px;\">Contact details</div>\n<table style=\"border-collapse:collapse;font-size:13px;\"><tr><td style=\"padding:6px 0;color:#475069;width:120px;\">Name</td><td style=\"padding:6px 0;color:#0b1020;\">{{name}}</td></tr><tr><td style=\"padding:6px 0;color:#475069;width:120px;\">Phone</td><td style=\"padding:6px 0;color:#0b1020;\">{{phone}}</td></tr><tr><td style=\"padding:6px 0;color:#475069;width:120px;\">Email</td><td style=\"padding:6px 0;color:#0b1020;\">{{email}}</td></tr></table>\n<div style=\"margin:12px 0;font-size:13px;color:#475069;\">Consent to share contact: <strong style=\"color:#0b1020;\">Yes</strong></div>\n<div style=\"margin:12px 0;font-size:13px;color:#475069;\">Attachments ({{attachmentCount}}): <strong style=\"color:#0b1020;\">{{attachmentList}}</strong></div>\n<div style=\"margin:2px 0 18px;font-size:12px;color:#475069;\">Submitted at: {{submittedAt}}</div>\n<div style=\"font-size:14px;color:#0b1020;line-height:1.5;\">Regards,<br>Team Purple Dots</div>\n          </td>\n        </tr>\n        <tr>\n          <td style=\"padding:18px 28px;border-top:1px solid #e8eaf1;font-size:12px;color:#475069;\">\n            Sent by Purple Dot Aggregator Portal. If you received this in error, ignore it.\n          </td>\n        </tr>\n      </table>\n    </td>\n  </tr>\n</table>\n</body>\n</html>",
+      "body_text": "Issue Number: {{reference}} — {{type}} from {{name}} from {{link}}\n\nThe below {{type}} has been raised by {{name}}\n\nIssue Number: {{reference}}\nRaised from: {{link}}\n\n{{details}}\n\nContact details\nName:  {{name}}\nPhone: {{phone}}\nEmail: {{email}}\n\nConsent to share contact: Yes\nAttachments ({{attachmentCount}}): {{attachmentList}}\nSubmitted at: {{submittedAt}}\n\nRegards,\nTeam Purple Dots",
+      "channel": "email",
+      "subject": "Issue Number: {{reference}} — {{type}} from {{name}} from {{link}}",
+      "template_key": "aggregator.support.request.with_attachments",
+      "variables": [
+        {
+          "name": "attachmentCount",
+          "required": true,
+          "type": "string"
+        },
+        {
+          "name": "attachmentList",
+          "required": true,
+          "type": "string"
+        },
+        {
+          "name": "details",
+          "required": true,
+          "sensitive": true,
+          "type": "string"
+        },
+        {
+          "name": "email",
+          "required": true,
+          "type": "string"
+        },
+        {
+          "name": "link",
+          "required": true,
+          "type": "url"
+        },
+        {
+          "name": "name",
+          "required": true,
+          "type": "string"
+        },
+        {
+          "name": "phone",
+          "required": true,
+          "type": "string"
+        },
+        {
+          "name": "reference",
+          "required": true,
+          "type": "string"
+        },
+        {
+          "name": "submittedAt",
+          "required": true,
+          "type": "string"
+        },
+        {
+          "name": "type",
+          "required": true,
+          "type": "string"
+        }
+      ]
+    }
+  ],
+  "version": "517dc04-20261229"
+}
