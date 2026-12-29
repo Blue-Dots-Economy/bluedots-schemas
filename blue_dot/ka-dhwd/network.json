@@ -969,7 +969,7 @@
         "avatar_from": "name",
         "default_fields": ["location", "natureOfJobsInterestedIn", "educationCategory", "workExperience", "typeOfJobPreferred", "preferredJobCategory"]
       },
-      "contact_fields": { "name": "name", "phone": "phone" },
+      "contact_fields": { "name": "name", "phone": "phone", "email": "email" },
       "dashboard_tiles": {
         "profile": [
           { "field": "total_items", "label": "Profiles Registered" },
