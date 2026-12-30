@@ -123,12 +123,12 @@
           "description": "तुमच्या शिक्षणाचा प्रकार निवडा",
           "enum": {
             "School": "शाळा",
-            "PU College": "कॉलेज",
-            "College": "ITI",
-            "ITI": "पॉलिटेक्निक / डिप्लोमा",
-            "Other Vocational Training": "प्रमाणपत्र",
-            "Polytechnic": "अनौपचारिकपणे शिकलो",
-            "Diploma": "इतर व्यावसायिक प्रशिक्षण",
+            "PU College": "PU कॉलेज",
+            "College": "कॉलेज",
+            "ITI": "ITI",
+            "Other Vocational Training": "इतर व्यावसायिक प्रशिक्षण",
+            "Polytechnic": "पॉलिटेक्निक",
+            "Diploma": "डिप्लोमा",
             "Certification": "प्रमाणपत्र",
             "Learned Informally": "अनौपचारिकपणे शिकलो",
             "Not Available": "उपलब्ध नाही"

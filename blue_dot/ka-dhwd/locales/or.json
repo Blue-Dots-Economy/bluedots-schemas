@@ -123,12 +123,12 @@
           "description": "ଆପଣଙ୍କ ଶିକ୍ଷାର ବର୍ଗ ବାଛନ୍ତୁ",
           "enum": {
             "School": "ସ୍କୁଲ୍",
-            "PU College": "କଲେଜ୍",
-            "College": "ITI",
-            "ITI": "ପଲିଟେକ୍ନିକ୍ / ଡିପ୍ଲୋମା",
-            "Other Vocational Training": "ସାର୍ଟିଫିକେସନ୍",
-            "Polytechnic": "ଅନୌପଚାରିକ ଭାବେ ଶିଖିଛି",
-            "Diploma": "ଅନ୍ୟ ବୃତ୍ତିଗତ ତାଲିମ",
+            "PU College": "PU କଲେଜ୍",
+            "College": "କଲେଜ୍",
+            "ITI": "ITI",
+            "Other Vocational Training": "ଅନ୍ୟ ବୃତ୍ତିଗତ ତାଲିମ",
+            "Polytechnic": "ପଲିଟେକନିକ୍",
+            "Diploma": "ଡିପ୍ଲୋମା",
             "Certification": "ସାର୍ଟିଫିକେସନ୍",
             "Learned Informally": "ଅନୌପଚାରିକ ଭାବେ ଶିଖିଛି",
             "Not Available": "ଉପଲବ୍ଧ ନାହିଁ"

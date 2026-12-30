@@ -123,12 +123,12 @@
           "description": "మీ విద్యా వర్గాన్ని ఎంచుకోండి",
           "enum": {
             "School": "పాఠశాల",
-            "PU College": "కళాశాల",
-            "College": "ITI",
-            "ITI": "పాలిటెక్నిక్ / డిప్లొమా",
-            "Other Vocational Training": "సర్టిఫికేషన్",
-            "Polytechnic": "అనధికారికంగా నేర్చుకున్నది",
-            "Diploma": "ఇతర వృత్తి శిక్షణ",
+            "PU College": "PU కళాశాల",
+            "College": "కళాశాల",
+            "ITI": "ITI",
+            "Other Vocational Training": "ఇతర వృత్తి శిక్షణ",
+            "Polytechnic": "పాలిటెక్నిక్",
+            "Diploma": "డిప్లొమా",
             "Certification": "సర్టిఫికేషన్",
             "Learned Informally": "అనధికారికంగా నేర్చుకున్నది",
             "Not Available": "అందుబాటులో లేదు"

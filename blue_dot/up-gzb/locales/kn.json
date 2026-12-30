@@ -123,12 +123,12 @@
           "description": "ನಿಮ್ಮ ಶಿಕ್ಷಣದ ವರ್ಗವನ್ನು ಆಯ್ಕೆಮಾಡಿ",
           "enum": {
             "School": "ಶಾಲೆ",
-            "PU College": "ಕಾಲೇಜು",
-            "College": "ITI",
-            "ITI": "ಪಾಲಿಟೆಕ್ನಿಕ್ / ಡಿಪ್ಲೊಮಾ",
-            "Other Vocational Training": "ಪ್ರಮಾಣಪತ್ರ",
-            "Polytechnic": "ಅನೌಪಚಾರಿಕವಾಗಿ ಕಲಿತದ್ದು",
-            "Diploma": "ಇತರ ವೃತ್ತಿಪರ ತರಬೇತಿ",
+            "PU College": "PU ಕಾಲೇಜು",
+            "College": "ಕಾಲೇಜು",
+            "ITI": "ITI",
+            "Other Vocational Training": "ಇತರ ವೃತ್ತಿಪರ ತರಬೇತಿ",
+            "Polytechnic": "ಪಾಲಿಟೆಕ್ನಿಕ್",
+            "Diploma": "ಡಿಪ್ಲೊಮಾ",
             "Certification": "ಪ್ರಮಾಣಪತ್ರ",
             "Learned Informally": "ಅನೌಪಚಾರಿಕವಾಗಿ ಕಲಿತದ್ದು",
             "Not Available": "ಲಭ್ಯವಿಲ್ಲ"
