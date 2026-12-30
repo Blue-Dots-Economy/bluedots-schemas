@@ -1,0 +1,302 @@
+{
+  "_review": {
+    "pending": [
+      "/network",
+      "/domains",
+      "/schemas",
+      "/actions"
+    ]
+  },
+  "network": {
+    "display_name": "Purple Dots",
+    "description": "దివ్యాంగుల కోసం శోధన మరియు సేవల నెట్‌వర్క్."
+  },
+  "domains": {
+    "seeker": {
+      "description": "సేవలు, పరికరాలు, శిక్షణ లేదా ఇతర సహాయం కోరుకునే దివ్యాంగులు.",
+      "profile_completion_prompt": {
+        "heading": "సరైన సహాయం పొందడానికి మీ ప్రొఫైల్‌ను పూర్తి చేయండి",
+        "body": "మీ ప్రొఫైల్ లైవ్ అయిన తర్వాతే సేవా ప్రదాతలు మిమ్మల్ని కనుగొని సంప్రదించగలరు. మీకు అవసరమైన సేవలు, సహాయంతో జత కావడానికి కింది వివరాలు నింపండి."
+      }
+    },
+    "provider": {
+      "description": "దివ్యాంగులకు సేవలు, పరికరాలు, శిక్షణ లేదా ఇతర సహాయం అందించే సంస్థలు మరియు వ్యక్తులు.",
+      "profile_completion_prompt": {
+        "heading": "సహాయం అవసరమైన వారిని చేరుకోవడానికి మీ ప్రొఫైల్‌ను పూర్తి చేయండి",
+        "body": "మీ ప్రొఫైల్ లైవ్ అయిన తర్వాతే సేవలు కోరేవారు మిమ్మల్ని కనుగొని సంప్రదించగలరు. సహాయం చేయడం మొదలుపెట్టడానికి కింద మీ వివరాలు జోడించండి."
+      }
+    }
+  },
+  "schemas": {
+    "seeker/profile_1.0": {
+      "title": "దివ్యాంగ సేవార్థి ప్రొఫైల్ 1.0",
+      "sections": {
+        "Personal Details": "వ్యక్తిగత వివరాలు",
+        "Disability Profile": "వైకల్య వివరాలు",
+        "Location": "లొకేషన్",
+        "Documents & Education": "పత్రాలు మరియు విద్య"
+      },
+      "properties": {
+        "beneficiary_name": {
+          "title": "పేరు"
+        },
+        "mobile_number": {
+          "title": "మొబైల్"
+        },
+        "email": {
+          "title": "ఇమెయిల్"
+        },
+        "age": {
+          "title": "వయస్సు"
+        },
+        "gender": {
+          "title": "లింగం",
+          "enum": {
+            "Male": "పురుషుడు",
+            "Female": "స్త్రీ",
+            "Other / Prefer not to say": "ఇతర / చెప్పడం ఇష్టం లేదు"
+          }
+        },
+        "disability_type": {
+          "title": "వైకల్యం",
+          "items": {
+            "enum": {
+              "Acid Attack Victim": "యాసిడ్ దాడి బాధితులు",
+              "Autism Spectrum Disorder": "ఆటిజం స్పెక్ట్రమ్ డిజార్డర్",
+              "Blindness": "అంధత్వం",
+              "Cerebral Palsy": "మస్తిష్క పక్షవాతం (సెరిబ్రల్ పాల్సీ)",
+              "Dwarfism": "మరుగుజ్జుతనం",
+              "Hearing Impairment": "వినికిడి లోపం",
+              "Hemophilia": "హీమోఫీలియా",
+              "Intellectual Disability": "మేధో వైకల్యం",
+              "Leprosy Cured": "కుష్టు వ్యాధి నయమైనవారు",
+              "Locomotor Disability": "చలన వైకల్యం",
+              "Low Vision": "తక్కువ దృష్టి",
+              "Mental Illness": "మానసిక వ్యాధి",
+              "Multiple Sclerosis": "మల్టిపుల్ స్క్లెరోసిస్",
+              "Muscular Dystrophy": "కండరాల క్షీణత (మస్కులర్ డిస్ట్రోఫీ)",
+              "Parkinson's Disease": "పార్కిన్సన్స్ వ్యాధి",
+              "Sickle Cell Disease": "సికిల్ సెల్ వ్యాధి",
+              "Specific Learning Disabilities": "నిర్దిష్ట అభ్యసన వైకల్యాలు",
+              "Speech and Language Disability": "మాట మరియు భాషా వైకల్యం",
+              "Thalassemia": "థలసీమియా",
+              "Chronic Neurological Conditions": "దీర్ఘకాలిక నాడీ సంబంధిత వ్యాధులు",
+              "Deaf": "బధిరులు",
+              "Multiple Disabilities including deaf-blindness": "బహుళ వైకల్యాలు (బధిర-అంధత్వంతో సహా)",
+              "Mental Retardation": "మానసిక మాంద్యం"
+            }
+          }
+        },
+        "disability_percentage": {
+          "title": "వైకల్యం %"
+        },
+        "looking_for": {
+          "title": "ఏమి కావాలి",
+          "description": "మీరు ఏమి వెతుకుతున్నారు?",
+          "items": {
+            "enum": {
+              "Assistive Devices": "సహాయక పరికరాలు",
+              "Health & Rehabilitation": "ఆరోగ్యం మరియు పునరావాసం",
+              "Training & Skill Building": "శిక్షణ మరియు నైపుణ్యాభివృద్ధి",
+              "Scheme Application Support": "పథకం దరఖాస్తుకు సహాయం",
+              "Counselling & Mentorship": "కౌన్సెలింగ్ మరియు మార్గదర్శనం",
+              "Accessibility Support": "సులభ ప్రాప్యత సహాయం",
+              "Employment Opportunities": "ఉద్యోగ అవకాశాలు",
+              "Scholarships": "ఉపకార వేతనాలు",
+              "Documentation Support": "పత్రాల కోసం సహాయం",
+              "Financial Products (Loans/Insurance)": "ఆర్థిక ఉత్పత్తులు (రుణాలు/బీమా)",
+              "Education": "విద్య",
+              "Screening": "స్క్రీనింగ్ (పరీక్ష)",
+              "Pension": "పింఛను",
+              "Community Support": "సమాజ సహాయం",
+              "Other": "ఇతర"
+            }
+          }
+        },
+        "looking_for_details": {
+          "title": "వివరాలు",
+          "description": "మీ అవసరాలను వివరంగా చెప్పండి"
+        },
+        "address": {
+          "title": "చిరునామా",
+          "description": "వీధి, నగరం లేదా గ్రామం, జిల్లా — మీరు సేవ లేదా సహాయం పొందే చోటు"
+        },
+        "documents_available": {
+          "title": "పత్రాలు",
+          "description": "మీ దగ్గర ఏ పత్రాలు ఉన్నాయి?",
+          "items": {
+            "enum": {
+              "Aadhaar": "ఆధార్",
+              "Income Certificate": "ఆదాయ ధృవీకరణ పత్రం",
+              "Disability Certificate": "వైకల్య ధృవీకరణ పత్రం",
+              "School ID": "పాఠశాల గుర్తింపు కార్డు",
+              "Bank Account": "బ్యాంక్ ఖాతా",
+              "Other": "ఇతర"
+            }
+          }
+        },
+        "highest_qualification": {
+          "title": "విద్యార్హత",
+          "description": "అత్యున్నత విద్యార్హత",
+          "enum": {
+            "10th Pass": "10వ తరగతి ఉత్తీర్ణత",
+            "12th Pass": "12వ తరగతి ఉత్తీర్ణత",
+            "Diploma Pass": "డిప్లొమా ఉత్తీర్ణత",
+            "ITI Graduate": "ITI ఉత్తీర్ణత",
+            "College Graduate": "డిగ్రీ పట్టభద్రులు",
+            "Post Graduate": "పోస్ట్ గ్రాడ్యుయేట్",
+            "None of the above": "వీటిలో ఏదీ కాదు"
+          }
+        }
+      }
+    },
+    "provider/profile_1.0": {
+      "title": "దివ్యాంగ సేవా ప్రదాత ప్రొఫైల్ 1.0",
+      "sections": {
+        "Contact Details": "సంప్రదింపు వివరాలు",
+        "Organisation": "సంస్థ",
+        "Services & Coverage": "సేవలు మరియు పరిధి",
+        "More Details": "మరిన్ని వివరాలు"
+      },
+      "properties": {
+        "contact_name": {
+          "title": "సంప్రదించాల్సిన వ్యక్తి పేరు"
+        },
+        "contact_phone": {
+          "title": "ఫోన్"
+        },
+        "contact_email": {
+          "title": "ఇమెయిల్"
+        },
+        "provider_category": {
+          "title": "వర్గం",
+          "description": "మీకు వర్తించే వర్గాన్ని ఎంచుకోండి",
+          "enum": {
+            "NGO": "NGO",
+            "Government Entity": "ప్రభుత్వ సంస్థ",
+            "Private Company": "ప్రైవేట్ కంపెనీ",
+            "Community Group": "కమ్యూనిటీ గ్రూప్",
+            "Private Individual Practice": "ప్రైవేట్ వ్యక్తిగత ప్రాక్టీస్"
+          }
+        },
+        "organisation_name": {
+          "title": "సంస్థ",
+          "description": "మీ సంస్థ పేరు (వ్యక్తిగతమైతే మీ పేరు)"
+        },
+        "website": {
+          "title": "వెబ్‌సైట్",
+          "description": "నమోదు సమయంలో అవసరం లేదు; తర్వాత జోడించవచ్చు లేదా మార్చవచ్చు"
+        },
+        "disabilities_served": {
+          "title": "సేవలందించే వైకల్యాలు",
+          "description": "మీరు ఎలాంటి సేవార్థుల కోసం చూస్తున్నారు?",
+          "items": {
+            "enum": {
+              "Acid Attack Victim": "యాసిడ్ దాడి బాధితులు",
+              "Autism Spectrum Disorder": "ఆటిజం స్పెక్ట్రమ్ డిజార్డర్",
+              "Blindness": "అంధత్వం",
+              "Cerebral Palsy": "మస్తిష్క పక్షవాతం (సెరిబ్రల్ పాల్సీ)",
+              "Dwarfism": "మరుగుజ్జుతనం",
+              "Hearing Impairment": "వినికిడి లోపం",
+              "Hemophilia": "హీమోఫీలియా",
+              "Intellectual Disability": "మేధో వైకల్యం",
+              "Leprosy Cured": "కుష్టు వ్యాధి నయమైనవారు",
+              "Locomotor Disability": "చలన వైకల్యం",
+              "Low Vision": "తక్కువ దృష్టి",
+              "Mental Illness": "మానసిక వ్యాధి",
+              "Multiple Sclerosis": "మల్టిపుల్ స్క్లెరోసిస్",
+              "Muscular Dystrophy": "కండరాల క్షీణత (మస్కులర్ డిస్ట్రోఫీ)",
+              "Parkinson's Disease": "పార్కిన్సన్స్ వ్యాధి",
+              "Sickle Cell Disease": "సికిల్ సెల్ వ్యాధి",
+              "Specific Learning Disabilities": "నిర్దిష్ట అభ్యసన వైకల్యాలు",
+              "Speech and Language Disability": "మాట మరియు భాషా వైకల్యం",
+              "Thalassemia": "థలసీమియా",
+              "Chronic Neurological Conditions": "దీర్ఘకాలిక నాడీ సంబంధిత వ్యాధులు",
+              "Deaf": "బధిరులు",
+              "Multiple Disabilities including deaf-blindness": "బహుళ వైకల్యాలు (బధిర-అంధత్వంతో సహా)",
+              "Mental Retardation": "మానసిక మాంద్యం"
+            }
+          }
+        },
+        "services_offered": {
+          "title": "అందించే సేవలు",
+          "description": "మీరు ఏ సేవలు లేదా సహాయం అందిస్తారు?",
+          "items": {
+            "enum": {
+              "Assistive Devices": "సహాయక పరికరాలు",
+              "Health & Rehabilitation": "ఆరోగ్యం మరియు పునరావాసం",
+              "Training & Skill Building": "శిక్షణ మరియు నైపుణ్యాభివృద్ధి",
+              "Scheme Application Support": "పథకం దరఖాస్తుకు సహాయం",
+              "Counselling & Mentorship": "కౌన్సెలింగ్ మరియు మార్గదర్శనం",
+              "Accessibility Support": "సులభ ప్రాప్యత సహాయం",
+              "Employment Opportunities": "ఉద్యోగ అవకాశాలు",
+              "Scholarships": "ఉపకార వేతనాలు",
+              "Documentation Support": "పత్రాల కోసం సహాయం",
+              "Financial Products (Loans/Insurance)": "ఆర్థిక ఉత్పత్తులు (రుణాలు/బీమా)",
+              "Education": "విద్య",
+              "Screening": "స్క్రీనింగ్ (పరీక్ష)",
+              "Pension": "పింఛను",
+              "Community Support": "సమాజ సహాయం",
+              "Other": "ఇతర"
+            }
+          }
+        },
+        "service_cities": {
+          "title": "సేవలు అందే నగరాలు",
+          "description": "సేవార్థులు మీ సేవలు పొందగల నగరాలు"
+        },
+        "official_address": {
+          "title": "సంస్థ చిరునామా",
+          "description": "మీ సంస్థ కార్యాలయం లేదా ప్రధాన కార్యాలయం చిరునామా"
+        },
+        "service_details": {
+          "title": "సేవ వివరాలు",
+          "description": "అందించే సేవ, అవకాశం లేదా సహాయం గురించి మరింత చెప్పండి"
+        },
+        "catalog_url": {
+          "title": "కేటలాగ్ URL",
+          "description": "మీరు అందించే కేటలాగ్ లేదా సేవల జాబితా URL"
+        }
+      }
+    }
+  },
+  "actions": {
+    "connect": {
+      "description": "సేవార్థి మరియు సేవా ప్రదాత ఒకరికొకరు కనెక్షన్ అభ్యర్థన పంపుకోవడానికి వీలు కల్పిస్తుంది. ఎవరైనా మొదలుపెట్టవచ్చు; అందుకున్నవారు అంగీకరించవచ్చు లేదా తిరస్కరించవచ్చు, లేదా పంపినవారు జవాబు రాకముందే రద్దు చేయవచ్చు.",
+      "interactions": {
+        "seeker->provider": {
+          "event_schema": {
+            "title": "సేవార్థి నుండి సేవా ప్రదాతకు కనెక్ట్ ఈవెంట్",
+            "properties": {
+              "status": {
+                "enum": {
+                  "created": "సృష్టించబడింది",
+                  "accepted": "అంగీకరించబడింది",
+                  "completed": "పూర్తయింది",
+                  "rejected": "తిరస్కరించబడింది",
+                  "cancelled": "రద్దు చేయబడింది"
+                }
+              }
+            }
+          }
+        },
+        "provider->seeker": {
+          "event_schema": {
+            "title": "సేవా ప్రదాత నుండి సేవార్థికి కనెక్ట్ ఈవెంట్",
+            "properties": {
+              "status": {
+                "enum": {
+                  "created": "సృష్టించబడింది",
+                  "accepted": "అంగీకరించబడింది",
+                  "completed": "పూర్తయింది",
+                  "rejected": "తిరస్కరించబడింది",
+                  "cancelled": "రద్దు చేయబడింది"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

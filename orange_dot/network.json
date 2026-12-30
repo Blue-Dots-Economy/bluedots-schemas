@@ -1,6 +1,7 @@
 {
   "display_name": "Orange Dots",
   "description": "Tourism, Arts & Culture discovery network — Udupi district (PWA + voice via Tourist Saarthi).",
+  "languages": { "default": "en", "supported": ["en", "hi", "mr", "kn", "te", "or"] },
   "schema_standard": "https://json-schema.org/draft/2020-12/schema",
   "domains": [
     {

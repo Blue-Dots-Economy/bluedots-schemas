@@ -1,0 +1,319 @@
+{
+  "_review": {
+    "pending": [
+      "/network",
+      "/domains",
+      "/schemas",
+      "/actions"
+    ]
+  },
+  "network": {
+    "display_name": "Purple Dot",
+    "description": "ଦିବ୍ୟାଙ୍ଗଜନଙ୍କ ପାଇଁ ଖୋଜ ଓ ସେବା ନେଟୱାର୍କ।"
+  },
+  "domains": {
+    "seeker": {
+      "description": "ସେବା, ଉପକରଣ, ତାଲିମ କିମ୍ବା ଅନ୍ୟ ସହାୟତା ଖୋଜୁଥିବା ଦିବ୍ୟାଙ୍ଗଜନ।",
+      "profile_completion_prompt": {
+        "heading": "ଠିକ୍ ସହାୟତା ପାଇବା ପାଇଁ ଆପଣଙ୍କ ପ୍ରୋଫାଇଲ୍ ପୂରଣ କରନ୍ତୁ",
+        "body": "ଆପଣଙ୍କ ପ୍ରୋଫାଇଲ୍ ଲାଇଭ୍ ହେବା ପରେ ହିଁ ସେବା ପ୍ରଦାତାମାନେ ଆପଣଙ୍କୁ ଖୋଜି ଯୋଗାଯୋଗ କରିପାରିବେ। ଆପଣଙ୍କୁ ଦରକାରୀ ସେବା ଓ ସହାୟତା ସହ ଯୋଡ଼ି ହେବା ପାଇଁ ତଳେ ବିବରଣୀ ପୂରଣ କରନ୍ତୁ।"
+      }
+    },
+    "provider": {
+      "description": "ଦିବ୍ୟାଙ୍ଗଜନଙ୍କୁ ସେବା, ଉପକରଣ, ତାଲିମ କିମ୍ବା ଅନ୍ୟ ସହାୟତା ଦେଉଥିବା ସଂଗଠନ ଓ ବ୍ୟକ୍ତି।",
+      "profile_completion_prompt": {
+        "heading": "ସହାୟତା ଦରକାର କରୁଥିବା ଲୋକଙ୍କ ପାଖରେ ପହଞ୍ଚିବା ପାଇଁ ଆପଣଙ୍କ ପ୍ରୋଫାଇଲ୍ ପୂରଣ କରନ୍ତୁ",
+        "body": "ଆପଣଙ୍କ ପ୍ରୋଫାଇଲ୍ ଲାଇଭ୍ ହେବା ପରେ ହିଁ ସେବା ଖୋଜୁଥିବା ଲୋକମାନେ ଆପଣଙ୍କୁ ଖୋଜି ଯୋଗାଯୋଗ କରିପାରିବେ। ସାହାଯ୍ୟ ଆରମ୍ଭ କରିବା ପାଇଁ ତଳେ ଆପଣଙ୍କ ବିବରଣୀ ଯୋଡ଼ନ୍ତୁ।"
+      }
+    }
+  },
+  "schemas": {
+    "seeker/profile_1.0": {
+      "title": "ଦିବ୍ୟାଙ୍ଗ ସେବା ଖୋଜୁଥିବାଙ୍କ ପ୍ରୋଫାଇଲ୍ 1.0",
+      "sections": {
+        "Personal Details": "ବ୍ୟକ୍ତିଗତ ବିବରଣୀ",
+        "Disability Profile": "ଅକ୍ଷମତା ବିବରଣୀ",
+        "Location": "ସ୍ଥାନ",
+        "Documents & Education": "ଦଲିଲ ଓ ଶିକ୍ଷା"
+      },
+      "properties": {
+        "beneficiary_name": {
+          "title": "ନାମ"
+        },
+        "mobile_number": {
+          "title": "ମୋବାଇଲ୍"
+        },
+        "email": {
+          "title": "ଇମେଲ୍"
+        },
+        "age": {
+          "title": "ବୟସ"
+        },
+        "gender": {
+          "title": "ଲିଙ୍ଗ",
+          "enum": {
+            "Male": "ପୁରୁଷ",
+            "Female": "ମହିଳା",
+            "Other": "ଅନ୍ୟ",
+            "Prefer not to say": "କହିବାକୁ ଚାହୁଁନାହିଁ"
+          }
+        },
+        "disability_type": {
+          "title": "ଅକ୍ଷମତା",
+          "items": {
+            "enum": {
+              "Acid Attack Victim": "ଏସିଡ୍ ଆକ୍ରମଣ ପୀଡ଼ିତ",
+              "Autism Spectrum Disorder": "ଅଟିଜିମ୍ ସ୍ପେକ୍ଟ୍ରମ୍ ବ୍ୟାଧି",
+              "Blindness": "ଅନ୍ଧତ୍ୱ",
+              "Cerebral Palsy": "ମସ୍ତିଷ୍କ ପକ୍ଷାଘାତ (ସେରିବ୍ରାଲ୍ ପାଲସି)",
+              "Dwarfism": "ବାମନତା",
+              "Hearing Impairment": "ଶ୍ରବଣ ଅକ୍ଷମତା",
+              "Hemophilia": "ହିମୋଫିଲିଆ",
+              "Intellectual Disability": "ବୌଦ୍ଧିକ ଅକ୍ଷମତା",
+              "Leprosy Cured": "କୁଷ୍ଠ ରୋଗମୁକ୍ତ",
+              "Locomotor Disability": "ଚଳନ ଅକ୍ଷମତା",
+              "Low Vision": "କମ୍ ଦୃଷ୍ଟି",
+              "Mental Illness": "ମାନସିକ ରୋଗ",
+              "Multiple Sclerosis": "ମଲ୍ଟିପଲ୍ ସ୍କ୍ଲେରୋସିସ୍",
+              "Muscular Dystrophy": "ମାଂସପେଶୀ କ୍ଷୟ (ମସ୍କୁଲାର୍ ଡିଷ୍ଟ୍ରଫି)",
+              "Parkinson's Disease": "ପାର୍କିନ୍ସନ୍ସ ରୋଗ",
+              "Sickle Cell Disease": "ସିକଲ୍ ସେଲ୍ ରୋଗ",
+              "Specific Learning Disabilities": "ନିର୍ଦ୍ଦିଷ୍ଟ ଶିକ୍ଷଣ ଅକ୍ଷମତା",
+              "Speech and Language Disability": "କଥା ଓ ଭାଷା ଅକ୍ଷମତା",
+              "Thalassemia": "ଥାଲାସେମିଆ",
+              "Chronic Neurological Conditions": "ଦୀର୍ଘସ୍ଥାୟୀ ସ୍ନାୟୁଗତ ରୋଗ",
+              "Deaf": "ବଧିର",
+              "Multiple Disabilities including deaf-blindness": "ବହୁବିଧ ଅକ୍ଷମତା (ବଧିର-ଅନ୍ଧତ୍ୱ ସମେତ)",
+              "Mental Retardation": "ମାନସିକ ଜଡ଼ତା"
+            }
+          }
+        },
+        "disability_percentage": {
+          "title": "ଅକ୍ଷମତା %"
+        },
+        "looking_for": {
+          "title": "କ'ଣ ଦରକାର",
+          "description": "ଆପଣ କ'ଣ ଖୋଜୁଛନ୍ତି?",
+          "items": {
+            "enum": {
+              "Assistive Devices": "ସହାୟକ ଉପକରଣ",
+              "Health & Rehabilitation": "ସ୍ୱାସ୍ଥ୍ୟ ଓ ଥଇଥାନ",
+              "Training & Skill Building": "ତାଲିମ ଓ ଦକ୍ଷତା ବିକାଶ",
+              "Scheme Application Support": "ଯୋଜନା ଆବେଦନରେ ସହାୟତା",
+              "Counselling & Mentorship": "ପରାମର୍ଶ ଓ ମାର୍ଗଦର୍ଶନ",
+              "Accessibility Support": "ସୁଗମ୍ୟତା ସହାୟତା",
+              "Employment Opportunities": "ନିଯୁକ୍ତି ସୁଯୋଗ",
+              "Scholarships": "ଛାତ୍ରବୃତ୍ତି",
+              "Financial Products (Loans/Insurance)": "ଆର୍ଥିକ ଉତ୍ପାଦ (ଋଣ/ବୀମା)",
+              "Education": "ଶିକ୍ଷା",
+              "Screening": "ସ୍କ୍ରିନିଂ (ଯାଞ୍ଚ)",
+              "Pension": "ପେନସନ୍",
+              "Documentation Support": "ଦଲିଲ ପାଇଁ ସହାୟତା",
+              "Community Support": "ସାମୁଦାୟିକ ସହାୟତା",
+              "Other": "ଅନ୍ୟ"
+            }
+          }
+        },
+        "looking_for_details": {
+          "title": "ବିବରଣୀ",
+          "description": "ଆପଣଙ୍କ ପସନ୍ଦ ବିଷୟରେ ବିସ୍ତାରରେ କୁହନ୍ତୁ"
+        },
+        "address": {
+          "title": "ଠିକଣା",
+          "description": "ପୂରା ଠିକଣା — ଘର/ଫ୍ଲାଟ୍, ରାସ୍ତା, ଅଞ୍ଚଳ, ସହର, ରାଜ୍ୟ ଓ ପିନ୍‌କୋଡ୍"
+        },
+        "documents_available": {
+          "title": "ଦଲିଲ",
+          "description": "ଆପଣଙ୍କ ପାଖରେ କେଉଁ ଦଲିଲ ଅଛି?",
+          "items": {
+            "enum": {
+              "Aadhaar": "ଆଧାର",
+              "Income Certificate": "ଆୟ ପ୍ରମାଣପତ୍ର",
+              "Disability Certificate": "ଅକ୍ଷମତା ପ୍ରମାଣପତ୍ର",
+              "School ID": "ସ୍କୁଲ୍ ପରିଚୟ ପତ୍ର",
+              "Bank Account": "ବ୍ୟାଙ୍କ ଖାତା",
+              "Other": "ଅନ୍ୟ"
+            }
+          }
+        },
+        "highest_qualification": {
+          "title": "ଶିକ୍ଷାଗତ ଯୋଗ୍ୟତା",
+          "description": "ସର୍ବୋଚ୍ଚ ଶିକ୍ଷାଗତ ଯୋଗ୍ୟତା",
+          "enum": {
+            "10th Pass": "10ମ ପାସ୍",
+            "12th Pass": "12ଶ ପାସ୍",
+            "Diploma Pass": "ଡିପ୍ଲୋମା ପାସ୍",
+            "ITI Graduate": "ITI ପାସ୍",
+            "College Graduate": "କଲେଜ ସ୍ନାତକ",
+            "Post Graduate": "ସ୍ନାତକୋତ୍ତର",
+            "None of the above": "ଏଥିରୁ କୌଣସିଟି ନୁହେଁ"
+          }
+        }
+      }
+    },
+    "provider/profile_1.0": {
+      "title": "ଦିବ୍ୟାଙ୍ଗ ସେବା ପ୍ରଦାତା ପ୍ରୋଫାଇଲ୍ 1.0",
+      "sections": {
+        "Contact Details": "ଯୋଗାଯୋଗ ବିବରଣୀ",
+        "Organisation": "ସଂଗଠନ",
+        "Services & Coverage": "ସେବା ଓ ଅଞ୍ଚଳ",
+        "More Details": "ଅଧିକ ବିବରଣୀ"
+      },
+      "properties": {
+        "contact_name": {
+          "title": "ଯୋଗାଯୋଗ ବ୍ୟକ୍ତିଙ୍କ ନାମ"
+        },
+        "contact_phone": {
+          "title": "ଫୋନ୍"
+        },
+        "contact_email": {
+          "title": "ଇମେଲ୍"
+        },
+        "provider_category": {
+          "title": "ବର୍ଗ",
+          "description": "ଆପଣଙ୍କ ପାଇଁ ଲାଗୁ ହେଉଥିବା ବର୍ଗ ବାଛନ୍ତୁ",
+          "enum": {
+            "NGO / Trust": "NGO / ଟ୍ରଷ୍ଟ",
+            "Government Body": "ସରକାରୀ ସଂସ୍ଥା",
+            "Private Company": "ଘରୋଇ କମ୍ପାନୀ",
+            "Community Group": "ସାମୁଦାୟିକ ଗୋଷ୍ଠୀ",
+            "Private Individual Practice": "ଘରୋଇ ବ୍ୟକ୍ତିଗତ ପ୍ରାକ୍ଟିସ୍",
+            "Hospital / Clinic": "ହସ୍ପିଟାଲ୍ / କ୍ଲିନିକ୍",
+            "Educational Institution": "ଶିକ୍ଷାନୁଷ୍ଠାନ",
+            "Professional Network": "ବୃତ୍ତିଗତ ନେଟୱାର୍କ",
+            "Digital Platform": "ଡିଜିଟାଲ୍ ପ୍ଲାଟଫର୍ମ"
+          }
+        },
+        "organisation_name": {
+          "title": "ସଂଗଠନ",
+          "description": "ଆପଣଙ୍କ ସଂଗଠନର ନାମ (ବ୍ୟକ୍ତିଗତ ହେଲେ ଆପଣଙ୍କ ନାମ)"
+        },
+        "disabilities_served": {
+          "title": "କେଉଁ ଅକ୍ଷମତା ପାଇଁ ସେବା",
+          "description": "ଆପଣ କେଉଁ ପ୍ରକାରର ସେବା ଖୋଜୁଥିବା ଲୋକଙ୍କୁ ଖୋଜୁଛନ୍ତି?",
+          "items": {
+            "enum": {
+              "Acid Attack Victim": "ଏସିଡ୍ ଆକ୍ରମଣ ପୀଡ଼ିତ",
+              "Autism Spectrum Disorder": "ଅଟିଜିମ୍ ସ୍ପେକ୍ଟ୍ରମ୍ ବ୍ୟାଧି",
+              "Blindness": "ଅନ୍ଧତ୍ୱ",
+              "Cerebral Palsy": "ମସ୍ତିଷ୍କ ପକ୍ଷାଘାତ (ସେରିବ୍ରାଲ୍ ପାଲସି)",
+              "Dwarfism": "ବାମନତା",
+              "Hearing Impairment": "ଶ୍ରବଣ ଅକ୍ଷମତା",
+              "Hemophilia": "ହିମୋଫିଲିଆ",
+              "Intellectual Disability": "ବୌଦ୍ଧିକ ଅକ୍ଷମତା",
+              "Leprosy Cured": "କୁଷ୍ଠ ରୋଗମୁକ୍ତ",
+              "Locomotor Disability": "ଚଳନ ଅକ୍ଷମତା",
+              "Low Vision": "କମ୍ ଦୃଷ୍ଟି",
+              "Mental Illness": "ମାନସିକ ରୋଗ",
+              "Multiple Sclerosis": "ମଲ୍ଟିପଲ୍ ସ୍କ୍ଲେରୋସିସ୍",
+              "Muscular Dystrophy": "ମାଂସପେଶୀ କ୍ଷୟ (ମସ୍କୁଲାର୍ ଡିଷ୍ଟ୍ରଫି)",
+              "Parkinson's Disease": "ପାର୍କିନ୍ସନ୍ସ ରୋଗ",
+              "Sickle Cell Disease": "ସିକଲ୍ ସେଲ୍ ରୋଗ",
+              "Specific Learning Disabilities": "ନିର୍ଦ୍ଦିଷ୍ଟ ଶିକ୍ଷଣ ଅକ୍ଷମତା",
+              "Speech and Language Disability": "କଥା ଓ ଭାଷା ଅକ୍ଷମତା",
+              "Thalassemia": "ଥାଲାସେମିଆ",
+              "Chronic Neurological Conditions": "ଦୀର୍ଘସ୍ଥାୟୀ ସ୍ନାୟୁଗତ ରୋଗ",
+              "Deaf": "ବଧିର",
+              "Multiple Disabilities including deaf-blindness": "ବହୁବିଧ ଅକ୍ଷମତା (ବଧିର-ଅନ୍ଧତ୍ୱ ସମେତ)",
+              "Mental Retardation": "ମାନସିକ ଜଡ଼ତା"
+            }
+          }
+        },
+        "services_offered": {
+          "title": "ଦିଆଯାଉଥିବା ସେବା",
+          "description": "ଆପଣ କେଉଁ ସେବା ବା ସହାୟତା ଦିଅନ୍ତି?",
+          "items": {
+            "enum": {
+              "Assistive Devices": "ସହାୟକ ଉପକରଣ",
+              "Health & Rehabilitation": "ସ୍ୱାସ୍ଥ୍ୟ ଓ ଥଇଥାନ",
+              "Training & Skill Building": "ତାଲିମ ଓ ଦକ୍ଷତା ବିକାଶ",
+              "Scheme Application Support": "ଯୋଜନା ଆବେଦନରେ ସହାୟତା",
+              "Counselling & Mentorship": "ପରାମର୍ଶ ଓ ମାର୍ଗଦର୍ଶନ",
+              "Accessibility Support": "ସୁଗମ୍ୟତା ସହାୟତା",
+              "Employment Opportunities": "ନିଯୁକ୍ତି ସୁଯୋଗ",
+              "Scholarships": "ଛାତ୍ରବୃତ୍ତି",
+              "Financial Products (Loans/Insurance)": "ଆର୍ଥିକ ଉତ୍ପାଦ (ଋଣ/ବୀମା)",
+              "Education": "ଶିକ୍ଷା",
+              "Screening": "ସ୍କ୍ରିନିଂ (ଯାଞ୍ଚ)",
+              "Pension": "ପେନସନ୍",
+              "Documentation Support": "ଦଲିଲ ପାଇଁ ସହାୟତା",
+              "Community Support": "ସାମୁଦାୟିକ ସହାୟତା",
+              "Other": "ଅନ୍ୟ"
+            }
+          }
+        },
+        "service_cities": {
+          "title": "ସେବା ଥିବା ସହର",
+          "description": "ଯେଉଁ ସହରରେ ସେବା ଖୋଜୁଥିବା ଲୋକମାନେ ଆପଣଙ୍କ ସେବା ପାଇପାରିବେ"
+        },
+        "official_address": {
+          "title": "ସଂଗଠନର ଠିକଣା",
+          "description": "ଆପଣଙ୍କ ସଂଗଠନର ଅଫିସ୍ ବା ମୁଖ୍ୟ କାର୍ଯ୍ୟାଳୟର ଠିକଣା"
+        },
+        "service_details": {
+          "title": "ସେବା ବିବରଣୀ",
+          "description": "ଦିଆଯାଉଥିବା ସେବା, ସୁଯୋଗ ବା ସହାୟତା ବିଷୟରେ ଅଧିକ କୁହନ୍ତୁ"
+        },
+        "catalog_url": {
+          "title": "କାଟାଲଗ୍ URL",
+          "description": "ଆପଣ ଦେଉଥିବା କାଟାଲଗ୍ ବା ସେବା ତାଲିକାର URL"
+        }
+      }
+    }
+  },
+  "actions": {
+    "connect": {
+      "description": "ସେବା ଖୋଜୁଥିବା ବ୍ୟକ୍ତି ଓ ସେବା ପ୍ରଦାତାଙ୍କୁ ପରସ୍ପର ସହ ଯୋଗାଯୋଗ ଅନୁରୋଧ ପଠାଇବାକୁ ଦିଏ। ଯେକେହି ଆରମ୍ଭ କରିପାରିବେ; ପାଇଥିବା ବ୍ୟକ୍ତି ଗ୍ରହଣ ବା ପ୍ରତ୍ୟାଖ୍ୟାନ କରିପାରିବେ, କିମ୍ବା ପଠାଇଥିବା ବ୍ୟକ୍ତି ଉତ୍ତର ଆସିବା ପୂର୍ବରୁ ବାତିଲ୍ କରିପାରିବେ।",
+      "interactions": {
+        "seeker->provider": {
+          "event_schema": {
+            "title": "ସେବା ଖୋଜୁଥିବାଙ୍କଠାରୁ ସେବା ପ୍ରଦାତାଙ୍କୁ ଯୋଗାଯୋଗ ଇଭେଣ୍ଟ",
+            "properties": {
+              "status": {
+                "enum": {
+                  "created": "ତିଆରି ହୋଇଛି",
+                  "accepted": "ଗ୍ରହଣ ହୋଇଛି",
+                  "completed": "ସମ୍ପୂର୍ଣ୍ଣ ହୋଇଛି",
+                  "rejected": "ପ୍ରତ୍ୟାଖ୍ୟାନ ହୋଇଛି",
+                  "cancelled": "ବାତିଲ୍ ହୋଇଛି"
+                }
+              }
+            }
+          }
+        },
+        "provider->seeker": {
+          "event_schema": {
+            "title": "ସେବା ପ୍ରଦାତାଙ୍କଠାରୁ ସେବା ଖୋଜୁଥିବାଙ୍କୁ ଯୋଗାଯୋଗ ଇଭେଣ୍ଟ",
+            "properties": {
+              "status": {
+                "enum": {
+                  "created": "ତିଆରି ହୋଇଛି",
+                  "accepted": "ଗ୍ରହଣ ହୋଇଛି",
+                  "completed": "ସମ୍ପୂର୍ଣ୍ଣ ହୋଇଛି",
+                  "rejected": "ପ୍ରତ୍ୟାଖ୍ୟାନ ହୋଇଛି",
+                  "cancelled": "ବାତିଲ୍ ହୋଇଛି"
+                }
+              }
+            }
+          }
+        },
+        "provider->provider": {
+          "event_schema": {
+            "title": "ସେବା ପ୍ରଦାତାଙ୍କଠାରୁ ସେବା ପ୍ରଦାତାଙ୍କୁ ଯୋଗାଯୋଗ ଇଭେଣ୍ଟ",
+            "properties": {
+              "status": {
+                "enum": {
+                  "created": "ତିଆରି ହୋଇଛି",
+                  "accepted": "ଗ୍ରହଣ ହୋଇଛି",
+                  "completed": "ସମ୍ପୂର୍ଣ୍ଣ ହୋଇଛି",
+                  "rejected": "ପ୍ରତ୍ୟାଖ୍ୟାନ ହୋଇଛି",
+                  "cancelled": "ବାତିଲ୍ ହୋଇଛି"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

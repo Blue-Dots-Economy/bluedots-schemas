@@ -1,6 +1,7 @@
 {
   "display_name": "Purple Dots",
   "description": "Discovery and services network for People with Disabilities.",
+  "languages": { "default": "en", "supported": ["en", "hi", "mr", "kn", "te", "or"] },
   "schema_standard": "https://json-schema.org/draft/2020-12/schema",
   "domains": [
     {

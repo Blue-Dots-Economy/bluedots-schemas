@@ -1,0 +1,116 @@
+{
+  "_review": {
+    "pending": [
+      "/network",
+      "/domains",
+      "/schemas"
+    ]
+  },
+  "network": {
+    "display_name": "Orange Dots",
+    "description": "पर्यटन, कला और संस्कृति खोज नेटवर्क — उडुपी ज़िला (PWA + Tourist Saarthi के ज़रिए आवाज़)।"
+  },
+  "domains": {
+    "practitioner": {
+      "description": "सेवा देने वाले — सर्फ़ प्रशिक्षक, गाइड, कारीगर, होमस्टे, GI उत्पाद आपूर्तिकर्ता, मंदिर ट्रस्ट, खास अनुभव। हर आपूर्तिकर्ता / लिस्टिंग के लिए एक Orange Dot।",
+      "profile_completion_prompt": {
+        "heading": "लोग आपको ढूँढ सकें, इसके लिए अपनी लिस्टिंग पूरी करें",
+        "body": "आपकी लिस्टिंग लाइव होने के बाद ही यात्री आपका अनुभव ढूँढ और बुक कर सकते हैं। पर्यटकों तक पहुँचना शुरू करने के लिए नीचे जानकारी जोड़ें।"
+      }
+    }
+  },
+  "schemas": {
+    "practitioner/profile_1.0": {
+      "title": "Orange Dot सेवा देने वाले की लिस्टिंग 1.0",
+      "properties": {
+        "product_name": {
+          "title": "उत्पाद का नाम",
+          "description": "आपकी लिस्टिंग या अनुभव का दिखाया जाने वाला नाम।"
+        },
+        "category": {
+          "title": "श्रेणी",
+          "description": "यह किस तरह की लिस्टिंग है।",
+          "enum": {
+            "Stay": "ठहरने की जगह",
+            "Artists": "कलाकार",
+            "Activities": "गतिविधियाँ",
+            "GI Products": "GI उत्पाद",
+            "Curated Experiences": "खास अनुभव"
+          }
+        },
+        "description": {
+          "title": "विवरण",
+          "description": "आपके लिस्टिंग कार्ड पर दिखने वाला छोटा परिचय।"
+        },
+        "provider_name": {
+          "title": "प्रदाता का नाम",
+          "description": "आपके व्यवसाय या संगठन का नाम।"
+        },
+        "area": {
+          "title": "इलाका",
+          "description": "उडुपी ज़िले के अंदर का इलाका या कस्बा।"
+        },
+        "contact_phone": {
+          "title": "संपर्क फ़ोन",
+          "description": "आपका संपर्क नंबर — सबको दिखेगा ताकि यात्री सीधे आपसे संपर्क कर सकें।"
+        },
+        "website": {
+          "title": "वेबसाइट",
+          "description": "आपकी वेबसाइट, अगर हो।"
+        },
+        "email": {
+          "title": "ईमेल",
+          "description": "संपर्क ईमेल — अगर संपर्क फ़ोन नहीं है तो यह दें।"
+        },
+        "services": {
+          "title": "दी जाने वाली सेवाएँ",
+          "description": "आप क्या देते हैं।",
+          "items": {
+            "enum": {
+              "Nature & Outdoors": "प्रकृति और खुली जगहें",
+              "Adventure": "साहसिक गतिविधियाँ",
+              "Food & Culinary": "खान-पान",
+              "Culture & Heritage": "संस्कृति और विरासत",
+              "Crafts & Artisan": "शिल्प और कारीगरी"
+            }
+          }
+        },
+        "languages": {
+          "title": "भाषाएँ",
+          "description": "वे भाषाएँ जिनमें आप बात कर सकते हैं।",
+          "items": {
+            "enum": {
+              "English": "अंग्रेज़ी",
+              "Hindi": "हिंदी",
+              "Kannada": "कन्नड़",
+              "Tulu": "तुलु",
+              "Konkani": "कोंकणी",
+              "Others": "अन्य"
+            }
+          }
+        },
+        "pricing": {
+          "title": "कीमत",
+          "description": "आपकी आम कीमत की सीमा।",
+          "enum": {
+            "Economical": "किफ़ायती",
+            "Moderate": "मध्यम",
+            "Premium": "प्रीमियम"
+          }
+        },
+        "latitude": {
+          "title": "अक्षांश",
+          "description": "वैकल्पिक भौगोलिक निर्देशांक — अक्षांश।"
+        },
+        "longitude": {
+          "title": "देशांतर",
+          "description": "वैकल्पिक भौगोलिक निर्देशांक — देशांतर।"
+        },
+        "verified_by": {
+          "title": "किसने सत्यापित किया",
+          "description": "वह प्राधिकरण, संगठन या तरीका जिसने इस लिस्टिंग को सत्यापित किया।"
+        }
+      }
+    }
+  }
+}

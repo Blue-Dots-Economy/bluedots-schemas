@@ -1,0 +1,319 @@
+{
+  "_review": {
+    "pending": [
+      "/network",
+      "/domains",
+      "/schemas",
+      "/actions"
+    ]
+  },
+  "network": {
+    "display_name": "Purple Dot",
+    "description": "दिव्यांग व्यक्तींसाठी शोध आणि सेवांचे नेटवर्क."
+  },
+  "domains": {
+    "seeker": {
+      "description": "सेवा, साधने, प्रशिक्षण किंवा इतर मदत शोधणारे दिव्यांग व्यक्ती.",
+      "profile_completion_prompt": {
+        "heading": "योग्य मदत मिळवण्यासाठी तुमची प्रोफाइल पूर्ण करा",
+        "body": "तुमची प्रोफाइल लाइव्ह झाल्यावरच सेवा पुरवठादार तुम्हाला शोधू आणि तुमच्याशी जोडू शकतात. गरजेच्या सेवा आणि मदतीशी जोडले जाण्यासाठी खालील माहिती भरा."
+      }
+    },
+    "provider": {
+      "description": "दिव्यांग व्यक्तींना सेवा, साधने, प्रशिक्षण किंवा इतर मदत देणाऱ्या संस्था आणि व्यक्ती.",
+      "profile_completion_prompt": {
+        "heading": "मदत हवी असलेल्या लोकांपर्यंत पोहोचण्यासाठी तुमची प्रोफाइल पूर्ण करा",
+        "body": "तुमची प्रोफाइल लाइव्ह झाल्यावरच सेवा शोधणारे लोक तुम्हाला शोधू आणि तुमच्याशी जोडू शकतात. मदत सुरू करण्यासाठी खाली तुमची माहिती जोडा."
+      }
+    }
+  },
+  "schemas": {
+    "seeker/profile_1.0": {
+      "title": "दिव्यांग सेवा शोधणाऱ्याची प्रोफाइल 1.0",
+      "sections": {
+        "Personal Details": "वैयक्तिक माहिती",
+        "Disability Profile": "दिव्यांगत्वाची माहिती",
+        "Location": "ठिकाण",
+        "Documents & Education": "कागदपत्रे आणि शिक्षण"
+      },
+      "properties": {
+        "beneficiary_name": {
+          "title": "नाव"
+        },
+        "mobile_number": {
+          "title": "मोबाइल"
+        },
+        "email": {
+          "title": "ईमेल"
+        },
+        "age": {
+          "title": "वय"
+        },
+        "gender": {
+          "title": "लिंग",
+          "enum": {
+            "Male": "पुरुष",
+            "Female": "स्त्री",
+            "Other": "इतर",
+            "Prefer not to say": "सांगू इच्छित नाही"
+          }
+        },
+        "disability_type": {
+          "title": "दिव्यांगत्व",
+          "items": {
+            "enum": {
+              "Acid Attack Victim": "ॲसिड हल्ला पीडित",
+              "Autism Spectrum Disorder": "ऑटिझम स्पेक्ट्रम विकार",
+              "Blindness": "अंधत्व",
+              "Cerebral Palsy": "मेंदूचा पक्षाघात (सेरेब्रल पाल्सी)",
+              "Dwarfism": "बुटकेपणा",
+              "Hearing Impairment": "श्रवणदोष",
+              "Hemophilia": "हिमोफिलिया",
+              "Intellectual Disability": "बौद्धिक दिव्यांगत्व",
+              "Leprosy Cured": "कुष्ठरोगमुक्त",
+              "Locomotor Disability": "अस्थिव्यंग (चलनवलन दिव्यांगत्व)",
+              "Low Vision": "अल्पदृष्टी",
+              "Mental Illness": "मानसिक आजार",
+              "Multiple Sclerosis": "मल्टिपल स्क्लेरोसिस",
+              "Muscular Dystrophy": "स्नायूंचा ऱ्हास (मस्क्युलर डिस्ट्रॉफी)",
+              "Parkinson's Disease": "पार्किन्सन आजार",
+              "Sickle Cell Disease": "सिकल सेल आजार",
+              "Specific Learning Disabilities": "विशिष्ट अध्ययन दिव्यांगत्व",
+              "Speech and Language Disability": "वाचा आणि भाषा दिव्यांगत्व",
+              "Thalassemia": "थॅलेसेमिया",
+              "Chronic Neurological Conditions": "दीर्घकालीन मज्जासंस्थेचे आजार",
+              "Deaf": "कर्णबधिर",
+              "Multiple Disabilities including deaf-blindness": "बहुविकलांगता (कर्णबधिर-अंधत्वासह)",
+              "Mental Retardation": "मतिमंदत्व"
+            }
+          }
+        },
+        "disability_percentage": {
+          "title": "दिव्यांगत्व %"
+        },
+        "looking_for": {
+          "title": "काय हवे आहे",
+          "description": "तुम्ही काय शोधत आहात?",
+          "items": {
+            "enum": {
+              "Assistive Devices": "सहाय्यक साधने",
+              "Health & Rehabilitation": "आरोग्य आणि पुनर्वसन",
+              "Training & Skill Building": "प्रशिक्षण आणि कौशल्य विकास",
+              "Scheme Application Support": "योजना अर्जासाठी मदत",
+              "Counselling & Mentorship": "समुपदेशन आणि मार्गदर्शन",
+              "Accessibility Support": "सुगम्यता मदत",
+              "Employment Opportunities": "रोजगाराच्या संधी",
+              "Scholarships": "शिष्यवृत्ती",
+              "Financial Products (Loans/Insurance)": "आर्थिक उत्पादने (कर्ज/विमा)",
+              "Education": "शिक्षण",
+              "Screening": "तपासणी (स्क्रीनिंग)",
+              "Pension": "निवृत्तिवेतन",
+              "Documentation Support": "कागदपत्रांसाठी मदत",
+              "Community Support": "सामुदायिक मदत",
+              "Other": "इतर"
+            }
+          }
+        },
+        "looking_for_details": {
+          "title": "तपशील",
+          "description": "तुमच्या निवडीबद्दल सविस्तर सांगा"
+        },
+        "address": {
+          "title": "पत्ता",
+          "description": "पूर्ण पत्ता — घर/फ्लॅट, रस्ता, परिसर, शहर, राज्य आणि पिनकोड"
+        },
+        "documents_available": {
+          "title": "कागदपत्रे",
+          "description": "तुमच्याकडे कोणती कागदपत्रे आहेत?",
+          "items": {
+            "enum": {
+              "Aadhaar": "आधार",
+              "Income Certificate": "उत्पन्नाचा दाखला",
+              "Disability Certificate": "दिव्यांगत्व प्रमाणपत्र",
+              "School ID": "शाळेचे ओळखपत्र",
+              "Bank Account": "बँक खाते",
+              "Other": "इतर"
+            }
+          }
+        },
+        "highest_qualification": {
+          "title": "शिक्षण पात्रता",
+          "description": "सर्वोच्च शिक्षण",
+          "enum": {
+            "10th Pass": "10वी उत्तीर्ण",
+            "12th Pass": "12वी उत्तीर्ण",
+            "Diploma Pass": "डिप्लोमा उत्तीर्ण",
+            "ITI Graduate": "ITI उत्तीर्ण",
+            "College Graduate": "पदवीधर",
+            "Post Graduate": "पदव्युत्तर",
+            "None of the above": "यापैकी काहीही नाही"
+          }
+        }
+      }
+    },
+    "provider/profile_1.0": {
+      "title": "दिव्यांग सेवा पुरवठादार प्रोफाइल 1.0",
+      "sections": {
+        "Contact Details": "संपर्क तपशील",
+        "Organisation": "संस्था",
+        "Services & Coverage": "सेवा आणि क्षेत्र",
+        "More Details": "अधिक माहिती"
+      },
+      "properties": {
+        "contact_name": {
+          "title": "संपर्क व्यक्तीचे नाव"
+        },
+        "contact_phone": {
+          "title": "फोन"
+        },
+        "contact_email": {
+          "title": "ईमेल"
+        },
+        "provider_category": {
+          "title": "श्रेणी",
+          "description": "तुम्हाला लागू होणारी श्रेणी निवडा",
+          "enum": {
+            "NGO / Trust": "NGO / ट्रस्ट",
+            "Government Body": "सरकारी संस्था",
+            "Private Company": "खाजगी कंपनी",
+            "Community Group": "समुदाय गट",
+            "Private Individual Practice": "खाजगी वैयक्तिक व्यवसाय",
+            "Hospital / Clinic": "रुग्णालय / दवाखाना",
+            "Educational Institution": "शैक्षणिक संस्था",
+            "Professional Network": "व्यावसायिक नेटवर्क",
+            "Digital Platform": "डिजिटल प्लॅटफॉर्म"
+          }
+        },
+        "organisation_name": {
+          "title": "संस्था",
+          "description": "तुमच्या संस्थेचे नाव (वैयक्तिक असल्यास तुमचे नाव)"
+        },
+        "disabilities_served": {
+          "title": "कोणत्या दिव्यांगत्वासाठी सेवा",
+          "description": "तुम्ही कोणत्या प्रकारचे सेवा शोधणारे शोधत आहात?",
+          "items": {
+            "enum": {
+              "Acid Attack Victim": "ॲसिड हल्ला पीडित",
+              "Autism Spectrum Disorder": "ऑटिझम स्पेक्ट्रम विकार",
+              "Blindness": "अंधत्व",
+              "Cerebral Palsy": "मेंदूचा पक्षाघात (सेरेब्रल पाल्सी)",
+              "Dwarfism": "बुटकेपणा",
+              "Hearing Impairment": "श्रवणदोष",
+              "Hemophilia": "हिमोफिलिया",
+              "Intellectual Disability": "बौद्धिक दिव्यांगत्व",
+              "Leprosy Cured": "कुष्ठरोगमुक्त",
+              "Locomotor Disability": "अस्थिव्यंग (चलनवलन दिव्यांगत्व)",
+              "Low Vision": "अल्पदृष्टी",
+              "Mental Illness": "मानसिक आजार",
+              "Multiple Sclerosis": "मल्टिपल स्क्लेरोसिस",
+              "Muscular Dystrophy": "स्नायूंचा ऱ्हास (मस्क्युलर डिस्ट्रॉफी)",
+              "Parkinson's Disease": "पार्किन्सन आजार",
+              "Sickle Cell Disease": "सिकल सेल आजार",
+              "Specific Learning Disabilities": "विशिष्ट अध्ययन दिव्यांगत्व",
+              "Speech and Language Disability": "वाचा आणि भाषा दिव्यांगत्व",
+              "Thalassemia": "थॅलेसेमिया",
+              "Chronic Neurological Conditions": "दीर्घकालीन मज्जासंस्थेचे आजार",
+              "Deaf": "कर्णबधिर",
+              "Multiple Disabilities including deaf-blindness": "बहुविकलांगता (कर्णबधिर-अंधत्वासह)",
+              "Mental Retardation": "मतिमंदत्व"
+            }
+          }
+        },
+        "services_offered": {
+          "title": "दिल्या जाणाऱ्या सेवा",
+          "description": "तुम्ही कोणत्या सेवा किंवा मदत देता?",
+          "items": {
+            "enum": {
+              "Assistive Devices": "सहाय्यक साधने",
+              "Health & Rehabilitation": "आरोग्य आणि पुनर्वसन",
+              "Training & Skill Building": "प्रशिक्षण आणि कौशल्य विकास",
+              "Scheme Application Support": "योजना अर्जासाठी मदत",
+              "Counselling & Mentorship": "समुपदेशन आणि मार्गदर्शन",
+              "Accessibility Support": "सुगम्यता मदत",
+              "Employment Opportunities": "रोजगाराच्या संधी",
+              "Scholarships": "शिष्यवृत्ती",
+              "Financial Products (Loans/Insurance)": "आर्थिक उत्पादने (कर्ज/विमा)",
+              "Education": "शिक्षण",
+              "Screening": "तपासणी (स्क्रीनिंग)",
+              "Pension": "निवृत्तिवेतन",
+              "Documentation Support": "कागदपत्रांसाठी मदत",
+              "Community Support": "सामुदायिक मदत",
+              "Other": "इतर"
+            }
+          }
+        },
+        "service_cities": {
+          "title": "सेवा असलेली शहरे",
+          "description": "जिथे सेवा शोधणारे तुमच्या सेवा घेऊ शकतात ती शहरे"
+        },
+        "official_address": {
+          "title": "संस्थेचा पत्ता",
+          "description": "तुमच्या संस्थेच्या कार्यालयाचा किंवा मुख्यालयाचा पत्ता"
+        },
+        "service_details": {
+          "title": "सेवेचा तपशील",
+          "description": "दिली जाणारी सेवा, संधी किंवा मदत याबद्दल अधिक सांगा"
+        },
+        "catalog_url": {
+          "title": "कॅटलॉग URL",
+          "description": "तुमच्या कॅटलॉग किंवा सेवा यादीचा URL"
+        }
+      }
+    }
+  },
+  "actions": {
+    "connect": {
+      "description": "सेवा शोधणारा आणि सेवा पुरवठादार यांना एकमेकांशी जोडण्याची विनंती पाठवू देते. कोणताही पक्ष सुरुवात करू शकतो; विनंती मिळालेला स्वीकारू किंवा नाकारू शकतो, किंवा पाठवणारा उत्तर येण्याआधी रद्द करू शकतो.",
+      "interactions": {
+        "seeker->provider": {
+          "event_schema": {
+            "title": "सेवा शोधणारा ते सेवा पुरवठादार संपर्क इव्हेंट",
+            "properties": {
+              "status": {
+                "enum": {
+                  "created": "तयार केली",
+                  "accepted": "स्वीकारली",
+                  "completed": "पूर्ण झाली",
+                  "rejected": "नाकारली",
+                  "cancelled": "रद्द केली"
+                }
+              }
+            }
+          }
+        },
+        "provider->seeker": {
+          "event_schema": {
+            "title": "सेवा पुरवठादार ते सेवा शोधणारा संपर्क इव्हेंट",
+            "properties": {
+              "status": {
+                "enum": {
+                  "created": "तयार केली",
+                  "accepted": "स्वीकारली",
+                  "completed": "पूर्ण झाली",
+                  "rejected": "नाकारली",
+                  "cancelled": "रद्द केली"
+                }
+              }
+            }
+          }
+        },
+        "provider->provider": {
+          "event_schema": {
+            "title": "सेवा पुरवठादार ते सेवा पुरवठादार संपर्क इव्हेंट",
+            "properties": {
+              "status": {
+                "enum": {
+                  "created": "तयार केली",
+                  "accepted": "स्वीकारली",
+                  "completed": "पूर्ण झाली",
+                  "rejected": "नाकारली",
+                  "cancelled": "रद्द केली"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
