@@ -13,7 +13,6 @@
   },
   "domains": {
     "seeker": {
-      "label": "ఉద్యోగార్థి",
       "description": "ఉద్యోగం వెతుకుతున్న వ్యక్తులు.",
       "my_items_label": "నా చర్యలు",
       "profile_completion_prompt": {
@@ -22,7 +21,6 @@
       }
     },
     "provider": {
-      "label": "యజమాని",
       "description": "ఉద్యోగాలు పోస్ట్ చేసే యజమానులు మరియు రిక్రూటర్లు.",
       "my_items_label": "నా ఉద్యోగాలు",
       "profile_completion_prompt": {
@@ -31,7 +29,6 @@
       }
     },
     "service_provider": {
-      "label": "సేవా ప్రదాత",
       "description": "నైపుణ్య శిక్షణ, ప్లేస్‌మెంట్ మరియు కెరీర్ సేవలు అందించే శిక్షణ సంస్థలు, ఉపాధి కార్యాలయాలు మరియు సహాయ సంస్థలు.",
       "my_items_label": "నా సేవలు",
       "profile_completion_prompt": {

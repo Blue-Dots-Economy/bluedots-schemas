@@ -13,7 +13,6 @@
   },
   "domains": {
     "seeker": {
-      "label": "नौकरी चाहने वाले",
       "description": "नौकरी ढूँढ रहे लोग।",
       "my_items_label": "मेरी क्रियाएं",
       "profile_completion_prompt": {
@@ -22,7 +21,6 @@
       }
     },
     "provider": {
-      "label": "नियोक्ता",
       "description": "नौकरी पोस्ट करने वाले नियोक्ता और भर्तीकर्ता।",
       "my_items_label": "मेरी नौकरियाँ",
       "profile_completion_prompt": {
@@ -31,7 +29,6 @@
       }
     },
     "service_provider": {
-      "label": "सेवा प्रदाता",
       "description": "ट्रेनिंग संस्थान, रोज़गार कार्यालय और सहायता संगठन जो कौशल, प्लेसमेंट और करियर सेवाएँ देते हैं।",
       "my_items_label": "मेरी सेवाएँ",
       "profile_completion_prompt": {

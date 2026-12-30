@@ -13,7 +13,6 @@
   },
   "domains": {
     "seeker": {
-      "label": "ଚାକିରି ସନ୍ଧାନକାରୀ",
       "description": "ଚାକିରି ଖୋଜୁଥିବା ଲୋକ।",
       "my_items_label": "ମୋର କାର୍ଯ୍ୟ",
       "profile_completion_prompt": {
@@ -22,7 +21,6 @@
       }
     },
     "provider": {
-      "label": "ନିଯୁକ୍ତିଦାତା",
       "description": "ଚାକିରି ପୋଷ୍ଟ କରୁଥିବା ନିଯୁକ୍ତିଦାତା ଓ ରିକ୍ରୁଟର।",
       "my_items_label": "ମୋ ଚାକିରି",
       "profile_completion_prompt": {
@@ -31,7 +29,6 @@
       }
     },
     "service_provider": {
-      "label": "ସେବା ପ୍ରଦାତା",
       "description": "ଦକ୍ଷତା, ପ୍ଲେସମେଣ୍ଟ ଓ କ୍ୟାରିୟର ସେବା ଦେଉଥିବା ତାଲିମ ଅନୁଷ୍ଠାନ, ନିଯୁକ୍ତି କାର୍ଯ୍ୟାଳୟ ଓ ସହାୟତା ସଂଗଠନ।",
       "my_items_label": "ମୋ ସେବା",
       "profile_completion_prompt": {

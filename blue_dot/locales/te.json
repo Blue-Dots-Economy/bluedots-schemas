@@ -13,7 +13,6 @@
   },
   "domains": {
     "seeker": {
-      "label": "ఉద్యోగార్థి",
       "description": "ఉద్యోగం వెతుకుతున్న వ్యక్తులు.",
       "profile_completion_prompt": {
         "heading": "ఇతరులు మిమ్మల్ని కనుగొనేలా మీ ప్రొఫైల్‌ను పూర్తి చేయండి",
@@ -21,7 +20,6 @@
       }
     },
     "provider": {
-      "label": "యజమాని",
       "description": "ఉద్యోగాలు పోస్ట్ చేసే యజమానులు మరియు రిక్రూటర్లు.",
       "my_items_label": "నా ఉద్యోగాలు",
       "profile_completion_prompt": {
