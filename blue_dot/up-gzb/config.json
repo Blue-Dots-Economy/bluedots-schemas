@@ -2,12 +2,24 @@
   "domains": {
     "seeker": {
       "verification": {
-        "enabled": false
+        "enabled": true,
+        "level": "verification",
+        "bulk_upload_confirmation": "mandatory",
+        "fields": {
+          "required": ["name", "phone", "educationCategory"],
+          "optional": ["email", "workExperience", "collegeQualification"]
+        }
       }
     },
     "provider": {
       "verification": {
-        "enabled": false
+        "enabled": true,
+        "level": "verification",
+        "bulk_upload_confirmation": "optional",
+        "fields": {
+          "required": ["jobProviderName", "hiringManagerName", "hiringManagerPhoneNumber"],
+          "optional": ["companyGstOrUdyamNumber", "officialAddress", "role"]
+        }
       }
     },
     "service_provider": {
