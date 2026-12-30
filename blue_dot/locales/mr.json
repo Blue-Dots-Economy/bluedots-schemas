@@ -1,0 +1,799 @@
+{
+  "_review": {
+    "pending": [
+      "/network",
+      "/domains",
+      "/schemas",
+      "/actions"
+    ]
+  },
+  "network": {
+    "display_name": "Blue Dot",
+    "description": "नोकरी आणि भरती नेटवर्क."
+  },
+  "domains": {
+    "seeker": {
+      "description": "नोकरी शोधणारे लोक.",
+      "profile_completion_prompt": {
+        "heading": "लोकांना तुम्ही सापडावे यासाठी तुमची प्रोफाइल पूर्ण करा",
+        "body": "तुमची प्रोफाइल लाइव्ह झाल्यावरच नियोक्ते तुम्हाला शोधू आणि तुमच्याशी संपर्क करू शकतात. नोकरीच्या संधी मिळायला सुरुवात होण्यासाठी खालील माहिती भरा."
+      }
+    },
+    "provider": {
+      "description": "नोकऱ्या पोस्ट करणारे नियोक्ते आणि भरती करणारे.",
+      "profile_completion_prompt": {
+        "heading": "भरती सुरू करण्यासाठी तुमची प्रोफाइल पूर्ण करा",
+        "body": "तुमची प्रोफाइल लाइव्ह झाल्यावरच नोकरी शोधणारे तुमच्या पोस्ट पाहू आणि अर्ज करू शकतात. उमेदवारांपर्यंत पोहोचण्यासाठी खालील माहिती भरा."
+      }
+    }
+  },
+  "schemas": {
+    "seeker/profile_1.0": {
+      "title": "नोकरी शोधणाऱ्याची प्रोफाइल 1.0",
+      "sections": {
+        "Personal Details": "वैयक्तिक माहिती",
+        "Work Experience & Preferences": "कामाचा अनुभव आणि आवड",
+        "Education & Skills": "शिक्षण आणि कौशल्ये"
+      },
+      "properties": {
+        "name": {
+          "title": "पूर्ण नाव"
+        },
+        "gender": {
+          "title": "लिंग",
+          "enum": {
+            "Male": "पुरुष",
+            "Female": "स्त्री",
+            "Other": "इतर",
+            "Don't want to share": "सांगायचे नाही"
+          }
+        },
+        "location": {
+          "title": "ठिकाण"
+        },
+        "phone": {
+          "title": "मोबाइल नंबर"
+        },
+        "age": {
+          "title": "वय"
+        },
+        "workExperience": {
+          "title": "कामाचा अनुभव",
+          "enum": {
+            "Fresher": "फ्रेशर",
+            "Worked before": "आधी काम केले आहे",
+            "Returning after a break": "ब्रेकनंतर परत येत आहे"
+          }
+        },
+        "workExperienceYearsConditional": {
+          "title": "कामाच्या अनुभवाची वर्षे",
+          "enum": {
+            "0": "0",
+            "< 1 Year": "1 वर्षापेक्षा कमी",
+            "1 Year": "1 वर्ष",
+            "2 Years": "2 वर्षे",
+            "3 Years": "3 वर्षे",
+            "3-5 Years": "3-5 वर्षे",
+            "5-10 Years": "5-10 वर्षे",
+            "10-15 Years": "10-15 वर्षे",
+            "15+ Years": "15+ वर्षे",
+            "Other": "इतर"
+          }
+        },
+        "natureOfJobsInterestedIn": {
+          "title": "कोणत्या प्रकारची नोकरी हवी",
+          "enum": {
+            "Internship": "इंटर्नशिप",
+            "Apprenticeship": "अप्रेंटिसशिप",
+            "Full-time": "पूर्ण वेळ",
+            "Flexible": "लवचिक"
+          }
+        },
+        "nameOfJobRolesInterestedIn": {
+          "title": "कोणती नोकरी हवी"
+        },
+        "otherHelpNeeded": {
+          "title": "आणखी कोणती मदत हवी",
+          "enum": {
+            "Training": "प्रशिक्षण",
+            "Accommodation": "राहण्याची सोय",
+            "Travel": "प्रवासाची सोय",
+            "Other": "इतर"
+          }
+        },
+        "educationCategory": {
+          "title": "शिक्षणाचा प्रकार",
+          "description": "तुमच्या शिक्षणाचा प्रकार निवडा",
+          "enum": {
+            "School": "शाळा",
+            "College": "कॉलेज",
+            "ITI": "ITI",
+            "Polytechnic / Diploma": "पॉलिटेक्निक / डिप्लोमा",
+            "Certification": "प्रमाणपत्र",
+            "Learned Informally": "अनौपचारिकपणे शिकलो",
+            "Other Vocational Training": "इतर व्यावसायिक प्रशिक्षण"
+          }
+        },
+        "schoolQualification": {
+          "title": "शालेय पात्रता",
+          "description": "तुमची शालेय पात्रता निवडा",
+          "enum": {
+            "10th": "10वी",
+            "12th": "12वी",
+            "Other": "इतर"
+          }
+        },
+        "schoolQualificationOther": {
+          "title": "इतर शालेय पात्रता",
+          "description": "कृपया तुमची शालेय पात्रता सांगा"
+        },
+        "collegeQualification": {
+          "title": "कॉलेज पात्रता",
+          "description": "तुमची कॉलेज पात्रता निवडा",
+          "enum": {
+            "B.Tech/B.E.": "B.Tech/B.E.",
+            "B.Com": "B.Com",
+            "B.A.": "B.A.",
+            "B.B.A": "B.B.A",
+            "Other": "इतर"
+          }
+        },
+        "collegeQualificationOther": {
+          "title": "इतर कॉलेज पात्रता",
+          "description": "कृपया तुमची कॉलेज पात्रता सांगा"
+        },
+        "itiTrade": {
+          "title": "ITI ट्रेड",
+          "description": "तुमचा ITI ट्रेड निवडा",
+          "enum": {
+            "Additive Manufacturing Technician Three D Painting": "Additive Manufacturing Technician Three D Painting",
+            "Additive Manufacturing Technician Three D Printing (NSQF)": "Additive Manufacturing Technician Three D Printing (NSQF)",
+            "ADVANCED CNC MACHINING TECHNICIAN (NSQF)": "ADVANCED CNC MACHINING TECHNICIAN (NSQF)",
+            "Aeronautical Structure and Equipment Fitter (NSQF)": "Aeronautical Structure and Equipment Fitter (NSQF)",
+            "Agro Processing (NSQF)": "Agro Processing (NSQF)",
+            "Architectural Draughtsman (NSQF)": "Architectural Draughtsman (NSQF)",
+            "Artificial Intelligence Programming Assistant (NSQF)": "Artificial Intelligence Programming Assistant (NSQF)",
+            "ARTISAN USING ADVANCED TOOL (NSQF)": "ARTISAN USING ADVANCED TOOL (NSQF)",
+            "Attendant Operator (Chemical Plant) (NSQF)": "Attendant Operator (Chemical Plant) (NSQF)",
+            "Baker and Confectioner (NSQF)": "Baker and Confectioner (NSQF)",
+            "Bamboo Works (NSQF)": "Bamboo Works (NSQF)",
+            "BASIC DESIGNER AND VIRTUAL VERIFIER (MECHANICAL) (NSQF)": "BASIC DESIGNER AND VIRTUAL VERIFIER (MECHANICAL) (NSQF)",
+            "Catering & Hospitality Assistant (NSQF)": "Catering & Hospitality Assistant (NSQF)",
+            "CENTRAL AIRCONDITION PLANT MECHANIC(NSQF)": "CENTRAL AIRCONDITION PLANT MECHANIC(NSQF)",
+            "Civil Engineer Assistant (NSQF)": "Civil Engineer Assistant (NSQF)",
+            "Computer Aided Embroidery And Designing (NSQF)": "Computer Aided Embroidery And Designing (NSQF)",
+            "Computer Aided Manufacturing (CAM) Programmer (NSQF)": "Computer Aided Manufacturing (CAM) Programmer (NSQF)",
+            "Computer Hardware & Network Maintenance (NSQF)": "Computer Hardware & Network Maintenance (NSQF)",
+            "Computer Operator & Programming Assistant (VI & OD) (NSQF)": "Computer Operator & Programming Assistant (VI & OD) (NSQF)",
+            "Computer Operator and Programming Assistant": "Computer Operator and Programming Assistant",
+            "Computer Operator and Programming Assistant (NSQF)": "Computer Operator and Programming Assistant (NSQF)",
+            "Cosmetology (NSQF)": "Cosmetology (NSQF)",
+            "Cutting & Sewing (VI & OD) (NSQF)": "Cutting & Sewing (VI & OD) (NSQF)",
+            "Dairying": "Dairying",
+            "Dairying(NSQF)": "Dairying(NSQF)",
+            "Data Base System Assistant (NSQF)": "Data Base System Assistant (NSQF)",
+            "Data Entry Operator (NSQF)": "Data Entry Operator (NSQF)",
+            "Dental Laboratory Equipment Technician (NSQF)": "Dental Laboratory Equipment Technician (NSQF)",
+            "Desk Top Publishing Operator (NSQF)": "Desk Top Publishing Operator (NSQF)",
+            "Desktop Publishing Operator (VI & OD) (NSQF)": "Desktop Publishing Operator (VI & OD) (NSQF)",
+            "Desktop Publishing Operator (VI) (NSQF)": "Desktop Publishing Operator (VI) (NSQF)",
+            "Digital Photographer (NSQF)": "Digital Photographer (NSQF)",
+            "Domestic Painter (NSQF)": "Domestic Painter (NSQF)",
+            "Draftsman Civil (NSQF)": "Draftsman Civil (NSQF)",
+            "Draughtsman (Civil) (NSQF)": "Draughtsman (Civil) (NSQF)",
+            "Draughtsman (Mechanical) (NSQF)": "Draughtsman (Mechanical) (NSQF)",
+            "Dress Making (NSQF)": "Dress Making (NSQF)",
+            "Driver Cum Mechanic (NSQF)": "Driver Cum Mechanic (NSQF)",
+            "Drone Pilot ( Junior) (NSQF)": "Drone Pilot ( Junior) (NSQF)",
+            "Drone Technician(NSQF)": "Drone Technician(NSQF)",
+            "Early Childhood Educator": "Early Childhood Educator",
+            "Early Childhood Educator(NSQF)": "Early Childhood Educator(NSQF)",
+            "Electrician": "Electrician",
+            "Electrician (NSQF)": "Electrician (NSQF)",
+            "Electrician Power Distribution (NSQF)": "Electrician Power Distribution (NSQF)",
+            "Electronics Mechanic (NSQF)": "Electronics Mechanic (NSQF)",
+            "Electroplater": "Electroplater",
+            "Electroplater (NSQF)": "Electroplater (NSQF)",
+            "Event Management Assitant (NSQF)": "Event Management Assitant (NSQF)",
+            "Fashion Design & Technology (NSQF)": "Fashion Design & Technology (NSQF)",
+            "Fibre to Home Technician (NSQF)": "Fibre to Home Technician (NSQF)",
+            "Finance Executive (NSQF)": "Finance Executive (NSQF)",
+            "Fire Technology and Industrial Safety Management (NSQF)": "Fire Technology and Industrial Safety Management (NSQF)",
+            "Firemen (NSQF)": "Firemen (NSQF)",
+            "Fitter": "Fitter",
+            "Fitter (NSQF)": "Fitter (NSQF)",
+            "Floriculture & Landscaping (NSQF)": "Floriculture & Landscaping (NSQF)",
+            "Food & Beverages Services Assistant (NSQF)": "Food & Beverages Services Assistant (NSQF)",
+            "Food Beverage (NSQF)": "Food Beverage (NSQF)",
+            "Food Production (General) (NSQF)": "Food Production (General) (NSQF)",
+            "Footwear maker (NSQF)": "Footwear maker (NSQF)",
+            "Foundryman": "Foundryman",
+            "Foundryman (NSQF)": "Foundryman (NSQF)",
+            "Front Office Assistant (NSQF)": "Front Office Assistant (NSQF)",
+            "Fruit and Vegetable Processor (NSQF)": "Fruit and Vegetable Processor (NSQF)",
+            "Geo Informatics Assitant (NSQF)": "Geo Informatics Assitant (NSQF)",
+            "Geriatric (Old Age) Care (NSQF)": "Geriatric (Old Age) Care (NSQF)",
+            "Hair & Skin Care (VI & OD) (NSQF)": "Hair & Skin Care (VI & OD) (NSQF)",
+            "Health Safety & Environment (NSQF)": "Health Safety & Environment (NSQF)",
+            "Health Sanitary Inspector (NSQF)": "Health Sanitary Inspector (NSQF)",
+            "Horticulture (NSQF)": "Horticulture (NSQF)",
+            "Horticulture (P)": "Horticulture (P)",
+            "Hospital House Keeping (NSQF)": "Hospital House Keeping (NSQF)",
+            "House Keeper (NSQF)": "House Keeper (NSQF)",
+            "Human Resource Executive (NSQF)": "Human Resource Executive (NSQF)",
+            "In Plant Logistics Assistant (NSQF)": "In Plant Logistics Assistant (NSQF)",
+            "Industrial Painter (NSQF)": "Industrial Painter (NSQF)",
+            "INDUSTRIAL ROBOTICS AND DIGITAL MANUFACTURING TECHNICIAN (NSQF)": "INDUSTRIAL ROBOTICS AND DIGITAL MANUFACTURING TECHNICIAN (NSQF)",
+            "Information Communication Technology System Maintenance (NSQF)": "Information Communication Technology System Maintenance (NSQF)",
+            "Information Technology (NSQF)": "Information Technology (NSQF)",
+            "Instrument Mechanic (Chemical Plant) (NSQF)": "Instrument Mechanic (Chemical Plant) (NSQF)",
+            "Instrument Mechanic (NSQF)": "Instrument Mechanic (NSQF)",
+            "Interior Decoration and Designing (P)": "Interior Decoration and Designing (P)",
+            "Interior Design & Decoration (NSQF)": "Interior Design & Decoration (NSQF)",
+            "IoT Technician (Smart Agriculture)(NSQF)": "IoT Technician (Smart Agriculture)(NSQF)",
+            "IoT Technician (Smart City)(NSQF)": "IoT Technician (Smart City)(NSQF)",
+            "IoT Technician (Smart healthcare)(NSQF)": "IoT Technician (Smart healthcare)(NSQF)",
+            "Laboratory Assistant (Chemical Plant) (NSQF)": "Laboratory Assistant (Chemical Plant) (NSQF)",
+            "Leather Goods Maker (NSQF)": "Leather Goods Maker (NSQF)",
+            "Lift and Escalator Mechanic (NSQF)": "Lift and Escalator Mechanic (NSQF)",
+            "Lift Mechanic (P)": "Lift Mechanic (P)",
+            "Machinist (Grinder) (NSQF)": "Machinist (Grinder) (NSQF)",
+            "Machinist (NSQF)": "Machinist (NSQF)",
+            "Maintenance Mechanic (Chemical Plant) (NSQF)": "Maintenance Mechanic (Chemical Plant) (NSQF)",
+            "MANUFACTURING PROCESS CONTROL AND AUTOMATION (NSQF)": "MANUFACTURING PROCESS CONTROL AND AUTOMATION (NSQF)",
+            "Marine Engine Fitter (NSQF)": "Marine Engine Fitter (NSQF)",
+            "Marine Fitter (NSQF)": "Marine Fitter (NSQF)",
+            "Marketing Executive (NSQF)": "Marketing Executive (NSQF)",
+            "Mason (Building Constructor) (NSQF)": "Mason (Building Constructor) (NSQF)",
+            "Mechanic (Motor Vehicle) (NSQF)": "Mechanic (Motor Vehicle) (NSQF)",
+            "Mechanic (Tractor) (NSQF)": "Mechanic (Tractor) (NSQF)",
+            "Mechanic Agriculture Machinery (NSQF)": "Mechanic Agriculture Machinery (NSQF)",
+            "Mechanic Auto Body Painting (NSQF)": "Mechanic Auto Body Painting (NSQF)",
+            "Mechanic Auto Body Repair (NSQF)": "Mechanic Auto Body Repair (NSQF)",
+            "Mechanic Auto Electrical and Electronics (NSQF)": "Mechanic Auto Electrical and Electronics (NSQF)",
+            "Mechanic Consumer Electronics Appliances (NSQF)": "Mechanic Consumer Electronics Appliances (NSQF)",
+            "Mechanic Diesel (NSQF)": "Mechanic Diesel (NSQF)",
+            "MECHANIC ELECTRIC VEHICLE (NSQF)": "MECHANIC ELECTRIC VEHICLE (NSQF)",
+            "Mechanic Lens/Prism Grinding (NSQF)": "Mechanic Lens/Prism Grinding (NSQF)",
+            "Mechanic Machine Tool Maintenance (NSQF)": "Mechanic Machine Tool Maintenance (NSQF)",
+            "Mechanic Mechatronics (NSQF)": "Mechanic Mechatronics (NSQF)",
+            "Mechanic Mining Machinery (NSQF)": "Mechanic Mining Machinery (NSQF)",
+            "Mechanic Two & Three Wheeler (NSQF)": "Mechanic Two & Three Wheeler (NSQF)",
+            "Metal Cutting Attendant (VI) (NSQF)": "Metal Cutting Attendant (VI) (NSQF)",
+            "Milk & Milk Product Technician (NSQF)": "Milk & Milk Product Technician (NSQF)",
+            "Multimedia Animation & Special Effects (NSQF)": "Multimedia Animation & Special Effects (NSQF)",
+            "Operator Advanced Machine Tools (NSQF)": "Operator Advanced Machine Tools (NSQF)",
+            "Painter General (NSQF)": "Painter General (NSQF)",
+            "Photographer (NSQF)": "Photographer (NSQF)",
+            "Physiotherapy Technician (NSQF)": "Physiotherapy Technician (NSQF)",
+            "Plumbing": "Plumbing",
+            "Plastic Processing Operator (NSQF)": "Plastic Processing Operator (NSQF)",
+            "Plumber (NSQF)": "Plumber (NSQF)",
+            "Pump Operator-Cum-Mechanic (NSQF)": "Pump Operator-Cum-Mechanic (NSQF)",
+            "Radiology - Technician (NSQF)": "Radiology - Technician (NSQF)",
+            "Radiology Technician (NSQF)": "Radiology Technician (NSQF)",
+            "REFRIGERATION AND AIR CONDITIONING TECHNICIAN(NSQF)": "REFRIGERATION AND AIR CONDITIONING TECHNICIAN(NSQF)",
+            "Secretarial Practice (English) (NSQF)": "Secretarial Practice (English) (NSQF)",
+            "Sewing Technology (NSQF)": "Sewing Technology (NSQF)",
+            "Sheet Metal Worker (NSQF)": "Sheet Metal Worker (NSQF)",
+            "Smartphone Technician Cum App Tester (NSQF)": "Smartphone Technician Cum App Tester (NSQF)",
+            "Software Testing Assistant (NSQF)": "Software Testing Assistant (NSQF)",
+            "Soil Testing and Crop Technician (NSQF)": "Soil Testing and Crop Technician (NSQF)",
+            "Solar Technician (Electrical) (NSQF)": "Solar Technician (Electrical) (NSQF)",
+            "Solar Technician (NSQF)": "Solar Technician (NSQF)",
+            "Spa Therapy (NSQF)": "Spa Therapy (NSQF)",
+            "Spinning Technician (NSQF)": "Spinning Technician (NSQF)",
+            "Stenographer & Secretarial Assistant (English) (NSQF)": "Stenographer & Secretarial Assistant (English) (NSQF)",
+            "Stenographer & Secretarial Assistant (Hindi) (NSQF)": "Stenographer & Secretarial Assistant (Hindi) (NSQF)",
+            "Stone Mining Machine Operator (NSQF)": "Stone Mining Machine Operator (NSQF)",
+            "Stone Processing Machine Operator (NSQF)": "Stone Processing Machine Operator (NSQF)",
+            "Surface Ornamentation Techniques (Embroidery) (NSQF)": "Surface Ornamentation Techniques (Embroidery) (NSQF)",
+            "Surveyor": "Surveyor",
+            "Surveyor (NSQF)": "Surveyor (NSQF)",
+            "Surveyor (Two Years)": "Surveyor (Two Years)",
+            "Technician Electronics System Design and Repair (NSQF)": "Technician Electronics System Design and Repair (NSQF)",
+            "Technician Mechatronics (NSQF)": "Technician Mechatronics (NSQF)",
+            "TECHNICIAN MEDICAL ELECTRONICS(NSQF)": "TECHNICIAN MEDICAL ELECTRONICS(NSQF)",
+            "Technician Power Electronics System (NSQF)": "Technician Power Electronics System (NSQF)",
+            "Textile Mechatronics (NSQF)": "Textile Mechatronics (NSQF)",
+            "Textile Wet Processing Technician (NSQF)": "Textile Wet Processing Technician (NSQF)",
+            "Tool & Die Maker (Dies & Moulds) (NSQF)": "Tool & Die Maker (Dies & Moulds) (NSQF)",
+            "Tool & Die Maker (Press Tools, Jigs & Fixtures)": "Tool & Die Maker (Press Tools, Jigs & Fixtures)",
+            "Tool & Die Maker (Press Tools, Jigs & Fixtures) (NSQF)": "Tool & Die Maker (Press Tools, Jigs & Fixtures) (NSQF)",
+            "Tourist Guide (NSQF)": "Tourist Guide (NSQF)",
+            "Travel & Tour Assistant (NSQF)": "Travel & Tour Assistant (NSQF)",
+            "Turner (NSQF)": "Turner (NSQF)",
+            "Vessel Navigator (NSQF)": "Vessel Navigator (NSQF)",
+            "Warehouse Technician (NSQF)": "Warehouse Technician (NSQF)",
+            "Weaving Technician (NSQF)": "Weaving Technician (NSQF)",
+            "Weaving Technician for Silk & Woolen Fabrics (NSQF)": "Weaving Technician for Silk & Woolen Fabrics (NSQF)",
+            "Welder (Fabrication & Fitting) (NSQF)": "Welder (Fabrication & Fitting) (NSQF)",
+            "Welder (GMAW & GTAW) (NSQF)": "Welder (GMAW & GTAW) (NSQF)",
+            "Welder (NSQF)": "Welder (NSQF)",
+            "Welder (Pipe) (NSQF)": "Welder (Pipe) (NSQF)",
+            "Welder (Structural) (NSQF)": "Welder (Structural) (NSQF)",
+            "Welder (Welding & Inspection) (NSQF)": "Welder (Welding & Inspection) (NSQF)",
+            "Wireman (NSQF)": "Wireman (NSQF)",
+            "Wood Work Technician (NSQF)": "Wood Work Technician (NSQF)",
+            "Other": "इतर"
+          }
+        },
+        "itiTradeOther": {
+          "title": "इतर ITI ट्रेड",
+          "description": "कृपया तुमचा ITI ट्रेड सांगा"
+        },
+        "vocationalTrainingOther": {
+          "title": "इतर व्यावसायिक प्रशिक्षण",
+          "description": "कृपया तुमचे व्यावसायिक प्रशिक्षण सांगा"
+        },
+        "polytechnicDiploma": {
+          "title": "पॉलिटेक्निक / डिप्लोमा",
+          "description": "तुमचा पॉलिटेक्निक/डिप्लोमा निवडा",
+          "enum": {
+            "Diploma in Mechanical": "मेकॅनिकलमध्ये डिप्लोमा",
+            "Diploma in Electrical": "इलेक्ट्रिकलमध्ये डिप्लोमा",
+            "Diploma in Electronics": "इलेक्ट्रॉनिक्समध्ये डिप्लोमा",
+            "Diploma in Civil": "सिव्हिलमध्ये डिप्लोमा",
+            "Diploma in Computer Science": "कॉम्प्युटर सायन्समध्ये डिप्लोमा",
+            "Diploma in Automobile": "ऑटोमोबाइलमध्ये डिप्लोमा",
+            "Diploma in Others": "इतर विषयात डिप्लोमा"
+          }
+        },
+        "polytechnicDiplomaOther": {
+          "title": "इतर डिप्लोमा",
+          "description": "कृपया तुमचा डिप्लोमा सांगा"
+        },
+        "certificationDetails": {
+          "title": "प्रमाणपत्राची माहिती",
+          "description": "कृपया तुमचे प्रमाणपत्र किंवा अनौपचारिकपणे शिकलेली कौशल्ये सांगा"
+        },
+        "itiInstitute": {
+          "title": "कॉलेज / संस्थेचे नाव",
+          "description": "कृपया तुमच्या कॉलेजचे किंवा संस्थेचे नाव सांगा",
+          "placeholder": "कृपया तुमच्या कॉलेजचे किंवा संस्थेचे नाव सांगा"
+        },
+        "nameOfLastRoleHeld": {
+          "title": "शेवटच्या नोकरीतील पद",
+          "description": "तुमच्या शेवटच्या पदाचे नाव लिहा",
+          "placeholder": "तुमच्या शेवटच्या पदाचे नाव लिहा"
+        },
+        "languageSpoken": {
+          "title": "बोलल्या जाणाऱ्या भाषा",
+          "description": "तुम्हाला येणाऱ्या सर्व भाषा निवडा",
+          "placeholder": "तुम्हाला येणाऱ्या सर्व भाषा निवडा",
+          "items": {
+            "enum": {
+              "Assamese": "आसामी (অসমীয়া)",
+              "Bengali": "बंगाली (বাংলা)",
+              "Bodo": "बोडो (बड़ो)",
+              "Dogri": "डोगरी",
+              "English": "इंग्रजी",
+              "Gujarati": "गुजराती (ગુજરાતી)",
+              "Hindi": "हिंदी (हिन्दी)",
+              "Kannada": "कन्नड (ಕನ್ನಡ)",
+              "Kashmiri": "काश्मिरी (कॉशुर)",
+              "Konkani": "कोंकणी",
+              "Maithili": "मैथिली",
+              "Malayalam": "मल्याळम (മലയാളം)",
+              "Manipuri": "मणिपुरी (মৈতৈলোন্)",
+              "Marathi": "मराठी",
+              "Mizo": "मिझो (Mizo ṭawng)",
+              "Nepali": "नेपाळी (नेपाली)",
+              "Odia": "ओडिया (ଓଡ଼ିଆ)",
+              "Punjabi": "पंजाबी (ਪੰਜਾਬੀ)",
+              "Sanskrit": "संस्कृत (संस्कृतम्)",
+              "Santali": "संथाली (ᱥᱟᱱᱛᱟᱲᱤ)",
+              "Sindhi": "सिंधी (سنڌي)",
+              "Tamil": "तमिळ (தமிழ்)",
+              "Telugu": "तेलुगू (తెలుగు)",
+              "Urdu": "उर्दू (اردو)"
+            }
+          }
+        }
+      }
+    },
+    "provider/job_posting_1.0": {
+      "title": "नोकरी पोस्ट 1.0",
+      "sections": {
+        "Job Details": "नोकरीची माहिती",
+        "Hiring Contact": "भरती संपर्क",
+        "Compensation": "पगार",
+        "Candidate Requirements": "उमेदवाराच्या अटी"
+      },
+      "properties": {
+        "jobProviderName": {
+          "title": "कंपनीचे नाव"
+        },
+        "jobProviderLocation": {
+          "title": "नोकरीचे ठिकाण"
+        },
+        "hiringManagerName": {
+          "title": "हायरिंग मॅनेजरचे नाव"
+        },
+        "hiringManagerPhoneNumber": {
+          "title": "हायरिंग मॅनेजरचा फोन नंबर"
+        },
+        "hiringManagerEmail": {
+          "title": "हायरिंग मॅनेजरचा ईमेल"
+        },
+        "role": {
+          "title": "पद"
+        },
+        "positions": {
+          "title": "रिक्त जागा"
+        },
+        "natureOfJob": {
+          "title": "नोकरीचा प्रकार",
+          "enum": {
+            "Internship": "इंटर्नशिप",
+            "Apprenticeship": "अप्रेंटिसशिप",
+            "Full-time": "पूर्ण वेळ",
+            "Flexible": "लवचिक",
+            "Not Available": "उपलब्ध नाही"
+          }
+        },
+        "stipendMin": {
+          "title": "दरमहा हातात मिळणारे स्टायपेंड (INR) किमान"
+        },
+        "stipendMax": {
+          "title": "दरमहा हातात मिळणारे स्टायपेंड (INR) कमाल"
+        },
+        "salaryMin": {
+          "title": "दरमहा हातात मिळणारा पगार (INR) किमान"
+        },
+        "salaryMax": {
+          "title": "दरमहा हातात मिळणारा पगार (INR) कमाल"
+        },
+        "taskRateMin": {
+          "title": "प्रति काम (INR) किमान"
+        },
+        "taskRateMax": {
+          "title": "प्रति काम (INR) कमाल"
+        },
+        "candidateExperienceType": {
+          "title": "उमेदवाराचा प्रकार",
+          "description": "आधीच्या कामाच्या अनुभवावरून तुम्हाला कोणत्या प्रकारचा उमेदवार हवा आहे, तो पर्याय निवडा",
+          "enum": {
+            "Fresher": "फ्रेशर",
+            "Worked before": "आधी काम केले आहे",
+            "Returning after a break": "ब्रेकनंतर परत येत आहे"
+          }
+        },
+        "minEducationalInstitute": {
+          "title": "किमान सर्वोच्च शिक्षण संस्था",
+          "description": "उमेदवाराने शिकलेल्या सर्वोच्च शिक्षण संस्थेचा अपेक्षित किमान स्तर निवडा",
+          "enum": {
+            "None": "काहीही नाही",
+            "School": "शाळा",
+            "College": "कॉलेज",
+            "ITI": "ITI",
+            "Polytechnic/Diploma": "पॉलिटेक्निक/डिप्लोमा",
+            "Other Vocational Training": "इतर व्यावसायिक प्रशिक्षण",
+            "Certifications": "प्रमाणपत्रे",
+            "Learned Informally": "अनौपचारिकपणे शिकलो"
+          }
+        },
+        "workExperienceYears": {
+          "title": "कामाचा अनुभव (वर्षे)",
+          "description": "कामाच्या अनुभवाची अपेक्षित किमान वर्षे",
+          "enum": {
+            "0": "0",
+            "< 1 Year": "1 वर्षापेक्षा कमी",
+            "1 Year": "1 वर्ष",
+            "2 Years": "2 वर्षे",
+            "3 Years": "3 वर्षे",
+            "3-5 Years": "3-5 वर्षे",
+            "5-10 Years": "5-10 वर्षे",
+            "10-15 Years": "10-15 वर्षे",
+            "15+ Years": "15+ वर्षे",
+            "Other": "इतर"
+          }
+        },
+        "lastRoleHeld": {
+          "title": "शेवटच्या नोकरीतील पद",
+          "description": "उमेदवाराने शेवटी कोणत्या पदांवर काम केलेले असावे, त्यांची नावे लिहा",
+          "placeholder": "उमेदवाराने शेवटी कोणत्या पदांवर काम केलेले असावे, त्यांची नावे लिहा"
+        },
+        "title": {
+          "title": "नोकरीचे नाव",
+          "description": "नोकरीचे नाव (बदलता येते)"
+        },
+        "minQualificationSchool": {
+          "title": "किमान सर्वोच्च पात्रता (शाळा)",
+          "description": "पूर्ण केलेली सर्वोच्च शालेय इयत्ता निवडा",
+          "enum": {
+            "10th": "10वी",
+            "12th": "12वी",
+            "Other": "इतर"
+          }
+        },
+        "minQualificationSchoolOther": {
+          "title": "इतर शालेय पात्रता लिहा",
+          "description": "कृपया तुमची इतर शालेय पात्रता सांगा"
+        },
+        "minQualificationCollege": {
+          "title": "किमान सर्वोच्च पात्रता (कॉलेज)",
+          "description": "पूर्ण केलेली सर्वोच्च पदवी निवडा",
+          "enum": {
+            "B.Tech/B.E.": "B.Tech/B.E.",
+            "B.Com": "B.Com",
+            "B.A.": "B.A.",
+            "B.B.A": "B.B.A",
+            "Other": "इतर"
+          }
+        },
+        "minQualificationCollegeOther": {
+          "title": "इतर कॉलेज पात्रता लिहा",
+          "description": "कृपया तुमची इतर कॉलेज पात्रता सांगा"
+        },
+        "minQualificationVocational": {
+          "title": "किमान सर्वोच्च पात्रता (ट्रेड)",
+          "description": "विशिष्ट ट्रेड किंवा व्यावसायिक कौशल्य लिहा (उदा., इलेक्ट्रिशियन, फिटर)",
+          "items": {
+            "enum": {
+              "Additive Manufacturing Technician Three D Painting": "Additive Manufacturing Technician Three D Painting",
+              "Additive Manufacturing Technician Three D Printing (NSQF)": "Additive Manufacturing Technician Three D Printing (NSQF)",
+              "ADVANCED CNC MACHINING TECHNICIAN (NSQF)": "ADVANCED CNC MACHINING TECHNICIAN (NSQF)",
+              "Aeronautical Structure and Equipment Fitter (NSQF)": "Aeronautical Structure and Equipment Fitter (NSQF)",
+              "Agro Processing (NSQF)": "Agro Processing (NSQF)",
+              "Architectural Draughtsman (NSQF)": "Architectural Draughtsman (NSQF)",
+              "Artificial Intelligence Programming Assistant (NSQF)": "Artificial Intelligence Programming Assistant (NSQF)",
+              "ARTISAN USING ADVANCED TOOL (NSQF)": "ARTISAN USING ADVANCED TOOL (NSQF)",
+              "Attendant Operator (Chemical Plant) (NSQF)": "Attendant Operator (Chemical Plant) (NSQF)",
+              "Baker and Confectioner (NSQF)": "Baker and Confectioner (NSQF)",
+              "Bamboo Works (NSQF)": "Bamboo Works (NSQF)",
+              "BASIC DESIGNER AND VIRTUAL VERIFIER (MECHANICAL) (NSQF)": "BASIC DESIGNER AND VIRTUAL VERIFIER (MECHANICAL) (NSQF)",
+              "Catering & Hospitality Assistant (NSQF)": "Catering & Hospitality Assistant (NSQF)",
+              "CENTRAL AIRCONDITION PLANT MECHANIC(NSQF)": "CENTRAL AIRCONDITION PLANT MECHANIC(NSQF)",
+              "Civil Engineer Assistant (NSQF)": "Civil Engineer Assistant (NSQF)",
+              "Computer Aided Embroidery And Designing (NSQF)": "Computer Aided Embroidery And Designing (NSQF)",
+              "Computer Aided Manufacturing (CAM) Programmer (NSQF)": "Computer Aided Manufacturing (CAM) Programmer (NSQF)",
+              "Computer Hardware & Network Maintenance (NSQF)": "Computer Hardware & Network Maintenance (NSQF)",
+              "Computer Operator & Programming Assistant (VI & OD) (NSQF)": "Computer Operator & Programming Assistant (VI & OD) (NSQF)",
+              "Computer Operator and Programming Assistant": "Computer Operator and Programming Assistant",
+              "Computer Operator and Programming Assistant (NSQF)": "Computer Operator and Programming Assistant (NSQF)",
+              "Cosmetology (NSQF)": "Cosmetology (NSQF)",
+              "Cutting & Sewing (VI & OD) (NSQF)": "Cutting & Sewing (VI & OD) (NSQF)",
+              "Dairying": "Dairying",
+              "Dairying(NSQF)": "Dairying(NSQF)",
+              "Data Base System Assistant (NSQF)": "Data Base System Assistant (NSQF)",
+              "Data Entry Operator (NSQF)": "Data Entry Operator (NSQF)",
+              "Dental Laboratory Equipment Technician (NSQF)": "Dental Laboratory Equipment Technician (NSQF)",
+              "Desk Top Publishing Operator (NSQF)": "Desk Top Publishing Operator (NSQF)",
+              "Desktop Publishing Operator (VI & OD) (NSQF)": "Desktop Publishing Operator (VI & OD) (NSQF)",
+              "Desktop Publishing Operator (VI) (NSQF)": "Desktop Publishing Operator (VI) (NSQF)",
+              "Digital Photographer (NSQF)": "Digital Photographer (NSQF)",
+              "Domestic Painter (NSQF)": "Domestic Painter (NSQF)",
+              "Draftsman Civil (NSQF)": "Draftsman Civil (NSQF)",
+              "Draughtsman (Civil) (NSQF)": "Draughtsman (Civil) (NSQF)",
+              "Draughtsman (Mechanical) (NSQF)": "Draughtsman (Mechanical) (NSQF)",
+              "Dress Making (NSQF)": "Dress Making (NSQF)",
+              "Driver Cum Mechanic (NSQF)": "Driver Cum Mechanic (NSQF)",
+              "Drone Pilot ( Junior) (NSQF)": "Drone Pilot ( Junior) (NSQF)",
+              "Drone Technician(NSQF)": "Drone Technician(NSQF)",
+              "Early Childhood Educator": "Early Childhood Educator",
+              "Early Childhood Educator(NSQF)": "Early Childhood Educator(NSQF)",
+              "Electrician": "Electrician",
+              "Electrician (NSQF)": "Electrician (NSQF)",
+              "Electrician Power Distribution (NSQF)": "Electrician Power Distribution (NSQF)",
+              "Electronics Mechanic (NSQF)": "Electronics Mechanic (NSQF)",
+              "Electroplater": "Electroplater",
+              "Electroplater (NSQF)": "Electroplater (NSQF)",
+              "Event Management Assitant (NSQF)": "Event Management Assitant (NSQF)",
+              "Fashion Design & Technology (NSQF)": "Fashion Design & Technology (NSQF)",
+              "Fibre to Home Technician (NSQF)": "Fibre to Home Technician (NSQF)",
+              "Finance Executive (NSQF)": "Finance Executive (NSQF)",
+              "Fire Technology and Industrial Safety Management (NSQF)": "Fire Technology and Industrial Safety Management (NSQF)",
+              "Firemen (NSQF)": "Firemen (NSQF)",
+              "Fitter": "Fitter",
+              "Fitter (NSQF)": "Fitter (NSQF)",
+              "Floriculture & Landscaping (NSQF)": "Floriculture & Landscaping (NSQF)",
+              "Food & Beverages Services Assistant (NSQF)": "Food & Beverages Services Assistant (NSQF)",
+              "Food Beverage (NSQF)": "Food Beverage (NSQF)",
+              "Food Production (General) (NSQF)": "Food Production (General) (NSQF)",
+              "Footwear maker (NSQF)": "Footwear maker (NSQF)",
+              "Foundryman": "Foundryman",
+              "Foundryman (NSQF)": "Foundryman (NSQF)",
+              "Front Office Assistant (NSQF)": "Front Office Assistant (NSQF)",
+              "Fruit and Vegetable Processor (NSQF)": "Fruit and Vegetable Processor (NSQF)",
+              "Geo Informatics Assitant (NSQF)": "Geo Informatics Assitant (NSQF)",
+              "Geriatric (Old Age) Care (NSQF)": "Geriatric (Old Age) Care (NSQF)",
+              "Hair & Skin Care (VI & OD) (NSQF)": "Hair & Skin Care (VI & OD) (NSQF)",
+              "Health Safety & Environment (NSQF)": "Health Safety & Environment (NSQF)",
+              "Health Sanitary Inspector (NSQF)": "Health Sanitary Inspector (NSQF)",
+              "Horticulture (NSQF)": "Horticulture (NSQF)",
+              "Horticulture (P)": "Horticulture (P)",
+              "Hospital House Keeping (NSQF)": "Hospital House Keeping (NSQF)",
+              "House Keeper (NSQF)": "House Keeper (NSQF)",
+              "Human Resource Executive (NSQF)": "Human Resource Executive (NSQF)",
+              "In Plant Logistics Assistant (NSQF)": "In Plant Logistics Assistant (NSQF)",
+              "Industrial Painter (NSQF)": "Industrial Painter (NSQF)",
+              "INDUSTRIAL ROBOTICS AND DIGITAL MANUFACTURING TECHNICIAN (NSQF)": "INDUSTRIAL ROBOTICS AND DIGITAL MANUFACTURING TECHNICIAN (NSQF)",
+              "Information Communication Technology System Maintenance (NSQF)": "Information Communication Technology System Maintenance (NSQF)",
+              "Information Technology (NSQF)": "Information Technology (NSQF)",
+              "Instrument Mechanic (Chemical Plant) (NSQF)": "Instrument Mechanic (Chemical Plant) (NSQF)",
+              "Instrument Mechanic (NSQF)": "Instrument Mechanic (NSQF)",
+              "Interior Decoration and Designing (P)": "Interior Decoration and Designing (P)",
+              "Interior Design & Decoration (NSQF)": "Interior Design & Decoration (NSQF)",
+              "IoT Technician (Smart Agriculture)(NSQF)": "IoT Technician (Smart Agriculture)(NSQF)",
+              "IoT Technician (Smart City)(NSQF)": "IoT Technician (Smart City)(NSQF)",
+              "IoT Technician (Smart healthcare)(NSQF)": "IoT Technician (Smart healthcare)(NSQF)",
+              "Laboratory Assistant (Chemical Plant) (NSQF)": "Laboratory Assistant (Chemical Plant) (NSQF)",
+              "Leather Goods Maker (NSQF)": "Leather Goods Maker (NSQF)",
+              "Lift and Escalator Mechanic (NSQF)": "Lift and Escalator Mechanic (NSQF)",
+              "Lift Mechanic (P)": "Lift Mechanic (P)",
+              "Machinist (Grinder) (NSQF)": "Machinist (Grinder) (NSQF)",
+              "Machinist (NSQF)": "Machinist (NSQF)",
+              "Maintenance Mechanic (Chemical Plant) (NSQF)": "Maintenance Mechanic (Chemical Plant) (NSQF)",
+              "MANUFACTURING PROCESS CONTROL AND AUTOMATION (NSQF)": "MANUFACTURING PROCESS CONTROL AND AUTOMATION (NSQF)",
+              "Marine Engine Fitter (NSQF)": "Marine Engine Fitter (NSQF)",
+              "Marine Fitter (NSQF)": "Marine Fitter (NSQF)",
+              "Marketing Executive (NSQF)": "Marketing Executive (NSQF)",
+              "Mason (Building Constructor) (NSQF)": "Mason (Building Constructor) (NSQF)",
+              "Mechanic (Motor Vehicle) (NSQF)": "Mechanic (Motor Vehicle) (NSQF)",
+              "Mechanic (Tractor) (NSQF)": "Mechanic (Tractor) (NSQF)",
+              "Mechanic Agriculture Machinery (NSQF)": "Mechanic Agriculture Machinery (NSQF)",
+              "Mechanic Auto Body Painting (NSQF)": "Mechanic Auto Body Painting (NSQF)",
+              "Mechanic Auto Body Repair (NSQF)": "Mechanic Auto Body Repair (NSQF)",
+              "Mechanic Auto Electrical and Electronics (NSQF)": "Mechanic Auto Electrical and Electronics (NSQF)",
+              "Mechanic Consumer Electronics Appliances (NSQF)": "Mechanic Consumer Electronics Appliances (NSQF)",
+              "Mechanic Diesel (NSQF)": "Mechanic Diesel (NSQF)",
+              "MECHANIC ELECTRIC VEHICLE (NSQF)": "MECHANIC ELECTRIC VEHICLE (NSQF)",
+              "Mechanic Lens/Prism Grinding (NSQF)": "Mechanic Lens/Prism Grinding (NSQF)",
+              "Mechanic Machine Tool Maintenance (NSQF)": "Mechanic Machine Tool Maintenance (NSQF)",
+              "Mechanic Mechatronics (NSQF)": "Mechanic Mechatronics (NSQF)",
+              "Mechanic Mining Machinery (NSQF)": "Mechanic Mining Machinery (NSQF)",
+              "Mechanic Two & Three Wheeler (NSQF)": "Mechanic Two & Three Wheeler (NSQF)",
+              "Metal Cutting Attendant (VI) (NSQF)": "Metal Cutting Attendant (VI) (NSQF)",
+              "Milk & Milk Product Technician (NSQF)": "Milk & Milk Product Technician (NSQF)",
+              "Multimedia Animation & Special Effects (NSQF)": "Multimedia Animation & Special Effects (NSQF)",
+              "Operator Advanced Machine Tools (NSQF)": "Operator Advanced Machine Tools (NSQF)",
+              "Painter General (NSQF)": "Painter General (NSQF)",
+              "Photographer (NSQF)": "Photographer (NSQF)",
+              "Physiotherapy Technician (NSQF)": "Physiotherapy Technician (NSQF)",
+              "Plastic Processing Operator (NSQF)": "Plastic Processing Operator (NSQF)",
+              "Plumber (NSQF)": "Plumber (NSQF)",
+              "Pump Operator-Cum-Mechanic (NSQF)": "Pump Operator-Cum-Mechanic (NSQF)",
+              "Radiology - Technician (NSQF)": "Radiology - Technician (NSQF)",
+              "Radiology Technician (NSQF)": "Radiology Technician (NSQF)",
+              "REFRIGERATION AND AIR CONDITIONING TECHNICIAN(NSQF)": "REFRIGERATION AND AIR CONDITIONING TECHNICIAN(NSQF)",
+              "Secretarial Practice (English) (NSQF)": "Secretarial Practice (English) (NSQF)",
+              "Sewing Technology (NSQF)": "Sewing Technology (NSQF)",
+              "Sheet Metal Worker (NSQF)": "Sheet Metal Worker (NSQF)",
+              "Smartphone Technician Cum App Tester (NSQF)": "Smartphone Technician Cum App Tester (NSQF)",
+              "Software Testing Assistant (NSQF)": "Software Testing Assistant (NSQF)",
+              "Soil Testing and Crop Technician (NSQF)": "Soil Testing and Crop Technician (NSQF)",
+              "Solar Technician (Electrical) (NSQF)": "Solar Technician (Electrical) (NSQF)",
+              "Solar Technician (NSQF)": "Solar Technician (NSQF)",
+              "Spa Therapy (NSQF)": "Spa Therapy (NSQF)",
+              "Spinning Technician (NSQF)": "Spinning Technician (NSQF)",
+              "Stenographer & Secretarial Assistant (English) (NSQF)": "Stenographer & Secretarial Assistant (English) (NSQF)",
+              "Stenographer & Secretarial Assistant (Hindi) (NSQF)": "Stenographer & Secretarial Assistant (Hindi) (NSQF)",
+              "Stone Mining Machine Operator (NSQF)": "Stone Mining Machine Operator (NSQF)",
+              "Stone Processing Machine Operator (NSQF)": "Stone Processing Machine Operator (NSQF)",
+              "Surface Ornamentation Techniques (Embroidery) (NSQF)": "Surface Ornamentation Techniques (Embroidery) (NSQF)",
+              "Surveyor": "Surveyor",
+              "Surveyor (NSQF)": "Surveyor (NSQF)",
+              "Surveyor (Two Years)": "Surveyor (Two Years)",
+              "Technician Electronics System Design and Repair (NSQF)": "Technician Electronics System Design and Repair (NSQF)",
+              "Technician Mechatronics (NSQF)": "Technician Mechatronics (NSQF)",
+              "TECHNICIAN MEDICAL ELECTRONICS(NSQF)": "TECHNICIAN MEDICAL ELECTRONICS(NSQF)",
+              "Technician Power Electronics System (NSQF)": "Technician Power Electronics System (NSQF)",
+              "Textile Mechatronics (NSQF)": "Textile Mechatronics (NSQF)",
+              "Textile Wet Processing Technician (NSQF)": "Textile Wet Processing Technician (NSQF)",
+              "Tool & Die Maker (Dies & Moulds) (NSQF)": "Tool & Die Maker (Dies & Moulds) (NSQF)",
+              "Tool & Die Maker (Press Tools, Jigs & Fixtures)": "Tool & Die Maker (Press Tools, Jigs & Fixtures)",
+              "Tool & Die Maker (Press Tools, Jigs & Fixtures) (NSQF)": "Tool & Die Maker (Press Tools, Jigs & Fixtures) (NSQF)",
+              "Tourist Guide (NSQF)": "Tourist Guide (NSQF)",
+              "Travel & Tour Assistant (NSQF)": "Travel & Tour Assistant (NSQF)",
+              "Turner (NSQF)": "Turner (NSQF)",
+              "Vessel Navigator (NSQF)": "Vessel Navigator (NSQF)",
+              "Warehouse Technician (NSQF)": "Warehouse Technician (NSQF)",
+              "Weaving Technician (NSQF)": "Weaving Technician (NSQF)",
+              "Weaving Technician for Silk & Woolen Fabrics (NSQF)": "Weaving Technician for Silk & Woolen Fabrics (NSQF)",
+              "Welder": "Welder",
+              "Welder (Fabrication & Fitting) (NSQF)": "Welder (Fabrication & Fitting) (NSQF)",
+              "Welder (GMAW & GTAW) (NSQF)": "Welder (GMAW & GTAW) (NSQF)",
+              "Welder (NSQF)": "Welder (NSQF)",
+              "Welder (Pipe) (NSQF)": "Welder (Pipe) (NSQF)",
+              "Welder (Structural) (NSQF)": "Welder (Structural) (NSQF)",
+              "Welder (Welding & Inspection) (NSQF)": "Welder (Welding & Inspection) (NSQF)",
+              "Wireman (NSQF)": "Wireman (NSQF)",
+              "Wood Work Technician (NSQF)": "Wood Work Technician (NSQF)"
+            }
+          }
+        },
+        "minQualificationPolytechnic": {
+          "title": "किमान सर्वोच्च पात्रता (पॉलिटेक्निक/डिप्लोमा)",
+          "description": "पूर्ण केलेली डिप्लोमा शाखा निवडा",
+          "enum": {
+            "Diploma in Mechanical": "मेकॅनिकलमध्ये डिप्लोमा",
+            "Diploma in Electrical": "इलेक्ट्रिकलमध्ये डिप्लोमा",
+            "Diploma in Electronics": "इलेक्ट्रॉनिक्समध्ये डिप्लोमा",
+            "Diploma in Civil": "सिव्हिलमध्ये डिप्लोमा",
+            "Diploma in Computer Science": "कॉम्प्युटर सायन्समध्ये डिप्लोमा",
+            "Diploma in Automobile": "ऑटोमोबाइलमध्ये डिप्लोमा",
+            "Diploma in Others": "इतर विषयात डिप्लोमा"
+          }
+        },
+        "minQualificationPolytechnicOther": {
+          "title": "इतर पॉलिटेक्निक/डिप्लोमा शाखा लिहा",
+          "description": "कृपया तुमची इतर डिप्लोमा शाखा सांगा"
+        },
+        "minQualificationCert": {
+          "title": "प्रमाणपत्र / कौशल्याची माहिती",
+          "description": "प्रमाणपत्राचे किंवा कामावर शिकलेल्या कौशल्याचे नाव लिहा"
+        },
+        "minQualificationInformal": {
+          "title": "अनौपचारिकपणे शिकलेली कौशल्ये",
+          "description": "अनौपचारिकपणे शिकलेल्या कौशल्यांचे वर्णन करा (उदा., सायकल दुरुस्ती, घरी शिवणकाम)"
+        }
+      }
+    }
+  },
+  "actions": {
+    "apply": {
+      "description": "नोकरी शोधणारे आणि नियोक्ते यांना एकमेकांना आमंत्रित करू देते.",
+      "interactions": {
+        "seeker->provider": {
+          "requirement_schema": {
+            "title": "नोकरी अर्जाची अट"
+          },
+          "event_schema": {
+            "title": "नोकरी अर्ज इव्हेंट",
+            "properties": {
+              "status": {
+                "enum": {
+                  "created": "तयार केली",
+                  "submitted": "सबमिट केली",
+                  "accepted": "स्वीकारली",
+                  "completed": "पूर्ण झाली",
+                  "rejected": "नाकारली",
+                  "cancelled": "रद्द केली"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "connect": {
+      "description": "नियोक्त्याला दुसऱ्या नियोक्त्याशी जोडू देते (भागीदारी / रेफरल) किंवा नोकरी शोधणाऱ्याशी संपर्क करू देते (मुलाखतीचे आमंत्रण). कोणीही सुरुवात करू शकतो; ज्याला विनंती मिळते तो स्वीकारू किंवा नाकारू शकतो.",
+      "interactions": {
+        "provider->provider": {
+          "event_schema": {
+            "title": "नियोक्ता ते नियोक्ता संपर्क इव्हेंट",
+            "properties": {
+              "status": {
+                "enum": {
+                  "created": "तयार केली",
+                  "accepted": "स्वीकारली",
+                  "completed": "पूर्ण झाली",
+                  "rejected": "नाकारली",
+                  "cancelled": "रद्द केली"
+                }
+              }
+            }
+          }
+        },
+        "provider->seeker": {
+          "event_schema": {
+            "title": "मुलाखत आमंत्रण इव्हेंट",
+            "properties": {
+              "status": {
+                "enum": {
+                  "created": "तयार केली",
+                  "invited": "आमंत्रित",
+                  "accepted": "स्वीकारली",
+                  "completed": "पूर्ण झाली",
+                  "rejected": "नाकारली",
+                  "cancelled": "रद्द केली"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

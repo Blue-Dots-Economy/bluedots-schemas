@@ -1,6 +1,7 @@
 {
   "display_name": "Blue Dot",
   "description": "Jobs and hiring network.",
+  "languages": { "default": "en", "supported": ["en", "hi", "mr", "kn", "te", "or"] },
   "schema_standard": "https://json-schema.org/draft/2020-12/schema",
   "pause_enabled": true,
   "domains": [
