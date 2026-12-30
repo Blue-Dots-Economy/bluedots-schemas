@@ -13,6 +13,7 @@
   },
   "domains": {
     "seeker": {
+      "label": "సేవ కోరేవారు",
       "description": "సేవలు, పరికరాలు, శిక్షణ లేదా ఇతర సహాయం కోరుకునే దివ్యాంగులు.",
       "my_items_label": "నా చర్యలు",
       "profile_completion_prompt": {

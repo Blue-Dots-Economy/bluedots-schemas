@@ -13,6 +13,7 @@
   },
   "domains": {
     "seeker": {
+      "label": "सेवा चाहने वाले",
       "description": "सेवाएँ, उपकरण, प्रशिक्षण या अन्य सहायता चाहने वाले दिव्यांगजन।",
       "my_items_label": "मेरी क्रियाएं",
       "profile_completion_prompt": {

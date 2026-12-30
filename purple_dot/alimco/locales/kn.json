@@ -13,6 +13,7 @@
   },
   "domains": {
     "seeker": {
+      "label": "ಸೇವೆ ಬಯಸುವವರು",
       "description": "ಸೇವೆಗಳು, ಸಾಧನಗಳು, ತರಬೇತಿ ಅಥವಾ ಇತರ ನೆರವು ಬಯಸುವ ವಿಕಲಚೇತನರು.",
       "my_items_label": "ನನ್ನ ಕ್ರಿಯೆಗಳು",
       "profile_completion_prompt": {

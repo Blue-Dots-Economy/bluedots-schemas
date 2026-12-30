@@ -13,6 +13,7 @@
   },
   "domains": {
     "seeker": {
+      "label": "ಉದ್ಯೋಗಾಕಾಂಕ್ಷಿ",
       "description": "ಉದ್ಯೋಗ ಹುಡುಕುತ್ತಿರುವ ಜನರು.",
       "profile_completion_prompt": {
         "heading": "ಜನರು ನಿಮ್ಮನ್ನು ಹುಡುಕಲು ನಿಮ್ಮ ಪ್ರೊಫೈಲ್ ಪೂರ್ಣಗೊಳಿಸಿ",
@@ -20,6 +21,7 @@
       }
     },
     "provider": {
+      "label": "ಉದ್ಯೋಗದಾತ",
       "description": "ಉದ್ಯೋಗಗಳನ್ನು ಪೋಸ್ಟ್ ಮಾಡುವ ಉದ್ಯೋಗದಾತರು ಮತ್ತು ನೇಮಕಾತಿದಾರರು.",
       "my_items_label": "ನನ್ನ ಉದ್ಯೋಗಗಳು",
       "profile_completion_prompt": {

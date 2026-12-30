@@ -13,6 +13,7 @@
   },
   "domains": {
     "seeker": {
+      "label": "नौकरी चाहने वाले",
       "description": "नौकरी ढूँढ रहे लोग।",
       "profile_completion_prompt": {
         "heading": "लोग आपको ढूँढ सकें, इसके लिए अपनी प्रोफ़ाइल पूरी करें",
@@ -20,6 +21,7 @@
       }
     },
     "provider": {
+      "label": "नियोक्ता",
       "description": "नौकरी पोस्ट करने वाले नियोक्ता और भर्तीकर्ता।",
       "my_items_label": "मेरी नौकरियाँ",
       "profile_completion_prompt": {

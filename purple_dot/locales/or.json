@@ -13,6 +13,7 @@
   },
   "domains": {
     "seeker": {
+      "label": "ସେବା ଚାହୁଁଥିବା ବ୍ୟକ୍ତି",
       "description": "ସେବା, ଉପକରଣ, ତାଲିମ କିମ୍ବା ଅନ୍ୟ ସହାୟତା ଖୋଜୁଥିବା ଦିବ୍ୟାଙ୍ଗଜନ।",
       "my_items_label": "ମୋର କାର୍ଯ୍ୟ",
       "profile_completion_prompt": {

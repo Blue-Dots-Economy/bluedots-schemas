@@ -13,6 +13,7 @@
   },
   "domains": {
     "seeker": {
+      "label": "ଚାକିରି ସନ୍ଧାନକାରୀ",
       "description": "ଚାକିରି ଖୋଜୁଥିବା ଲୋକ।",
       "profile_completion_prompt": {
         "heading": "ଲୋକେ ଆପଣଙ୍କୁ ଖୋଜି ପାଇବା ପାଇଁ ଆପଣଙ୍କ ପ୍ରୋଫାଇଲ୍ ସମ୍ପୂର୍ଣ୍ଣ କରନ୍ତୁ",
@@ -20,6 +21,7 @@
       }
     },
     "provider": {
+      "label": "ନିଯୁକ୍ତିଦାତା",
       "description": "ଚାକିରି ପୋଷ୍ଟ କରୁଥିବା ନିଯୁକ୍ତିଦାତା ଓ ରିକ୍ରୁଟର।",
       "my_items_label": "ମୋ ଚାକିରି",
       "profile_completion_prompt": {
