@@ -1,0 +1,1252 @@
+{
+  "_review": {
+    "pending": [
+      "/network",
+      "/domains",
+      "/schemas",
+      "/actions"
+    ]
+  },
+  "network": {
+    "display_name": "Blue Dot",
+    "description": "ಉದ್ಯೋಗ ಮತ್ತು ನೇಮಕಾತಿ ನೆಟ್‌ವರ್ಕ್."
+  },
+  "domains": {
+    "seeker": {
+      "description": "ಉದ್ಯೋಗ ಹುಡುಕುತ್ತಿರುವ ಜನರು.",
+      "my_items_label": "ನನ್ನ ಕ್ರಿಯೆಗಳು",
+      "profile_completion_prompt": {
+        "heading": "ಜನರು ನಿಮ್ಮನ್ನು ಹುಡುಕಲು ನಿಮ್ಮ ಪ್ರೊಫೈಲ್ ಪೂರ್ಣಗೊಳಿಸಿ",
+        "body": "ನಿಮ್ಮ ಪ್ರೊಫೈಲ್ ಲೈವ್ ಆದ ನಂತರವೇ ಉದ್ಯೋಗದಾತರು ನಿಮ್ಮನ್ನು ಹುಡುಕಿ ಸಂಪರ್ಕಿಸಬಹುದು. ಉದ್ಯೋಗಾವಕಾಶಗಳನ್ನು ಪಡೆಯಲು ಕೆಳಗಿನ ವಿವರಗಳನ್ನು ತುಂಬಿ."
+      }
+    },
+    "provider": {
+      "description": "ಉದ್ಯೋಗಗಳನ್ನು ಪೋಸ್ಟ್ ಮಾಡುವ ಉದ್ಯೋಗದಾತರು ಮತ್ತು ನೇಮಕಾತಿದಾರರು.",
+      "my_items_label": "ನನ್ನ ಉದ್ಯೋಗಗಳು",
+      "profile_completion_prompt": {
+        "heading": "ನೇಮಕಾತಿ ಆರಂಭಿಸಲು ನಿಮ್ಮ ಪ್ರೊಫೈಲ್ ಪೂರ್ಣಗೊಳಿಸಿ",
+        "body": "ನಿಮ್ಮ ಪ್ರೊಫೈಲ್ ಲೈವ್ ಆದ ನಂತರವೇ ಉದ್ಯೋಗಾಕಾಂಕ್ಷಿಗಳು ನಿಮ್ಮ ಪೋಸ್ಟ್‌ಗಳನ್ನು ನೋಡಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಬಹುದು. ಅಭ್ಯರ್ಥಿಗಳನ್ನು ತಲುಪಲು ಕೆಳಗಿನ ವಿವರಗಳನ್ನು ಸೇರಿಸಿ."
+      }
+    },
+    "service_provider": {
+      "description": "ಕೌಶಲ್ಯ, ಪ್ಲೇಸ್‌ಮೆಂಟ್ ಮತ್ತು ವೃತ್ತಿ ಸೇವೆಗಳನ್ನು ನೀಡುವ ತರಬೇತಿ ಸಂಸ್ಥೆಗಳು, ಉದ್ಯೋಗ ವಿನಿಮಯ ಕೇಂದ್ರಗಳು ಮತ್ತು ಬೆಂಬಲ ಸಂಸ್ಥೆಗಳು.",
+      "my_items_label": "ನನ್ನ ಸೇವೆಗಳು",
+      "profile_completion_prompt": {
+        "heading": "ಉದ್ಯೋಗಾಕಾಂಕ್ಷಿಗಳನ್ನು ತಲುಪಲು ನಿಮ್ಮ ಪಟ್ಟಿಯನ್ನು ಪೂರ್ಣಗೊಳಿಸಿ",
+        "body": "ನಿಮ್ಮ ಪಟ್ಟಿ ಲೈವ್ ಆದ ನಂತರವೇ ಉದ್ಯೋಗಾಕಾಂಕ್ಷಿಗಳು ನಿಮ್ಮ ಸಂಸ್ಥೆಯನ್ನು ಹುಡುಕಿ ಸಂಪರ್ಕಿಸಬಹುದು. ಹುಡುಕಾಟ ನಕ್ಷೆಯಲ್ಲಿ ಕಾಣಿಸಿಕೊಳ್ಳಲು ಕೆಳಗಿನ ವಿವರಗಳನ್ನು ಸೇರಿಸಿ."
+      }
+    }
+  },
+  "schemas": {
+    "seeker/profile_1.0": {
+      "title": "ಉದ್ಯೋಗಾಕಾಂಕ್ಷಿ ಪ್ರೊಫೈಲ್ 1.0",
+      "sections": {
+        "Personal Details": "ವೈಯಕ್ತಿಕ ವಿವರಗಳು",
+        "Work Experience & Preferences": "ಕೆಲಸದ ಅನುಭವ ಮತ್ತು ಆದ್ಯತೆಗಳು",
+        "Education & Skills": "ಶಿಕ್ಷಣ ಮತ್ತು ಕೌಶಲ್ಯಗಳು"
+      },
+      "properties": {
+        "name": {
+          "title": "ಪೂರ್ಣ ಹೆಸರು"
+        },
+        "gender": {
+          "title": "ಲಿಂಗ",
+          "enum": {
+            "Male": "ಪುರುಷ",
+            "Female": "ಮಹಿಳೆ",
+            "Other": "ಇತರೆ",
+            "Don't want to share": "ಹಂಚಿಕೊಳ್ಳಲು ಇಷ್ಟವಿಲ್ಲ"
+          }
+        },
+        "location": {
+          "title": "ಸ್ಥಳ"
+        },
+        "phone": {
+          "title": "ಮೊಬೈಲ್ ಸಂಖ್ಯೆ"
+        },
+        "email": {
+          "title": "ಇಮೇಲ್",
+          "description": "ಐಚ್ಛಿಕ ಎರಡನೇ ಸಂಪರ್ಕ; ಸಂಪರ್ಕ ಸ್ವೀಕಾರವಾಗುವವರೆಗೆ ಮರೆಮಾಡಲಾಗಿರುತ್ತದೆ"
+        },
+        "age": {
+          "title": "ವಯಸ್ಸು"
+        },
+        "workExperience": {
+          "title": "ಕೆಲಸದ ಅನುಭವ",
+          "enum": {
+            "Fresher": "ಫ್ರೆಶರ್",
+            "Worked before": "ಹಿಂದೆ ಕೆಲಸ ಮಾಡಿದ್ದೇನೆ",
+            "Returning after a break": "ವಿರಾಮದ ನಂತರ ಮರಳುತ್ತಿದ್ದೇನೆ"
+          }
+        },
+        "workExperienceYearsConditional": {
+          "title": "ಕೆಲಸದ ಅನುಭವದ ವರ್ಷಗಳು",
+          "enum": {
+            "< 1 Year": "1 ವರ್ಷಕ್ಕಿಂತ ಕಡಿಮೆ",
+            "1 Year": "1 ವರ್ಷ",
+            "2 Years": "2 ವರ್ಷಗಳು",
+            "3 Years": "3 ವರ್ಷಗಳು",
+            "3-5 Years": "3-5 ವರ್ಷಗಳು",
+            "5-10 Years": "5-10 ವರ್ಷಗಳು",
+            "10-15 Years": "10-15 ವರ್ಷಗಳು",
+            "15+ Years": "15+ ವರ್ಷಗಳು"
+          }
+        },
+        "natureOfJobsInterestedIn": {
+          "title": "ಆಸಕ್ತಿಯ ಉದ್ಯೋಗದ ಸ್ವರೂಪ",
+          "items": {
+            "enum": {
+              "Internship": "ಇಂಟರ್ನ್‌ಶಿಪ್",
+              "Apprenticeship": "ಅಪ್ರೆಂಟಿಸ್‌ಶಿಪ್",
+              "Full-time": "ಪೂರ್ಣಾವಧಿ",
+              "Gig Work": "ಗಿಗ್ ಕೆಲಸ",
+              "Flexible": "ಹೊಂದಿಕೊಳ್ಳುವ"
+            }
+          }
+        },
+        "nameOfJobRolesInterestedIn": {
+          "title": "ಆಸಕ್ತಿಯ ಉದ್ಯೋಗ ಪಾತ್ರಗಳು"
+        },
+        "otherHelpNeeded": {
+          "title": "ಬೇಕಾದ ಇತರ ಸಹಾಯ",
+          "items": {
+            "enum": {
+              "Skilling & Vocational Training": "ಕೌಶಲ್ಯ ಮತ್ತು ವೃತ್ತಿಪರ ತರಬೇತಿ",
+              "Job Placement Assistance": "ಉದ್ಯೋಗ ಪಡೆಯಲು ಸಹಾಯ",
+              "Apprenticeship Program": "ಅಪ್ರೆಂಟಿಸ್‌ಶಿಪ್ ಕಾರ್ಯಕ್ರಮ",
+              "Career Counseling & Interview Prep": "ವೃತ್ತಿ ಸಲಹೆ ಮತ್ತು ಸಂದರ್ಶನದ ತಯಾರಿ",
+              "Financial Aid / Scheme Enrolment": "ಆರ್ಥಿಕ ನೆರವು / ಯೋಜನೆಗೆ ನೋಂದಣಿ",
+              "Other Support (Accommodation / Travel)": "ಇತರ ಬೆಂಬಲ (ವಸತಿ / ಪ್ರಯಾಣ)",
+              "No Other Help Needed": "ಬೇರೆ ಸಹಾಯ ಬೇಕಿಲ್ಲ"
+            }
+          }
+        },
+        "educationCategory": {
+          "title": "ಅತ್ಯುನ್ನತ ವಿದ್ಯಾರ್ಹತೆ ಅಥವಾ ಕೌಶಲ್ಯ",
+          "description": "ನಿಮ್ಮ ಶಿಕ್ಷಣದ ವರ್ಗವನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+          "enum": {
+            "School": "ಶಾಲೆ",
+            "PU College": "PU ಕಾಲೇಜು",
+            "College": "ಕಾಲೇಜು",
+            "ITI": "ITI",
+            "Other Vocational Training": "ಇತರ ವೃತ್ತಿಪರ ತರಬೇತಿ",
+            "Polytechnic": "ಪಾಲಿಟೆಕ್ನಿಕ್",
+            "Diploma": "ಡಿಪ್ಲೊಮಾ",
+            "Certification": "ಪ್ರಮಾಣಪತ್ರ",
+            "Learned Informally": "ಅನೌಪಚಾರಿಕವಾಗಿ ಕಲಿತದ್ದು",
+            "Not Available": "ಲಭ್ಯವಿಲ್ಲ"
+          }
+        },
+        "schoolQualification": {
+          "title": "ಶಾಲಾ ವಿದ್ಯಾರ್ಹತೆ",
+          "description": "ನಿಮ್ಮ ಶಾಲಾ ವಿದ್ಯಾರ್ಹತೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+          "enum": {
+            "10th": "10ನೇ ತರಗತಿ",
+            "12th": "12ನೇ ತರಗತಿ",
+            "Other": "ಇತರೆ"
+          }
+        },
+        "schoolQualificationOther": {
+          "title": "ಇತರ ಶಾಲಾ ವಿದ್ಯಾರ್ಹತೆ",
+          "description": "ದಯವಿಟ್ಟು ನಿಮ್ಮ ಶಾಲಾ ವಿದ್ಯಾರ್ಹತೆಯನ್ನು ತಿಳಿಸಿ"
+        },
+        "collegeQualification": {
+          "title": "ಕಾಲೇಜು ವಿದ್ಯಾರ್ಹತೆ",
+          "description": "ನಿಮ್ಮ ಕಾಲೇಜು ವಿದ್ಯಾರ್ಹತೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+          "enum": {
+            "B.Tech/B.E.": "B.Tech/B.E.",
+            "B.Com": "B.Com",
+            "B.A.": "B.A.",
+            "B.B.A": "B.B.A",
+            "Other": "ಇತರೆ"
+          }
+        },
+        "collegeQualificationOther": {
+          "title": "ಇತರ ಕಾಲೇಜು ವಿದ್ಯಾರ್ಹತೆ",
+          "description": "ದಯವಿಟ್ಟು ನಿಮ್ಮ ಕಾಲೇಜು ವಿದ್ಯಾರ್ಹತೆಯನ್ನು ತಿಳಿಸಿ"
+        },
+        "itiTrade": {
+          "title": "ITI ಟ್ರೇಡ್",
+          "description": "ನಿಮ್ಮ ITI ಟ್ರೇಡ್ ಆಯ್ಕೆಮಾಡಿ",
+          "enum": {
+            "Additive Manufacturing Technician Three D Painting": "Additive Manufacturing Technician Three D Painting",
+            "Additive Manufacturing Technician Three D Printing (NSQF)": "Additive Manufacturing Technician Three D Printing (NSQF)",
+            "ADVANCED CNC MACHINING TECHNICIAN (NSQF)": "ADVANCED CNC MACHINING TECHNICIAN (NSQF)",
+            "Aeronautical Structure and Equipment Fitter (NSQF)": "Aeronautical Structure and Equipment Fitter (NSQF)",
+            "Agro Processing (NSQF)": "Agro Processing (NSQF)",
+            "Architectural Draughtsman (NSQF)": "Architectural Draughtsman (NSQF)",
+            "Artificial Intelligence Programming Assistant (NSQF)": "Artificial Intelligence Programming Assistant (NSQF)",
+            "ARTISAN USING ADVANCED TOOL (NSQF)": "ARTISAN USING ADVANCED TOOL (NSQF)",
+            "Attendant Operator (Chemical Plant) (NSQF)": "Attendant Operator (Chemical Plant) (NSQF)",
+            "Baker and Confectioner (NSQF)": "Baker and Confectioner (NSQF)",
+            "Bamboo Works (NSQF)": "Bamboo Works (NSQF)",
+            "BASIC DESIGNER AND VIRTUAL VERIFIER (MECHANICAL) (NSQF)": "BASIC DESIGNER AND VIRTUAL VERIFIER (MECHANICAL) (NSQF)",
+            "Catering & Hospitality Assistant (NSQF)": "Catering & Hospitality Assistant (NSQF)",
+            "CENTRAL AIRCONDITION PLANT MECHANIC(NSQF)": "CENTRAL AIRCONDITION PLANT MECHANIC(NSQF)",
+            "Civil Engineer Assistant (NSQF)": "Civil Engineer Assistant (NSQF)",
+            "Computer Aided Embroidery And Designing (NSQF)": "Computer Aided Embroidery And Designing (NSQF)",
+            "Computer Aided Manufacturing (CAM) Programmer (NSQF)": "Computer Aided Manufacturing (CAM) Programmer (NSQF)",
+            "Computer Hardware & Network Maintenance (NSQF)": "Computer Hardware & Network Maintenance (NSQF)",
+            "Computer Operator & Programming Assistant (VI & OD) (NSQF)": "Computer Operator & Programming Assistant (VI & OD) (NSQF)",
+            "Computer Operator and Programming Assistant": "Computer Operator and Programming Assistant",
+            "Computer Operator and Programming Assistant (NSQF)": "Computer Operator and Programming Assistant (NSQF)",
+            "Cosmetology (NSQF)": "Cosmetology (NSQF)",
+            "Cutting & Sewing (VI & OD) (NSQF)": "Cutting & Sewing (VI & OD) (NSQF)",
+            "Dairying": "Dairying",
+            "Dairying(NSQF)": "Dairying(NSQF)",
+            "Data Base System Assistant (NSQF)": "Data Base System Assistant (NSQF)",
+            "Data Entry Operator (NSQF)": "Data Entry Operator (NSQF)",
+            "Dental Laboratory Equipment Technician (NSQF)": "Dental Laboratory Equipment Technician (NSQF)",
+            "Desk Top Publishing Operator (NSQF)": "Desk Top Publishing Operator (NSQF)",
+            "Desktop Publishing Operator (VI & OD) (NSQF)": "Desktop Publishing Operator (VI & OD) (NSQF)",
+            "Desktop Publishing Operator (VI) (NSQF)": "Desktop Publishing Operator (VI) (NSQF)",
+            "Digital Photographer (NSQF)": "Digital Photographer (NSQF)",
+            "Domestic Painter (NSQF)": "Domestic Painter (NSQF)",
+            "Draftsman Civil (NSQF)": "Draftsman Civil (NSQF)",
+            "Draughtsman (Civil) (NSQF)": "Draughtsman (Civil) (NSQF)",
+            "Draughtsman (Mechanical) (NSQF)": "Draughtsman (Mechanical) (NSQF)",
+            "Dress Making (NSQF)": "Dress Making (NSQF)",
+            "Driver Cum Mechanic (NSQF)": "Driver Cum Mechanic (NSQF)",
+            "Drone Pilot ( Junior) (NSQF)": "Drone Pilot ( Junior) (NSQF)",
+            "Drone Technician(NSQF)": "Drone Technician(NSQF)",
+            "Early Childhood Educator": "Early Childhood Educator",
+            "Early Childhood Educator(NSQF)": "Early Childhood Educator(NSQF)",
+            "Electrician": "Electrician",
+            "Electrician (NSQF)": "Electrician (NSQF)",
+            "Electrician Power Distribution (NSQF)": "Electrician Power Distribution (NSQF)",
+            "Electronics Mechanic (NSQF)": "Electronics Mechanic (NSQF)",
+            "Electroplater": "Electroplater",
+            "Electroplater (NSQF)": "Electroplater (NSQF)",
+            "Event Management Assitant (NSQF)": "Event Management Assitant (NSQF)",
+            "Fashion Design & Technology (NSQF)": "Fashion Design & Technology (NSQF)",
+            "Fibre to Home Technician (NSQF)": "Fibre to Home Technician (NSQF)",
+            "Finance Executive (NSQF)": "Finance Executive (NSQF)",
+            "Fire Technology and Industrial Safety Management (NSQF)": "Fire Technology and Industrial Safety Management (NSQF)",
+            "Firemen (NSQF)": "Firemen (NSQF)",
+            "Fitter": "Fitter",
+            "Fitter (NSQF)": "Fitter (NSQF)",
+            "Floriculture & Landscaping (NSQF)": "Floriculture & Landscaping (NSQF)",
+            "Food & Beverages Services Assistant (NSQF)": "Food & Beverages Services Assistant (NSQF)",
+            "Food Beverage (NSQF)": "Food Beverage (NSQF)",
+            "Food Production (General) (NSQF)": "Food Production (General) (NSQF)",
+            "Footwear maker (NSQF)": "Footwear maker (NSQF)",
+            "Foundryman": "Foundryman",
+            "Foundryman (NSQF)": "Foundryman (NSQF)",
+            "Front Office Assistant (NSQF)": "Front Office Assistant (NSQF)",
+            "Fruit and Vegetable Processor (NSQF)": "Fruit and Vegetable Processor (NSQF)",
+            "Geo Informatics Assitant (NSQF)": "Geo Informatics Assitant (NSQF)",
+            "Geriatric (Old Age) Care (NSQF)": "Geriatric (Old Age) Care (NSQF)",
+            "Hair & Skin Care (VI & OD) (NSQF)": "Hair & Skin Care (VI & OD) (NSQF)",
+            "Health Safety & Environment (NSQF)": "Health Safety & Environment (NSQF)",
+            "Health Sanitary Inspector (NSQF)": "Health Sanitary Inspector (NSQF)",
+            "Horticulture (NSQF)": "Horticulture (NSQF)",
+            "Horticulture (P)": "Horticulture (P)",
+            "Hospital House Keeping (NSQF)": "Hospital House Keeping (NSQF)",
+            "House Keeper (NSQF)": "House Keeper (NSQF)",
+            "Human Resource Executive (NSQF)": "Human Resource Executive (NSQF)",
+            "In Plant Logistics Assistant (NSQF)": "In Plant Logistics Assistant (NSQF)",
+            "Industrial Painter (NSQF)": "Industrial Painter (NSQF)",
+            "INDUSTRIAL ROBOTICS AND DIGITAL MANUFACTURING TECHNICIAN (NSQF)": "INDUSTRIAL ROBOTICS AND DIGITAL MANUFACTURING TECHNICIAN (NSQF)",
+            "Information Communication Technology System Maintenance (NSQF)": "Information Communication Technology System Maintenance (NSQF)",
+            "Information Technology (NSQF)": "Information Technology (NSQF)",
+            "Instrument Mechanic (Chemical Plant) (NSQF)": "Instrument Mechanic (Chemical Plant) (NSQF)",
+            "Instrument Mechanic (NSQF)": "Instrument Mechanic (NSQF)",
+            "Interior Decoration and Designing (P)": "Interior Decoration and Designing (P)",
+            "Interior Design & Decoration (NSQF)": "Interior Design & Decoration (NSQF)",
+            "IoT Technician (Smart Agriculture)(NSQF)": "IoT Technician (Smart Agriculture)(NSQF)",
+            "IoT Technician (Smart City)(NSQF)": "IoT Technician (Smart City)(NSQF)",
+            "IoT Technician (Smart healthcare)(NSQF)": "IoT Technician (Smart healthcare)(NSQF)",
+            "Laboratory Assistant (Chemical Plant) (NSQF)": "Laboratory Assistant (Chemical Plant) (NSQF)",
+            "Leather Goods Maker (NSQF)": "Leather Goods Maker (NSQF)",
+            "Lift and Escalator Mechanic (NSQF)": "Lift and Escalator Mechanic (NSQF)",
+            "Lift Mechanic (P)": "Lift Mechanic (P)",
+            "Machinist (Grinder) (NSQF)": "Machinist (Grinder) (NSQF)",
+            "Machinist (NSQF)": "Machinist (NSQF)",
+            "Maintenance Mechanic (Chemical Plant) (NSQF)": "Maintenance Mechanic (Chemical Plant) (NSQF)",
+            "MANUFACTURING PROCESS CONTROL AND AUTOMATION (NSQF)": "MANUFACTURING PROCESS CONTROL AND AUTOMATION (NSQF)",
+            "Marine Engine Fitter (NSQF)": "Marine Engine Fitter (NSQF)",
+            "Marine Fitter (NSQF)": "Marine Fitter (NSQF)",
+            "Marketing Executive (NSQF)": "Marketing Executive (NSQF)",
+            "Mason (Building Constructor) (NSQF)": "Mason (Building Constructor) (NSQF)",
+            "Mechanic (Motor Vehicle) (NSQF)": "Mechanic (Motor Vehicle) (NSQF)",
+            "Mechanic (Tractor) (NSQF)": "Mechanic (Tractor) (NSQF)",
+            "Mechanic Agriculture Machinery (NSQF)": "Mechanic Agriculture Machinery (NSQF)",
+            "Mechanic Auto Body Painting (NSQF)": "Mechanic Auto Body Painting (NSQF)",
+            "Mechanic Auto Body Repair (NSQF)": "Mechanic Auto Body Repair (NSQF)",
+            "Mechanic Auto Electrical and Electronics (NSQF)": "Mechanic Auto Electrical and Electronics (NSQF)",
+            "Mechanic Consumer Electronics Appliances (NSQF)": "Mechanic Consumer Electronics Appliances (NSQF)",
+            "Mechanic Diesel (NSQF)": "Mechanic Diesel (NSQF)",
+            "MECHANIC ELECTRIC VEHICLE (NSQF)": "MECHANIC ELECTRIC VEHICLE (NSQF)",
+            "Mechanic Lens/Prism Grinding (NSQF)": "Mechanic Lens/Prism Grinding (NSQF)",
+            "Mechanic Machine Tool Maintenance (NSQF)": "Mechanic Machine Tool Maintenance (NSQF)",
+            "Mechanic Mechatronics (NSQF)": "Mechanic Mechatronics (NSQF)",
+            "Mechanic Mining Machinery (NSQF)": "Mechanic Mining Machinery (NSQF)",
+            "Mechanic Two & Three Wheeler (NSQF)": "Mechanic Two & Three Wheeler (NSQF)",
+            "Metal Cutting Attendant (VI) (NSQF)": "Metal Cutting Attendant (VI) (NSQF)",
+            "Milk & Milk Product Technician (NSQF)": "Milk & Milk Product Technician (NSQF)",
+            "Multimedia Animation & Special Effects (NSQF)": "Multimedia Animation & Special Effects (NSQF)",
+            "Operator Advanced Machine Tools (NSQF)": "Operator Advanced Machine Tools (NSQF)",
+            "Painter General (NSQF)": "Painter General (NSQF)",
+            "Photographer (NSQF)": "Photographer (NSQF)",
+            "Physiotherapy Technician (NSQF)": "Physiotherapy Technician (NSQF)",
+            "Plumbing": "Plumbing",
+            "Plastic Processing Operator (NSQF)": "Plastic Processing Operator (NSQF)",
+            "Plumber (NSQF)": "Plumber (NSQF)",
+            "Pump Operator-Cum-Mechanic (NSQF)": "Pump Operator-Cum-Mechanic (NSQF)",
+            "Radiology - Technician (NSQF)": "Radiology - Technician (NSQF)",
+            "Radiology Technician (NSQF)": "Radiology Technician (NSQF)",
+            "REFRIGERATION AND AIR CONDITIONING TECHNICIAN(NSQF)": "REFRIGERATION AND AIR CONDITIONING TECHNICIAN(NSQF)",
+            "Secretarial Practice (English) (NSQF)": "Secretarial Practice (English) (NSQF)",
+            "Sewing Technology (NSQF)": "Sewing Technology (NSQF)",
+            "Sheet Metal Worker (NSQF)": "Sheet Metal Worker (NSQF)",
+            "Smartphone Technician Cum App Tester (NSQF)": "Smartphone Technician Cum App Tester (NSQF)",
+            "Software Testing Assistant (NSQF)": "Software Testing Assistant (NSQF)",
+            "Soil Testing and Crop Technician (NSQF)": "Soil Testing and Crop Technician (NSQF)",
+            "Solar Technician (Electrical) (NSQF)": "Solar Technician (Electrical) (NSQF)",
+            "Solar Technician (NSQF)": "Solar Technician (NSQF)",
+            "Spa Therapy (NSQF)": "Spa Therapy (NSQF)",
+            "Spinning Technician (NSQF)": "Spinning Technician (NSQF)",
+            "Stenographer & Secretarial Assistant (English) (NSQF)": "Stenographer & Secretarial Assistant (English) (NSQF)",
+            "Stenographer & Secretarial Assistant (Hindi) (NSQF)": "Stenographer & Secretarial Assistant (Hindi) (NSQF)",
+            "Stone Mining Machine Operator (NSQF)": "Stone Mining Machine Operator (NSQF)",
+            "Stone Processing Machine Operator (NSQF)": "Stone Processing Machine Operator (NSQF)",
+            "Surface Ornamentation Techniques (Embroidery) (NSQF)": "Surface Ornamentation Techniques (Embroidery) (NSQF)",
+            "Surveyor": "Surveyor",
+            "Surveyor (NSQF)": "Surveyor (NSQF)",
+            "Surveyor (Two Years)": "Surveyor (Two Years)",
+            "Technician Electronics System Design and Repair (NSQF)": "Technician Electronics System Design and Repair (NSQF)",
+            "Technician Mechatronics (NSQF)": "Technician Mechatronics (NSQF)",
+            "TECHNICIAN MEDICAL ELECTRONICS(NSQF)": "TECHNICIAN MEDICAL ELECTRONICS(NSQF)",
+            "Technician Power Electronics System (NSQF)": "Technician Power Electronics System (NSQF)",
+            "Textile Mechatronics (NSQF)": "Textile Mechatronics (NSQF)",
+            "Textile Wet Processing Technician (NSQF)": "Textile Wet Processing Technician (NSQF)",
+            "Tool & Die Maker (Dies & Moulds) (NSQF)": "Tool & Die Maker (Dies & Moulds) (NSQF)",
+            "Tool & Die Maker (Press Tools, Jigs & Fixtures)": "Tool & Die Maker (Press Tools, Jigs & Fixtures)",
+            "Tool & Die Maker (Press Tools, Jigs & Fixtures) (NSQF)": "Tool & Die Maker (Press Tools, Jigs & Fixtures) (NSQF)",
+            "Tourist Guide (NSQF)": "Tourist Guide (NSQF)",
+            "Travel & Tour Assistant (NSQF)": "Travel & Tour Assistant (NSQF)",
+            "Turner (NSQF)": "Turner (NSQF)",
+            "Vessel Navigator (NSQF)": "Vessel Navigator (NSQF)",
+            "Warehouse Technician (NSQF)": "Warehouse Technician (NSQF)",
+            "Weaving Technician (NSQF)": "Weaving Technician (NSQF)",
+            "Weaving Technician for Silk & Woolen Fabrics (NSQF)": "Weaving Technician for Silk & Woolen Fabrics (NSQF)",
+            "Welder (Fabrication & Fitting) (NSQF)": "Welder (Fabrication & Fitting) (NSQF)",
+            "Welder (GMAW & GTAW) (NSQF)": "Welder (GMAW & GTAW) (NSQF)",
+            "Welder (NSQF)": "Welder (NSQF)",
+            "Welder (Pipe) (NSQF)": "Welder (Pipe) (NSQF)",
+            "Welder (Structural) (NSQF)": "Welder (Structural) (NSQF)",
+            "Welder (Welding & Inspection) (NSQF)": "Welder (Welding & Inspection) (NSQF)",
+            "Wireman (NSQF)": "Wireman (NSQF)",
+            "Wood Work Technician (NSQF)": "Wood Work Technician (NSQF)",
+            "Other": "ಇತರೆ"
+          }
+        },
+        "itiTradeOther": {
+          "title": "ಇತರ ITI ಟ್ರೇಡ್",
+          "description": "ದಯವಿಟ್ಟು ನಿಮ್ಮ ITI ಟ್ರೇಡ್ ತಿಳಿಸಿ"
+        },
+        "vocationalTrainingOther": {
+          "title": "ಇತರ ವೃತ್ತಿಪರ ತರಬೇತಿ",
+          "description": "ದಯವಿಟ್ಟು ನಿಮ್ಮ ವೃತ್ತಿಪರ ತರಬೇತಿಯನ್ನು ತಿಳಿಸಿ"
+        },
+        "polytechnicDiploma": {
+          "title": "ಪಾಲಿಟೆಕ್ನಿಕ್ / ಡಿಪ್ಲೊಮಾ",
+          "description": "ನಿಮ್ಮ ಪಾಲಿಟೆಕ್ನಿಕ್/ಡಿಪ್ಲೊಮಾ ಆಯ್ಕೆಮಾಡಿ",
+          "enum": {
+            "Diploma in Mechanical": "ಮೆಕ್ಯಾನಿಕಲ್‌ನಲ್ಲಿ ಡಿಪ್ಲೊಮಾ",
+            "Diploma in Electrical": "ಎಲೆಕ್ಟ್ರಿಕಲ್‌ನಲ್ಲಿ ಡಿಪ್ಲೊಮಾ",
+            "Diploma in Electronics": "ಎಲೆಕ್ಟ್ರಾನಿಕ್ಸ್‌ನಲ್ಲಿ ಡಿಪ್ಲೊಮಾ",
+            "Diploma in Civil": "ಸಿವಿಲ್‌ನಲ್ಲಿ ಡಿಪ್ಲೊಮಾ",
+            "Diploma in Computer Science": "ಕಂಪ್ಯೂಟರ್ ಸೈನ್ಸ್‌ನಲ್ಲಿ ಡಿಪ್ಲೊಮಾ",
+            "Diploma in Automobile": "ಆಟೋಮೊಬೈಲ್‌ನಲ್ಲಿ ಡಿಪ್ಲೊಮಾ",
+            "Diploma in Others": "ಇತರ ವಿಷಯಗಳಲ್ಲಿ ಡಿಪ್ಲೊಮಾ"
+          }
+        },
+        "polytechnicDiplomaOther": {
+          "title": "ಇತರ ಡಿಪ್ಲೊಮಾ",
+          "description": "ದಯವಿಟ್ಟು ನಿಮ್ಮ ಡಿಪ್ಲೊಮಾ ತಿಳಿಸಿ"
+        },
+        "certificationDetails": {
+          "title": "ಪ್ರಮಾಣಪತ್ರದ ವಿವರಗಳು",
+          "description": "ದಯವಿಟ್ಟು ನಿಮ್ಮ ಪ್ರಮಾಣಪತ್ರ ಅಥವಾ ಅನೌಪಚಾರಿಕವಾಗಿ ಕಲಿತ ಕೌಶಲ್ಯಗಳನ್ನು ವಿವರಿಸಿ"
+        },
+        "itiInstitute": {
+          "title": "ಕಾಲೇಜು / ಸಂಸ್ಥೆಯ ಹೆಸರು",
+          "description": "ದಯವಿಟ್ಟು ನಿಮ್ಮ ಕಾಲೇಜು ಅಥವಾ ಸಂಸ್ಥೆಯ ಹೆಸರನ್ನು ತಿಳಿಸಿ",
+          "placeholder": "ದಯವಿಟ್ಟು ನಿಮ್ಮ ಕಾಲೇಜು ಅಥವಾ ಸಂಸ್ಥೆಯ ಹೆಸರನ್ನು ತಿಳಿಸಿ"
+        },
+        "nameOfLastRoleHeld": {
+          "title": "ಕೊನೆಯ ಹುದ್ದೆಯ ಹೆಸರು",
+          "description": "ನಿಮ್ಮ ಕೊನೆಯ ಹುದ್ದೆಯ ಹೆಸರನ್ನು ನಮೂದಿಸಿ",
+          "placeholder": "ನಿಮ್ಮ ಕೊನೆಯ ಹುದ್ದೆಯ ಹೆಸರನ್ನು ನಮೂದಿಸಿ"
+        },
+        "languageSpoken": {
+          "title": "ಮಾತನಾಡುವ ಭಾಷೆ",
+          "description": "ನಿಮಗೆ ಗೊತ್ತಿರುವ ಎಲ್ಲಾ ಭಾಷೆಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+          "placeholder": "ನಿಮಗೆ ಗೊತ್ತಿರುವ ಎಲ್ಲಾ ಭಾಷೆಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+          "items": {
+            "enum": {
+              "Assamese": "ಅಸ್ಸಾಮಿ (অসমীয়া)",
+              "Bengali": "ಬಂಗಾಳಿ (বাংলা)",
+              "Bodo": "ಬೋಡೋ (बड़ो)",
+              "Dogri": "ಡೋಗ್ರಿ (डोगरी)",
+              "English": "ಇಂಗ್ಲಿಷ್",
+              "Gujarati": "ಗುಜರಾತಿ (ગુજરાતી)",
+              "Hindi": "ಹಿಂದಿ (हिन्दी)",
+              "Kannada": "ಕನ್ನಡ",
+              "Kashmiri": "ಕಾಶ್ಮೀರಿ (कॉशुर)",
+              "Konkani": "ಕೊಂಕಣಿ (कोंकणी)",
+              "Maithili": "ಮೈಥಿಲಿ (मैथिली)",
+              "Malayalam": "ಮಲಯಾಳಂ (മലയാളം)",
+              "Manipuri": "ಮಣಿಪುರಿ (মৈতৈলোন্)",
+              "Marathi": "ಮರಾಠಿ (मराठी)",
+              "Mizo": "ಮಿಜೋ (Mizo ṭawng)",
+              "Nepali": "ನೇಪಾಳಿ (नेपाली)",
+              "Odia": "ಒಡಿಯಾ (ଓଡ଼ିଆ)",
+              "Punjabi": "ಪಂಜಾಬಿ (ਪੰਜਾਬੀ)",
+              "Sanskrit": "ಸಂಸ್ಕೃತ (संस्कृतम्)",
+              "Santali": "ಸಂತಾಲಿ (ᱥᱟᱱᱛᱟᱲᱤ)",
+              "Sindhi": "ಸಿಂಧಿ (سنڌي)",
+              "Tamil": "ತಮಿಳು (தமிழ்)",
+              "Telugu": "ತೆಲುಗು (తెలుగు)",
+              "Urdu": "ಉರ್ದು (اردو)"
+            }
+          }
+        },
+        "needsDetails": {
+          "title": "ಅಗತ್ಯಗಳ ವಿವರಗಳು"
+        },
+        "typeOfJobPreferred": {
+          "title": "ಉದ್ಯೋಗದ ಪ್ರಕಾರ",
+          "enum": {
+            "WFH": "ಮನೆಯಿಂದ ಕೆಲಸ",
+            "Desk": "ಡೆಸ್ಕ್",
+            "On-Field": "ಫೀಲ್ಡ್‌ನಲ್ಲಿ",
+            "Standing": "ನಿಂತುಕೊಂಡು"
+          }
+        },
+        "preferredJobCategory": {
+          "title": "ಆದ್ಯತೆಯ ಉದ್ಯೋಗ ವರ್ಗ",
+          "enum": {
+            "Manufacturing": "ಉತ್ಪಾದನೆ (ಮ್ಯಾನುಫ್ಯಾಕ್ಚರಿಂಗ್)",
+            "Retail": "ರಿಟೇಲ್",
+            "Field Sales": "ಫೀಲ್ಡ್ ಸೇಲ್ಸ್",
+            "Telecalling": "ಟೆಲಿಕಾಲಿಂಗ್",
+            "Accounts": "ಅಕೌಂಟ್ಸ್",
+            "Data Entry": "ಡೇಟಾ ಎಂಟ್ರಿ",
+            "Design - Web Design": "ಡಿಸೈನ್ - ವೆಬ್ ಡಿಸೈನ್",
+            "Graphic Design": "ಗ್ರಾಫಿಕ್ ಡಿಸೈನ್",
+            "HR-Admin": "HR-ಅಡ್ಮಿನ್",
+            "Unskilled Labour": "ಕೌಶಲ್ಯರಹಿತ ಕೂಲಿ ಕೆಲಸ"
+          }
+        },
+        "puCollegeQualification": {
+          "title": "PU ಕಾಲೇಜು ವಿದ್ಯಾರ್ಹತೆ",
+          "enum": {
+            "11th": "11ನೇ ತರಗತಿ",
+            "12th": "12ನೇ ತರಗತಿ",
+            "Intermediate": "ಇಂಟರ್ಮೀಡಿಯೆಟ್"
+          }
+        },
+        "institutionManagementType": {
+          "title": "ಸಂಸ್ಥೆಯ ಆಡಳಿತದ ಪ್ರಕಾರ",
+          "enum": {
+            "Private": "ಖಾಸಗಿ",
+            "Government": "ಸರ್ಕಾರಿ",
+            "NGO": "NGO",
+            "Other": "ಇತರೆ"
+          }
+        },
+        "stipendMin": {
+          "title": "ಮಾಸಿಕ ಕೈಗೆ ಸಿಗುವ ಸ್ಟೈಪೆಂಡ್ (INR) ಕನಿಷ್ಠ"
+        },
+        "stipendMax": {
+          "title": "ಮಾಸಿಕ ಕೈಗೆ ಸಿಗುವ ಸ್ಟೈಪೆಂಡ್ (INR) ಗರಿಷ್ಠ"
+        },
+        "salaryMin": {
+          "title": "ಮಾಸಿಕ ಕೈಗೆ ಸಿಗುವ ಸಂಬಳ (INR) ಕನಿಷ್ಠ"
+        },
+        "salaryMax": {
+          "title": "ಮಾಸಿಕ ಕೈಗೆ ಸಿಗುವ ಸಂಬಳ (INR) ಗರಿಷ್ಠ"
+        },
+        "taskRateMin": {
+          "title": "ಪ್ರತಿ ಕೆಲಸದ ಪಾವತಿ (INR) ಕನಿಷ್ಠ"
+        },
+        "taskRateMax": {
+          "title": "ಪ್ರತಿ ಕೆಲಸದ ಪಾವತಿ (INR) ಗರಿಷ್ಠ"
+        }
+      }
+    },
+    "provider/job_posting_1.0": {
+      "title": "ಉದ್ಯೋಗ ಪೋಸ್ಟ್ 1.0",
+      "sections": {
+        "Job Details": "ಉದ್ಯೋಗದ ವಿವರಗಳು",
+        "Hiring Contact": "ನೇಮಕಾತಿ ಸಂಪರ್ಕ",
+        "Compensation": "ವೇತನ",
+        "Candidate Requirements": "ಅಭ್ಯರ್ಥಿಯ ಅಗತ್ಯತೆಗಳು",
+        "Additional Services Offered": "ನೀಡುವ ಹೆಚ್ಚುವರಿ ಸೇವೆಗಳು",
+        "Support Needed": "ಬೇಕಾದ ಬೆಂಬಲ"
+      },
+      "properties": {
+        "jobProviderName": {
+          "title": "ಕಂಪನಿಯ ಹೆಸರು"
+        },
+        "jobProviderLocation": {
+          "title": "ಉದ್ಯೋಗದ ಸ್ಥಳ",
+          "description": "ದಯವಿಟ್ಟು ಉದ್ಯೋಗದ ನಿಖರ ಸ್ಥಳ ಅಥವಾ ಪಿನ್‌ಕೋಡ್, ಮತ್ತು ಉದ್ಯೋಗದ ಪ್ರದೇಶ / ಬಡಾವಣೆ ಮತ್ತು ನಗರವನ್ನು ತಿಳಿಸಿ",
+          "placeholder": "ಉದ್ಯೋಗದ ಪಿನ್‌ಕೋಡ್, ಪ್ರದೇಶ / ಬಡಾವಣೆ ಮತ್ತು ನಗರ"
+        },
+        "hiringManagerName": {
+          "title": "ಹೈರಿಂಗ್ ಮ್ಯಾನೇಜರ್ ಹೆಸರು"
+        },
+        "hiringManagerPhoneNumber": {
+          "title": "ಹೈರಿಂಗ್ ಮ್ಯಾನೇಜರ್ ಫೋನ್ ಸಂಖ್ಯೆ"
+        },
+        "hiringManagerEmail": {
+          "title": "ಹೈರಿಂಗ್ ಮ್ಯಾನೇಜರ್ ಇಮೇಲ್"
+        },
+        "role": {
+          "title": "ಉದ್ಯೋಗದ ಹೆಸರು / ಹುದ್ದೆ"
+        },
+        "positions": {
+          "title": "ಖಾಲಿ ಹುದ್ದೆಗಳ ಸಂಖ್ಯೆ"
+        },
+        "natureOfJob": {
+          "title": "ಉದ್ಯೋಗದ ಸ್ವರೂಪ",
+          "enum": {
+            "Internship": "ಇಂಟರ್ನ್‌ಶಿಪ್",
+            "Apprenticeship": "ಅಪ್ರೆಂಟಿಸ್‌ಶಿಪ್",
+            "Full-time": "ಪೂರ್ಣಾವಧಿ",
+            "Flexible": "ಹೊಂದಿಕೊಳ್ಳುವ",
+            "Gig Work": "ಗಿಗ್ ಕೆಲಸ",
+            "Not Available": "ಲಭ್ಯವಿಲ್ಲ"
+          }
+        },
+        "stipendMin": {
+          "title": "ಮಾಸಿಕ ಕೈಗೆ ಸಿಗುವ ಸ್ಟೈಪೆಂಡ್ (INR) ಕನಿಷ್ಠ"
+        },
+        "stipendMax": {
+          "title": "ಮಾಸಿಕ ಕೈಗೆ ಸಿಗುವ ಸ್ಟೈಪೆಂಡ್ (INR) ಗರಿಷ್ಠ"
+        },
+        "salaryMin": {
+          "title": "ಮಾಸಿಕ ಕೈಗೆ ಸಿಗುವ ಸಂಬಳ (INR) ಕನಿಷ್ಠ"
+        },
+        "salaryMax": {
+          "title": "ಮಾಸಿಕ ಕೈಗೆ ಸಿಗುವ ಸಂಬಳ (INR) ಗರಿಷ್ಠ"
+        },
+        "taskRateMin": {
+          "title": "ಪ್ರತಿ ಕೆಲಸಕ್ಕೆ (INR) ಕನಿಷ್ಠ"
+        },
+        "taskRateMax": {
+          "title": "ಪ್ರತಿ ಕೆಲಸಕ್ಕೆ (INR) ಗರಿಷ್ಠ"
+        },
+        "candidateExperienceType": {
+          "title": "ಉದ್ಯೋಗಕ್ಕೆ ಬೇಕಾದ ಅನುಭವ",
+          "description": "ಹಿಂದಿನ ಕೆಲಸದ ಅನುಭವದ ಆಧಾರದಲ್ಲಿ ನೀವು ನೇಮಿಸಲು ಬಯಸುವ ಅಭ್ಯರ್ಥಿಯ ಪ್ರಕಾರಕ್ಕೆ ಹೊಂದುವ ಆಯ್ಕೆಯನ್ನು ಆರಿಸಿ",
+          "enum": {
+            "Fresher": "ಫ್ರೆಶರ್",
+            "Worked before": "ಹಿಂದೆ ಕೆಲಸ ಮಾಡಿದ್ದೇನೆ",
+            "Returning after a break": "ವಿರಾಮದ ನಂತರ ಮರಳುತ್ತಿದ್ದೇನೆ",
+            "No preference": "ಯಾವುದೇ ಆದ್ಯತೆ ಇಲ್ಲ"
+          }
+        },
+        "minEducationalInstitute": {
+          "title": "ಬೇಕಾದ ಕನಿಷ್ಠ ವಿದ್ಯಾರ್ಹತೆ ಅಥವಾ ಕೌಶಲ್ಯ",
+          "description": "ಅಭ್ಯರ್ಥಿ ಓದಿದ ಅತ್ಯುನ್ನತ ಶಿಕ್ಷಣ ಸಂಸ್ಥೆಯ ಕನಿಷ್ಠ ಮಟ್ಟವನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+          "enum": {
+            "School": "ಶಾಲೆ",
+            "PU College": "PU ಕಾಲೇಜು",
+            "College": "ಕಾಲೇಜು",
+            "ITI": "ITI",
+            "Other Vocational Training": "ಇತರ ವೃತ್ತಿಪರ ತರಬೇತಿ",
+            "Polytechnic": "ಪಾಲಿಟೆಕ್ನಿಕ್",
+            "Diploma": "ಡಿಪ್ಲೊಮಾ",
+            "Certification": "ಪ್ರಮಾಣಪತ್ರ",
+            "Learned Informally": "ಅನೌಪಚಾರಿಕವಾಗಿ ಕಲಿತದ್ದು",
+            "None": "ಯಾವುದೂ ಇಲ್ಲ"
+          }
+        },
+        "workExperienceYears": {
+          "title": "ಕೆಲಸದ ಅನುಭವ (ವರ್ಷಗಳು)",
+          "description": "ಆದ್ಯತೆಯ ಕನಿಷ್ಠ ಕೆಲಸದ ಅನುಭವದ ವರ್ಷಗಳು",
+          "enum": {
+            "< 1 Year": "1 ವರ್ಷಕ್ಕಿಂತ ಕಡಿಮೆ",
+            "1 Year": "1 ವರ್ಷ",
+            "2 Years": "2 ವರ್ಷಗಳು",
+            "3 Years": "3 ವರ್ಷಗಳು",
+            "3-5 Years": "3-5 ವರ್ಷಗಳು",
+            "5-10 Years": "5-10 ವರ್ಷಗಳು",
+            "10-15 Years": "10-15 ವರ್ಷಗಳು",
+            "15+ Years": "15+ ವರ್ಷಗಳು"
+          }
+        },
+        "lastRoleHeld": {
+          "title": "ಕೊನೆಯ ಹುದ್ದೆಯ ಹೆಸರು",
+          "description": "ಅಭ್ಯರ್ಥಿ ಕೊನೆಯದಾಗಿ ನಿರ್ವಹಿಸಿರಬೇಕಾದ ಹುದ್ದೆಗಳ ಹೆಸರುಗಳನ್ನು ನಮೂದಿಸಿ",
+          "placeholder": "ಅಭ್ಯರ್ಥಿ ಕೊನೆಯದಾಗಿ ನಿರ್ವಹಿಸಿರಬೇಕಾದ ಹುದ್ದೆಗಳ ಹೆಸರುಗಳನ್ನು ನಮೂದಿಸಿ"
+        },
+        "minQualificationSchool": {
+          "title": "ಕನಿಷ್ಠ ಅತ್ಯುನ್ನತ ವಿದ್ಯಾರ್ಹತೆ (ಶಾಲೆ)",
+          "description": "ಪೂರ್ಣಗೊಳಿಸಿದ ಅತ್ಯುನ್ನತ ಶಾಲಾ ಹಂತವನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+          "enum": {
+            "10th": "10ನೇ ತರಗತಿ",
+            "12th": "12ನೇ ತರಗತಿ",
+            "Other": "ಇತರೆ"
+          }
+        },
+        "minQualificationSchoolOther": {
+          "title": "ಇತರ ಶಾಲಾ ವಿದ್ಯಾರ್ಹತೆಯನ್ನು ತಿಳಿಸಿ",
+          "description": "ದಯವಿಟ್ಟು ನಿಮ್ಮ ಇತರ ಶಾಲಾ ವಿದ್ಯಾರ್ಹತೆಯನ್ನು ತಿಳಿಸಿ"
+        },
+        "minQualificationCollege": {
+          "title": "ಕನಿಷ್ಠ ಅತ್ಯುನ್ನತ ವಿದ್ಯಾರ್ಹತೆ (ಕಾಲೇಜು)",
+          "description": "ಪೂರ್ಣಗೊಳಿಸಿದ ಅತ್ಯುನ್ನತ ಪದವಿಯನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+          "enum": {
+            "B.Tech/B.E.": "B.Tech/B.E.",
+            "B.Com": "B.Com",
+            "B.A.": "B.A.",
+            "B.B.A": "B.B.A",
+            "Other": "ಇತರೆ"
+          }
+        },
+        "minQualificationCollegeOther": {
+          "title": "ಇತರ ಕಾಲೇಜು ವಿದ್ಯಾರ್ಹತೆಯನ್ನು ತಿಳಿಸಿ",
+          "description": "ದಯವಿಟ್ಟು ನಿಮ್ಮ ಇತರ ಕಾಲೇಜು ವಿದ್ಯಾರ್ಹತೆಯನ್ನು ತಿಳಿಸಿ"
+        },
+        "minQualificationVocational": {
+          "title": "ಕನಿಷ್ಠ ಅತ್ಯುನ್ನತ ವಿದ್ಯಾರ್ಹತೆ (ಟ್ರೇಡ್)",
+          "description": "ನಿರ್ದಿಷ್ಟ ಟ್ರೇಡ್ ಅಥವಾ ವೃತ್ತಿಪರ ಕೌಶಲ್ಯವನ್ನು ನಮೂದಿಸಿ (ಉದಾ., ಎಲೆಕ್ಟ್ರೀಷಿಯನ್, ಫಿಟ್ಟರ್)",
+          "items": {
+            "enum": {
+              "Additive Manufacturing Technician Three D Painting": "Additive Manufacturing Technician Three D Painting",
+              "Additive Manufacturing Technician Three D Printing (NSQF)": "Additive Manufacturing Technician Three D Printing (NSQF)",
+              "ADVANCED CNC MACHINING TECHNICIAN (NSQF)": "ADVANCED CNC MACHINING TECHNICIAN (NSQF)",
+              "Aeronautical Structure and Equipment Fitter (NSQF)": "Aeronautical Structure and Equipment Fitter (NSQF)",
+              "Agro Processing (NSQF)": "Agro Processing (NSQF)",
+              "Architectural Draughtsman (NSQF)": "Architectural Draughtsman (NSQF)",
+              "Artificial Intelligence Programming Assistant (NSQF)": "Artificial Intelligence Programming Assistant (NSQF)",
+              "ARTISAN USING ADVANCED TOOL (NSQF)": "ARTISAN USING ADVANCED TOOL (NSQF)",
+              "Attendant Operator (Chemical Plant) (NSQF)": "Attendant Operator (Chemical Plant) (NSQF)",
+              "Baker and Confectioner (NSQF)": "Baker and Confectioner (NSQF)",
+              "Bamboo Works (NSQF)": "Bamboo Works (NSQF)",
+              "BASIC DESIGNER AND VIRTUAL VERIFIER (MECHANICAL) (NSQF)": "BASIC DESIGNER AND VIRTUAL VERIFIER (MECHANICAL) (NSQF)",
+              "Catering & Hospitality Assistant (NSQF)": "Catering & Hospitality Assistant (NSQF)",
+              "CENTRAL AIRCONDITION PLANT MECHANIC(NSQF)": "CENTRAL AIRCONDITION PLANT MECHANIC(NSQF)",
+              "Civil Engineer Assistant (NSQF)": "Civil Engineer Assistant (NSQF)",
+              "Computer Aided Embroidery And Designing (NSQF)": "Computer Aided Embroidery And Designing (NSQF)",
+              "Computer Aided Manufacturing (CAM) Programmer (NSQF)": "Computer Aided Manufacturing (CAM) Programmer (NSQF)",
+              "Computer Hardware & Network Maintenance (NSQF)": "Computer Hardware & Network Maintenance (NSQF)",
+              "Computer Operator & Programming Assistant (VI & OD) (NSQF)": "Computer Operator & Programming Assistant (VI & OD) (NSQF)",
+              "Computer Operator and Programming Assistant": "Computer Operator and Programming Assistant",
+              "Computer Operator and Programming Assistant (NSQF)": "Computer Operator and Programming Assistant (NSQF)",
+              "Cosmetology (NSQF)": "Cosmetology (NSQF)",
+              "Cutting & Sewing (VI & OD) (NSQF)": "Cutting & Sewing (VI & OD) (NSQF)",
+              "Dairying": "Dairying",
+              "Dairying(NSQF)": "Dairying(NSQF)",
+              "Data Base System Assistant (NSQF)": "Data Base System Assistant (NSQF)",
+              "Data Entry Operator (NSQF)": "Data Entry Operator (NSQF)",
+              "Dental Laboratory Equipment Technician (NSQF)": "Dental Laboratory Equipment Technician (NSQF)",
+              "Desk Top Publishing Operator (NSQF)": "Desk Top Publishing Operator (NSQF)",
+              "Desktop Publishing Operator (VI & OD) (NSQF)": "Desktop Publishing Operator (VI & OD) (NSQF)",
+              "Desktop Publishing Operator (VI) (NSQF)": "Desktop Publishing Operator (VI) (NSQF)",
+              "Digital Photographer (NSQF)": "Digital Photographer (NSQF)",
+              "Domestic Painter (NSQF)": "Domestic Painter (NSQF)",
+              "Draftsman Civil (NSQF)": "Draftsman Civil (NSQF)",
+              "Draughtsman (Civil) (NSQF)": "Draughtsman (Civil) (NSQF)",
+              "Draughtsman (Mechanical) (NSQF)": "Draughtsman (Mechanical) (NSQF)",
+              "Dress Making (NSQF)": "Dress Making (NSQF)",
+              "Driver Cum Mechanic (NSQF)": "Driver Cum Mechanic (NSQF)",
+              "Drone Pilot ( Junior) (NSQF)": "Drone Pilot ( Junior) (NSQF)",
+              "Drone Technician(NSQF)": "Drone Technician(NSQF)",
+              "Early Childhood Educator": "Early Childhood Educator",
+              "Early Childhood Educator(NSQF)": "Early Childhood Educator(NSQF)",
+              "Electrician": "Electrician",
+              "Electrician (NSQF)": "Electrician (NSQF)",
+              "Electrician Power Distribution (NSQF)": "Electrician Power Distribution (NSQF)",
+              "Electronics Mechanic (NSQF)": "Electronics Mechanic (NSQF)",
+              "Electroplater": "Electroplater",
+              "Electroplater (NSQF)": "Electroplater (NSQF)",
+              "Event Management Assitant (NSQF)": "Event Management Assitant (NSQF)",
+              "Fashion Design & Technology (NSQF)": "Fashion Design & Technology (NSQF)",
+              "Fibre to Home Technician (NSQF)": "Fibre to Home Technician (NSQF)",
+              "Finance Executive (NSQF)": "Finance Executive (NSQF)",
+              "Fire Technology and Industrial Safety Management (NSQF)": "Fire Technology and Industrial Safety Management (NSQF)",
+              "Firemen (NSQF)": "Firemen (NSQF)",
+              "Fitter": "Fitter",
+              "Fitter (NSQF)": "Fitter (NSQF)",
+              "Floriculture & Landscaping (NSQF)": "Floriculture & Landscaping (NSQF)",
+              "Food & Beverages Services Assistant (NSQF)": "Food & Beverages Services Assistant (NSQF)",
+              "Food Beverage (NSQF)": "Food Beverage (NSQF)",
+              "Food Production (General) (NSQF)": "Food Production (General) (NSQF)",
+              "Footwear maker (NSQF)": "Footwear maker (NSQF)",
+              "Foundryman": "Foundryman",
+              "Foundryman (NSQF)": "Foundryman (NSQF)",
+              "Front Office Assistant (NSQF)": "Front Office Assistant (NSQF)",
+              "Fruit and Vegetable Processor (NSQF)": "Fruit and Vegetable Processor (NSQF)",
+              "Geo Informatics Assitant (NSQF)": "Geo Informatics Assitant (NSQF)",
+              "Geriatric (Old Age) Care (NSQF)": "Geriatric (Old Age) Care (NSQF)",
+              "Hair & Skin Care (VI & OD) (NSQF)": "Hair & Skin Care (VI & OD) (NSQF)",
+              "Health Safety & Environment (NSQF)": "Health Safety & Environment (NSQF)",
+              "Health Sanitary Inspector (NSQF)": "Health Sanitary Inspector (NSQF)",
+              "Horticulture (NSQF)": "Horticulture (NSQF)",
+              "Horticulture (P)": "Horticulture (P)",
+              "Hospital House Keeping (NSQF)": "Hospital House Keeping (NSQF)",
+              "House Keeper (NSQF)": "House Keeper (NSQF)",
+              "Human Resource Executive (NSQF)": "Human Resource Executive (NSQF)",
+              "In Plant Logistics Assistant (NSQF)": "In Plant Logistics Assistant (NSQF)",
+              "Industrial Painter (NSQF)": "Industrial Painter (NSQF)",
+              "INDUSTRIAL ROBOTICS AND DIGITAL MANUFACTURING TECHNICIAN (NSQF)": "INDUSTRIAL ROBOTICS AND DIGITAL MANUFACTURING TECHNICIAN (NSQF)",
+              "Information Communication Technology System Maintenance (NSQF)": "Information Communication Technology System Maintenance (NSQF)",
+              "Information Technology (NSQF)": "Information Technology (NSQF)",
+              "Instrument Mechanic (Chemical Plant) (NSQF)": "Instrument Mechanic (Chemical Plant) (NSQF)",
+              "Instrument Mechanic (NSQF)": "Instrument Mechanic (NSQF)",
+              "Interior Decoration and Designing (P)": "Interior Decoration and Designing (P)",
+              "Interior Design & Decoration (NSQF)": "Interior Design & Decoration (NSQF)",
+              "IoT Technician (Smart Agriculture)(NSQF)": "IoT Technician (Smart Agriculture)(NSQF)",
+              "IoT Technician (Smart City)(NSQF)": "IoT Technician (Smart City)(NSQF)",
+              "IoT Technician (Smart healthcare)(NSQF)": "IoT Technician (Smart healthcare)(NSQF)",
+              "Laboratory Assistant (Chemical Plant) (NSQF)": "Laboratory Assistant (Chemical Plant) (NSQF)",
+              "Leather Goods Maker (NSQF)": "Leather Goods Maker (NSQF)",
+              "Lift and Escalator Mechanic (NSQF)": "Lift and Escalator Mechanic (NSQF)",
+              "Lift Mechanic (P)": "Lift Mechanic (P)",
+              "Machinist (Grinder) (NSQF)": "Machinist (Grinder) (NSQF)",
+              "Machinist (NSQF)": "Machinist (NSQF)",
+              "Maintenance Mechanic (Chemical Plant) (NSQF)": "Maintenance Mechanic (Chemical Plant) (NSQF)",
+              "MANUFACTURING PROCESS CONTROL AND AUTOMATION (NSQF)": "MANUFACTURING PROCESS CONTROL AND AUTOMATION (NSQF)",
+              "Marine Engine Fitter (NSQF)": "Marine Engine Fitter (NSQF)",
+              "Marine Fitter (NSQF)": "Marine Fitter (NSQF)",
+              "Marketing Executive (NSQF)": "Marketing Executive (NSQF)",
+              "Mason (Building Constructor) (NSQF)": "Mason (Building Constructor) (NSQF)",
+              "Mechanic (Motor Vehicle) (NSQF)": "Mechanic (Motor Vehicle) (NSQF)",
+              "Mechanic (Tractor) (NSQF)": "Mechanic (Tractor) (NSQF)",
+              "Mechanic Agriculture Machinery (NSQF)": "Mechanic Agriculture Machinery (NSQF)",
+              "Mechanic Auto Body Painting (NSQF)": "Mechanic Auto Body Painting (NSQF)",
+              "Mechanic Auto Body Repair (NSQF)": "Mechanic Auto Body Repair (NSQF)",
+              "Mechanic Auto Electrical and Electronics (NSQF)": "Mechanic Auto Electrical and Electronics (NSQF)",
+              "Mechanic Consumer Electronics Appliances (NSQF)": "Mechanic Consumer Electronics Appliances (NSQF)",
+              "Mechanic Diesel (NSQF)": "Mechanic Diesel (NSQF)",
+              "MECHANIC ELECTRIC VEHICLE (NSQF)": "MECHANIC ELECTRIC VEHICLE (NSQF)",
+              "Mechanic Lens/Prism Grinding (NSQF)": "Mechanic Lens/Prism Grinding (NSQF)",
+              "Mechanic Machine Tool Maintenance (NSQF)": "Mechanic Machine Tool Maintenance (NSQF)",
+              "Mechanic Mechatronics (NSQF)": "Mechanic Mechatronics (NSQF)",
+              "Mechanic Mining Machinery (NSQF)": "Mechanic Mining Machinery (NSQF)",
+              "Mechanic Two & Three Wheeler (NSQF)": "Mechanic Two & Three Wheeler (NSQF)",
+              "Metal Cutting Attendant (VI) (NSQF)": "Metal Cutting Attendant (VI) (NSQF)",
+              "Milk & Milk Product Technician (NSQF)": "Milk & Milk Product Technician (NSQF)",
+              "Multimedia Animation & Special Effects (NSQF)": "Multimedia Animation & Special Effects (NSQF)",
+              "Operator Advanced Machine Tools (NSQF)": "Operator Advanced Machine Tools (NSQF)",
+              "Painter General (NSQF)": "Painter General (NSQF)",
+              "Photographer (NSQF)": "Photographer (NSQF)",
+              "Physiotherapy Technician (NSQF)": "Physiotherapy Technician (NSQF)",
+              "Plastic Processing Operator (NSQF)": "Plastic Processing Operator (NSQF)",
+              "Plumber (NSQF)": "Plumber (NSQF)",
+              "Pump Operator-Cum-Mechanic (NSQF)": "Pump Operator-Cum-Mechanic (NSQF)",
+              "Radiology - Technician (NSQF)": "Radiology - Technician (NSQF)",
+              "Radiology Technician (NSQF)": "Radiology Technician (NSQF)",
+              "REFRIGERATION AND AIR CONDITIONING TECHNICIAN(NSQF)": "REFRIGERATION AND AIR CONDITIONING TECHNICIAN(NSQF)",
+              "Secretarial Practice (English) (NSQF)": "Secretarial Practice (English) (NSQF)",
+              "Sewing Technology (NSQF)": "Sewing Technology (NSQF)",
+              "Sheet Metal Worker (NSQF)": "Sheet Metal Worker (NSQF)",
+              "Smartphone Technician Cum App Tester (NSQF)": "Smartphone Technician Cum App Tester (NSQF)",
+              "Software Testing Assistant (NSQF)": "Software Testing Assistant (NSQF)",
+              "Soil Testing and Crop Technician (NSQF)": "Soil Testing and Crop Technician (NSQF)",
+              "Solar Technician (Electrical) (NSQF)": "Solar Technician (Electrical) (NSQF)",
+              "Solar Technician (NSQF)": "Solar Technician (NSQF)",
+              "Spa Therapy (NSQF)": "Spa Therapy (NSQF)",
+              "Spinning Technician (NSQF)": "Spinning Technician (NSQF)",
+              "Stenographer & Secretarial Assistant (English) (NSQF)": "Stenographer & Secretarial Assistant (English) (NSQF)",
+              "Stenographer & Secretarial Assistant (Hindi) (NSQF)": "Stenographer & Secretarial Assistant (Hindi) (NSQF)",
+              "Stone Mining Machine Operator (NSQF)": "Stone Mining Machine Operator (NSQF)",
+              "Stone Processing Machine Operator (NSQF)": "Stone Processing Machine Operator (NSQF)",
+              "Surface Ornamentation Techniques (Embroidery) (NSQF)": "Surface Ornamentation Techniques (Embroidery) (NSQF)",
+              "Surveyor": "Surveyor",
+              "Surveyor (NSQF)": "Surveyor (NSQF)",
+              "Surveyor (Two Years)": "Surveyor (Two Years)",
+              "Technician Electronics System Design and Repair (NSQF)": "Technician Electronics System Design and Repair (NSQF)",
+              "Technician Mechatronics (NSQF)": "Technician Mechatronics (NSQF)",
+              "TECHNICIAN MEDICAL ELECTRONICS(NSQF)": "TECHNICIAN MEDICAL ELECTRONICS(NSQF)",
+              "Technician Power Electronics System (NSQF)": "Technician Power Electronics System (NSQF)",
+              "Textile Mechatronics (NSQF)": "Textile Mechatronics (NSQF)",
+              "Textile Wet Processing Technician (NSQF)": "Textile Wet Processing Technician (NSQF)",
+              "Tool & Die Maker (Dies & Moulds) (NSQF)": "Tool & Die Maker (Dies & Moulds) (NSQF)",
+              "Tool & Die Maker (Press Tools, Jigs & Fixtures)": "Tool & Die Maker (Press Tools, Jigs & Fixtures)",
+              "Tool & Die Maker (Press Tools, Jigs & Fixtures) (NSQF)": "Tool & Die Maker (Press Tools, Jigs & Fixtures) (NSQF)",
+              "Tourist Guide (NSQF)": "Tourist Guide (NSQF)",
+              "Travel & Tour Assistant (NSQF)": "Travel & Tour Assistant (NSQF)",
+              "Turner (NSQF)": "Turner (NSQF)",
+              "Vessel Navigator (NSQF)": "Vessel Navigator (NSQF)",
+              "Warehouse Technician (NSQF)": "Warehouse Technician (NSQF)",
+              "Weaving Technician (NSQF)": "Weaving Technician (NSQF)",
+              "Weaving Technician for Silk & Woolen Fabrics (NSQF)": "Weaving Technician for Silk & Woolen Fabrics (NSQF)",
+              "Welder": "Welder",
+              "Welder (Fabrication & Fitting) (NSQF)": "Welder (Fabrication & Fitting) (NSQF)",
+              "Welder (GMAW & GTAW) (NSQF)": "Welder (GMAW & GTAW) (NSQF)",
+              "Welder (NSQF)": "Welder (NSQF)",
+              "Welder (Pipe) (NSQF)": "Welder (Pipe) (NSQF)",
+              "Welder (Structural) (NSQF)": "Welder (Structural) (NSQF)",
+              "Welder (Welding & Inspection) (NSQF)": "Welder (Welding & Inspection) (NSQF)",
+              "Wireman (NSQF)": "Wireman (NSQF)",
+              "Wood Work Technician (NSQF)": "Wood Work Technician (NSQF)"
+            }
+          }
+        },
+        "minQualificationPolytechnic": {
+          "title": "ಕನಿಷ್ಠ ಅತ್ಯುನ್ನತ ವಿದ್ಯಾರ್ಹತೆ (ಪಾಲಿಟೆಕ್ನಿಕ್/ಡಿಪ್ಲೊಮಾ)",
+          "description": "ಪೂರ್ಣಗೊಳಿಸಿದ ಡಿಪ್ಲೊಮಾ ವಿಭಾಗವನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+          "enum": {
+            "Diploma in Mechanical": "ಮೆಕ್ಯಾನಿಕಲ್‌ನಲ್ಲಿ ಡಿಪ್ಲೊಮಾ",
+            "Diploma in Electrical": "ಎಲೆಕ್ಟ್ರಿಕಲ್‌ನಲ್ಲಿ ಡಿಪ್ಲೊಮಾ",
+            "Diploma in Electronics": "ಎಲೆಕ್ಟ್ರಾನಿಕ್ಸ್‌ನಲ್ಲಿ ಡಿಪ್ಲೊಮಾ",
+            "Diploma in Civil": "ಸಿವಿಲ್‌ನಲ್ಲಿ ಡಿಪ್ಲೊಮಾ",
+            "Diploma in Computer Science": "ಕಂಪ್ಯೂಟರ್ ಸೈನ್ಸ್‌ನಲ್ಲಿ ಡಿಪ್ಲೊಮಾ",
+            "Diploma in Automobile": "ಆಟೋಮೊಬೈಲ್‌ನಲ್ಲಿ ಡಿಪ್ಲೊಮಾ",
+            "Diploma in Others": "ಇತರ ವಿಷಯಗಳಲ್ಲಿ ಡಿಪ್ಲೊಮಾ"
+          }
+        },
+        "minQualificationPolytechnicOther": {
+          "title": "ಇತರ ಪಾಲಿಟೆಕ್ನಿಕ್/ಡಿಪ್ಲೊಮಾ ವಿಭಾಗವನ್ನು ತಿಳಿಸಿ",
+          "description": "ದಯವಿಟ್ಟು ನಿಮ್ಮ ಇತರ ಡಿಪ್ಲೊಮಾ ವಿಭಾಗವನ್ನು ತಿಳಿಸಿ"
+        },
+        "minQualificationCert": {
+          "title": "ಪ್ರಮಾಣಪತ್ರ / ಕೌಶಲ್ಯದ ವಿವರಗಳು",
+          "description": "ಪ್ರಮಾಣಪತ್ರದ ಅಥವಾ ಕೆಲಸದಲ್ಲಿ ಕಲಿತ ಕೌಶಲ್ಯದ ಹೆಸರನ್ನು ನಮೂದಿಸಿ"
+        },
+        "minQualificationInformal": {
+          "title": "ಅನೌಪಚಾರಿಕವಾಗಿ ಕಲಿತ ಕೌಶಲ್ಯಗಳು",
+          "description": "ಅನೌಪಚಾರಿಕವಾಗಿ ಕಲಿತ ಕೌಶಲ್ಯಗಳನ್ನು ವಿವರಿಸಿ (ಉದಾ., ಸೈಕಲ್ ರಿಪೇರಿ, ಮನೆಯಲ್ಲಿ ಹೊಲಿಗೆ)"
+        },
+        "workingHours": {
+          "title": "ಕೆಲಸದ ಸಮಯ"
+        },
+        "typeOfJob": {
+          "title": "ಉದ್ಯೋಗದ ಪ್ರಕಾರ",
+          "enum": {
+            "WFH": "ಮನೆಯಿಂದ ಕೆಲಸ",
+            "Desk": "ಡೆಸ್ಕ್",
+            "On-Field": "ಫೀಲ್ಡ್‌ನಲ್ಲಿ",
+            "Standing": "ನಿಂತುಕೊಂಡು"
+          }
+        },
+        "jobCategory": {
+          "title": "ಉದ್ಯೋಗದ ವರ್ಗ",
+          "enum": {
+            "Manufacturing": "ಉತ್ಪಾದನೆ (ಮ್ಯಾನುಫ್ಯಾಕ್ಚರಿಂಗ್)",
+            "Retail": "ರಿಟೇಲ್",
+            "Field Sales": "ಫೀಲ್ಡ್ ಸೇಲ್ಸ್",
+            "Telecalling": "ಟೆಲಿಕಾಲಿಂಗ್",
+            "Accounts": "ಅಕೌಂಟ್ಸ್",
+            "Data Entry": "ಡೇಟಾ ಎಂಟ್ರಿ",
+            "Design - Web Design": "ಡಿಸೈನ್ - ವೆಬ್ ಡಿಸೈನ್",
+            "Graphic Design": "ಗ್ರಾಫಿಕ್ ಡಿಸೈನ್",
+            "HR-Admin": "HR-ಅಡ್ಮಿನ್",
+            "Unskilled Labour": "ಕೌಶಲ್ಯರಹಿತ ಕೂಲಿ ಕೆಲಸ"
+          }
+        },
+        "benefitsOffered": {
+          "title": "ನೀಡುವ ಸೌಲಭ್ಯಗಳು",
+          "description": "ಈ ಉದ್ಯೋಗದಲ್ಲಿ ಸಿಗುವ ಸೌಲಭ್ಯಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+          "items": {
+            "enum": {
+              "Food Provided": "ಊಟ ನೀಡಲಾಗುತ್ತದೆ",
+              "Travel / Transport Provided": "ಪ್ರಯಾಣ / ಸಾರಿಗೆ ವ್ಯವಸ್ಥೆ ನೀಡಲಾಗುತ್ತದೆ",
+              "Travel Allowance": "ಪ್ರಯಾಣ ಭತ್ಯೆ",
+              "PF / ESIC": "PF / ESIC",
+              "Accommodation Provided": "ವಸತಿ ನೀಡಲಾಗುತ್ತದೆ",
+              "Other": "ಇತರೆ"
+            }
+          }
+        },
+        "benefitsOfferedOther": {
+          "title": "ಇತರ ಸೌಲಭ್ಯಗಳು",
+          "description": "ದಯವಿಟ್ಟು ನೀಡುವ ಇತರ ಸೌಲಭ್ಯಗಳನ್ನು ತಿಳಿಸಿ",
+          "placeholder": "ದಯವಿಟ್ಟು ನೀಡುವ ಇತರ ಸೌಲಭ್ಯಗಳನ್ನು ತಿಳಿಸಿ"
+        },
+        "employeeFriendliness": {
+          "title": "ಉದ್ಯೋಗಿ ಸ್ನೇಹಿ",
+          "items": {
+            "enum": {
+              "Women Friendly": "ಮಹಿಳಾ ಸ್ನೇಹಿ",
+              "Transgender Friendly": "ತೃತೀಯ ಲಿಂಗಿ ಸ್ನೇಹಿ",
+              "Disability Friendly": "ಅಂಗವಿಕಲ ಸ್ನೇಹಿ",
+              "Night-Shift Friendly": "ರಾತ್ರಿ ಪಾಳಿ ಸ್ನೇಹಿ",
+              "On Time Payments": "ಸಮಯಕ್ಕೆ ಸರಿಯಾಗಿ ಪಾವತಿ",
+              "No Harassment Policy": "ಕಿರುಕುಳ ವಿರೋಧಿ ನೀತಿ"
+            }
+          }
+        },
+        "servicesOffered": {
+          "title": "ನೀವು ಈ ಯಾವುದಾದರೂ ಸೇವೆಗಳನ್ನು ನೀಡುತ್ತೀರಾ?",
+          "items": {
+            "enum": {
+              "Skilling & Vocational Training": "ಕೌಶಲ್ಯ ಮತ್ತು ವೃತ್ತಿಪರ ತರಬೇತಿ",
+              "Job Placement Assistance": "ಉದ್ಯೋಗ ಪಡೆಯಲು ಸಹಾಯ",
+              "Apprenticeship Program": "ಅಪ್ರೆಂಟಿಸ್‌ಶಿಪ್ ಕಾರ್ಯಕ್ರಮ",
+              "Career Counseling & Interview Prep": "ವೃತ್ತಿ ಸಲಹೆ ಮತ್ತು ಸಂದರ್ಶನದ ತಯಾರಿ",
+              "Financial Aid / Scheme Enrolment": "ಆರ್ಥಿಕ ನೆರವು / ಯೋಜನೆಗೆ ನೋಂದಣಿ",
+              "Other Support (Accommodation / Travel)": "ಇತರ ಬೆಂಬಲ (ವಸತಿ / ಪ್ರಯಾಣ)",
+              "No Other Help Needed": "ಬೇರೆ ಸಹಾಯ ಬೇಕಿಲ್ಲ"
+            }
+          }
+        },
+        "serviceDetails": {
+          "title": "ನೀಡುವ ಸೇವೆ, ಅವಕಾಶ ಅಥವಾ ಬೆಂಬಲದ ಬಗ್ಗೆ ಹೆಚ್ಚಿನ ವಿವರ ನೀಡಿ."
+        },
+        "needHelpAreas": {
+          "title": "ಈ ಯಾವುದಾದರೂ ವಿಷಯಗಳಲ್ಲಿ ನಿಮಗೆ ಸಹಾಯ ಬೇಕೇ?",
+          "items": {
+            "enum": {
+              "Hiring": "ನೇಮಕಾತಿ",
+              "Candidate Verification": "ಅಭ್ಯರ್ಥಿ ಪರಿಶೀಲನೆ",
+              "Skill & Vocational Training": "ಕೌಶಲ್ಯ ಮತ್ತು ವೃತ್ತಿಪರ ತರಬೇತಿ",
+              "IT & Tech Services": "IT ಮತ್ತು ಟೆಕ್ ಸೇವೆಗಳು",
+              "Marketing & Sales Support": "ಮಾರ್ಕೆಟಿಂಗ್ ಮತ್ತು ಸೇಲ್ಸ್ ಬೆಂಬಲ",
+              "Training & Coaching": "ತರಬೇತಿ ಮತ್ತು ಕೋಚಿಂಗ್",
+              "Engineering & Design": "ಎಂಜಿನಿಯರಿಂಗ್ ಮತ್ತು ಡಿಸೈನ್",
+              "Repair & Maintenance": "ರಿಪೇರಿ ಮತ್ತು ನಿರ್ವಹಣೆ",
+              "Construction & Building": "ನಿರ್ಮಾಣ ಮತ್ತು ಕಟ್ಟಡ",
+              "Admin & Document Support": "ಆಡಳಿತ ಮತ್ತು ದಾಖಲೆಗಳ ಬೆಂಬಲ"
+            }
+          }
+        },
+        "supportNeededDetails": {
+          "title": "ನಿಮಗೆ ಯಾವ ಬೆಂಬಲ ಬೇಕು ಎಂಬುದರ ಬಗ್ಗೆ ಸ್ವಲ್ಪ ವಿವರ ನೀಡಿ."
+        },
+        "companyGstOrUdyamNumber": {
+          "title": "ಕಂಪನಿಯ GST ಅಥವಾ ಉದ್ಯಮ್ ಸಂಖ್ಯೆ"
+        },
+        "minQualificationPuCollege": {
+          "title": "ಕನಿಷ್ಠ ವಿದ್ಯಾರ್ಹತೆ (PU ಕಾಲೇಜು)",
+          "enum": {
+            "11th": "11ನೇ ತರಗತಿ",
+            "12th": "12ನೇ ತರಗತಿ",
+            "Intermediate 1": "ಇಂಟರ್ಮೀಡಿಯೆಟ್ 1",
+            "Intermediate 2": "ಇಂಟರ್ಮೀಡಿಯೆಟ್ 2"
+          }
+        },
+        "officialAddress": {
+          "title": "ಅಧಿಕೃತ ವಿಳಾಸ",
+          "description": "ಕಂಪನಿಯ ನೋಂದಾಯಿತ ವಿಳಾಸ. ಇದು ಹುಡುಕಾಟ ಕಾರ್ಡ್ ಅಥವಾ ನಕ್ಷೆಯಲ್ಲಿ ಕಾಣಿಸುವುದಿಲ್ಲ."
+        }
+      }
+    },
+    "service_provider/profile_1.0": {
+      "title": "ಸೇವಾ ಪೂರೈಕೆದಾರರ ಪ್ರೊಫೈಲ್ 1.0",
+      "sections": {
+        "About the Organisation": "ಸಂಸ್ಥೆಯ ಬಗ್ಗೆ",
+        "Contact": "ಸಂಪರ್ಕ",
+        "Who You Serve": "ನೀವು ಯಾರಿಗೆ ಸೇವೆ ನೀಡುತ್ತೀರಿ",
+        "What You Offer": "ನೀವು ಏನು ನೀಡುತ್ತೀರಿ",
+        "Where You Operate": "ನೀವು ಎಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತೀರಿ"
+      },
+      "properties": {
+        "contactPersonName": {
+          "title": "ಸಂಪರ್ಕ ವ್ಯಕ್ತಿಯ ಹೆಸರು"
+        },
+        "contactPhoneNumber": {
+          "title": "ಸಂಪರ್ಕ ಫೋನ್ ಸಂಖ್ಯೆ"
+        },
+        "contactEmail": {
+          "title": "ಸಂಪರ್ಕ ಇಮೇಲ್"
+        },
+        "organisationName": {
+          "title": "ಸಂಸ್ಥೆಯ ಹೆಸರು"
+        },
+        "website": {
+          "title": "ವೆಬ್‌ಸೈಟ್"
+        },
+        "ownershipType": {
+          "title": "ಮಾಲೀಕತ್ವ / ಆಡಳಿತದ ಪ್ರಕಾರ",
+          "enum": {
+            "Private": "ಖಾಸಗಿ",
+            "Government": "ಸರ್ಕಾರಿ",
+            "NGO": "NGO",
+            "Other": "ಇತರೆ"
+          }
+        },
+        "institutionType": {
+          "title": "ಸಂಸ್ಥೆಯ ಪ್ರಕಾರ",
+          "items": {
+            "enum": {
+              "Educational": "ಶೈಕ್ಷಣಿಕ",
+              "Non-Educational": "ಶೈಕ್ಷಣಿಕವಲ್ಲದ"
+            }
+          }
+        },
+        "institutionSubTypeEducational": {
+          "title": "ಸಂಸ್ಥೆಯ ಉಪ-ಪ್ರಕಾರ (ಶೈಕ್ಷಣಿಕ)",
+          "items": {
+            "enum": {
+              "School": "ಶಾಲೆ",
+              "PU College": "PU ಕಾಲೇಜು",
+              "College": "ಕಾಲೇಜು",
+              "ITI": "ITI",
+              "Other Vocational Training": "ಇತರ ವೃತ್ತಿಪರ ತರಬೇತಿ",
+              "Polytechnic": "ಪಾಲಿಟೆಕ್ನಿಕ್",
+              "Diploma": "ಡಿಪ್ಲೊಮಾ",
+              "Certification": "ಪ್ರಮಾಣಪತ್ರ",
+              "Learned Informally": "ಅನೌಪಚಾರಿಕವಾಗಿ ಕಲಿತದ್ದು",
+              "Other": "ಇತರೆ"
+            }
+          }
+        },
+        "institutionSubTypeNonEducational": {
+          "title": "ಸಂಸ್ಥೆಯ ಉಪ-ಪ್ರಕಾರ (ಶೈಕ್ಷಣಿಕವಲ್ಲದ)",
+          "items": {
+            "enum": {
+              "Employment Exchange": "ಉದ್ಯೋಗ ವಿನಿಮಯ ಕೇಂದ್ರ",
+              "Placement Agency": "ಪ್ಲೇಸ್‌ಮೆಂಟ್ ಏಜೆನ್ಸಿ",
+              "Community Group": "ಸಮುದಾಯ ಗುಂಪು",
+              "Individual Trainer / Counsellor": "ವೈಯಕ್ತಿಕ ತರಬೇತುದಾರ / ಸಲಹೆಗಾರ",
+              "Business consultants": "ವ್ಯಾಪಾರ ಸಲಹೆಗಾರರು",
+              "Financial-service providers": "ಹಣಕಾಸು ಸೇವೆ ನೀಡುವವರು",
+              "Legal and compliance-service providers": "ಕಾನೂನು ಮತ್ತು ಅನುಸರಣೆ ಸೇವೆ ನೀಡುವವರು",
+              "Marketing-service providers": "ಮಾರ್ಕೆಟಿಂಗ್ ಸೇವೆ ನೀಡುವವರು",
+              "Technology providers": "ತಂತ್ರಜ್ಞಾನ ಪೂರೈಕೆದಾರರು",
+              "Mentors": "ಮಾರ್ಗದರ್ಶಕರು",
+              "Incubators": "ಇನ್‌ಕ್ಯುಬೇಟರ್‌ಗಳು",
+              "Career counsellors": "ವೃತ್ತಿ ಸಲಹೆಗಾರರು",
+              "Relevant gig and professional-service providers": "ಸಂಬಂಧಿತ ಗಿಗ್ ಮತ್ತು ವೃತ್ತಿಪರ ಸೇವೆ ನೀಡುವವರು",
+              "Background-verification providers": "ಹಿನ್ನೆಲೆ ಪರಿಶೀಲನೆ ಮಾಡುವವರು",
+              "Other": "ಇತರೆ"
+            }
+          }
+        },
+        "whoCanContact": {
+          "title": "ಸೇವೆಗಳಿಗಾಗಿ ನಿಮ್ಮನ್ನು ಯಾರು ಸಂಪರ್ಕಿಸಬಹುದು?",
+          "items": {
+            "enum": {
+              "Job Seekers": "ಉದ್ಯೋಗಾಕಾಂಕ್ಷಿಗಳು",
+              "Job Providers": "ಉದ್ಯೋಗದಾತರು"
+            }
+          }
+        },
+        "targetSeekersEducational": {
+          "title": "ನೀವು ಯಾವ ರೀತಿಯ ಉದ್ಯೋಗಾಕಾಂಕ್ಷಿಗಳಿಗೆ ಸೇವೆ ನೀಡಲು ಬಯಸುತ್ತೀರಿ?",
+          "items": {
+            "enum": {
+              "School graduates (10th / 12th)": "ಶಾಲೆ ಮುಗಿಸಿದವರು (10ನೇ / 12ನೇ)",
+              "ITI / Vocational graduates": "ITI / ವೃತ್ತಿಪರ ಕೋರ್ಸ್ ಮುಗಿಸಿದವರು",
+              "Polytechnic / Diploma holders": "ಪಾಲಿಟೆಕ್ನಿಕ್ / ಡಿಪ್ಲೊಮಾ ಪಡೆದವರು",
+              "College graduates": "ಕಾಲೇಜು ಪದವೀಧರರು",
+              "Experienced workers": "ಅನುಭವಿ ಕೆಲಸಗಾರರು",
+              "All job seekers": "ಎಲ್ಲಾ ಉದ್ಯೋಗಾಕಾಂಕ್ಷಿಗಳು"
+            }
+          }
+        },
+        "targetSeekersNonEducational": {
+          "title": "ನೀವು ಯಾವ ರೀತಿಯ ಉದ್ಯೋಗದಾತರಿಗೆ ಸೇವೆ ನೀಡಲು ಬಯಸುತ್ತೀರಿ?",
+          "items": {
+            "enum": {
+              "MSMEs": "MSMEs"
+            }
+          }
+        },
+        "servicesEducationalForSeekers": {
+          "title": "ನೀವು ಉದ್ಯೋಗಾಕಾಂಕ್ಷಿಗಳಿಗೆ ಯಾವ ಸೇವೆಗಳನ್ನು ನೀಡುತ್ತೀರಿ? (ಶೈಕ್ಷಣಿಕ)",
+          "items": {
+            "enum": {
+              "Skilling & Vocational Training": "ಕೌಶಲ್ಯ ಮತ್ತು ವೃತ್ತಿಪರ ತರಬೇತಿ",
+              "Job Placement Assistance": "ಉದ್ಯೋಗ ಪಡೆಯಲು ಸಹಾಯ",
+              "Career Counseling & Interview Prep": "ವೃತ್ತಿ ಸಲಹೆ ಮತ್ತು ಸಂದರ್ಶನದ ತಯಾರಿ",
+              "Candidate Verification": "ಅಭ್ಯರ್ಥಿ ಪರಿಶೀಲನೆ"
+            }
+          }
+        },
+        "servicesEducationalForProviders": {
+          "title": "ನೀವು ಉದ್ಯೋಗದಾತರಿಗೆ ಯಾವ ಸೇವೆಗಳನ್ನು ನೀಡುತ್ತೀರಿ? (ಶೈಕ್ಷಣಿಕ)",
+          "items": {
+            "enum": {
+              "Skilling & Vocational Training": "ಕೌಶಲ್ಯ ಮತ್ತು ವೃತ್ತಿಪರ ತರಬೇತಿ",
+              "Apprenticeship Program": "ಅಪ್ರೆಂಟಿಸ್‌ಶಿಪ್ ಕಾರ್ಯಕ್ರಮ",
+              "Career Counseling & Interview Prep": "ವೃತ್ತಿ ಸಲಹೆ ಮತ್ತು ಸಂದರ್ಶನದ ತಯಾರಿ",
+              "Financial Aid / Scheme Enrolment": "ಆರ್ಥಿಕ ನೆರವು / ಯೋಜನೆಗೆ ನೋಂದಣಿ",
+              "Other Support (Accommodation / Travel)": "ಇತರ ಬೆಂಬಲ (ವಸತಿ / ಪ್ರಯಾಣ)",
+              "Hiring": "ನೇಮಕಾತಿ",
+              "Candidate Verification": "ಅಭ್ಯರ್ಥಿ ಪರಿಶೀಲನೆ"
+            }
+          }
+        },
+        "servicesNonEducationalForSeekers": {
+          "title": "ನೀವು ಉದ್ಯೋಗಾಕಾಂಕ್ಷಿಗಳಿಗೆ ಯಾವ ಸೇವೆಗಳನ್ನು ನೀಡುತ್ತೀರಿ? (ಶೈಕ್ಷಣಿಕವಲ್ಲದ)",
+          "items": {
+            "enum": {
+              "Financial Aid / Scheme Enrolment": "ಆರ್ಥಿಕ ನೆರವು / ಯೋಜನೆಗೆ ನೋಂದಣಿ",
+              "Other Support (Accommodation / Travel)": "ಇತರ ಬೆಂಬಲ (ವಸತಿ / ಪ್ರಯಾಣ)"
+            }
+          }
+        },
+        "servicesNonEducationalForProviders": {
+          "title": "ನೀವು ಉದ್ಯೋಗದಾತರಿಗೆ ಯಾವ ಸೇವೆಗಳನ್ನು ನೀಡುತ್ತೀರಿ? (ಶೈಕ್ಷಣಿಕವಲ್ಲದ)",
+          "items": {
+            "enum": {
+              "IT & Tech Services": "IT ಮತ್ತು ಟೆಕ್ ಸೇವೆಗಳು",
+              "Marketing & Sales Support": "ಮಾರ್ಕೆಟಿಂಗ್ ಮತ್ತು ಸೇಲ್ಸ್ ಬೆಂಬಲ",
+              "Training & Coaching": "ತರಬೇತಿ ಮತ್ತು ಕೋಚಿಂಗ್",
+              "Engineering & Design": "ಎಂಜಿನಿಯರಿಂಗ್ ಮತ್ತು ಡಿಸೈನ್",
+              "Repair & Maintenance": "ರಿಪೇರಿ ಮತ್ತು ನಿರ್ವಹಣೆ",
+              "Construction & Building": "ನಿರ್ಮಾಣ ಮತ್ತು ಕಟ್ಟಡ",
+              "Admin & Document Support": "ಆಡಳಿತ ಮತ್ತು ದಾಖಲೆಗಳ ಬೆಂಬಲ"
+            }
+          }
+        },
+        "serviceAreas": {
+          "title": "ನೀವು ಯಾವ ಪಿನ್‌ಕೋಡ್ / ಪ್ರದೇಶ / ಬಡಾವಣೆ ಮತ್ತು ನಗರಗಳಲ್ಲಿ ಸೇವೆ ನೀಡುತ್ತೀರಿ?"
+        },
+        "officialAddress": {
+          "title": "ನಿಮ್ಮ ಅಧಿಕೃತ ವಿಳಾಸ ಯಾವುದು?"
+        },
+        "costToBeneficiary": {
+          "title": "ಫಲಾನುಭವಿಗೆ ವೆಚ್ಚ",
+          "enum": {
+            "Free": "ಉಚಿತ",
+            "Subsidised / Government-funded": "ರಿಯಾಯಿತಿ / ಸರ್ಕಾರಿ ಅನುದಾನಿತ",
+            "Paid": "ಶುಲ್ಕ ಸಹಿತ"
+          }
+        },
+        "serviceDescription": {
+          "title": "ನೀಡುವ ಸೇವೆ, ಅವಕಾಶ ಅಥವಾ ಬೆಂಬಲದ ಬಗ್ಗೆ ಹೆಚ್ಚಿನ ವಿವರ ನೀಡಿ."
+        }
+      }
+    }
+  },
+  "actions": {
+    "apply": {
+      "description": "ಉದ್ಯೋಗಾಕಾಂಕ್ಷಿ ಮತ್ತು ಉದ್ಯೋಗದಾತರು ಪರಸ್ಪರ ಆಹ್ವಾನಿಸಲು ಅವಕಾಶ ನೀಡುತ್ತದೆ.",
+      "interactions": {
+        "seeker->provider": {
+          "requirement_schema": {
+            "title": "ಉದ್ಯೋಗ ಅರ್ಜಿಯ ಅಗತ್ಯತೆ"
+          },
+          "event_schema": {
+            "title": "ಉದ್ಯೋಗ ಅರ್ಜಿ ಈವೆಂಟ್",
+            "properties": {
+              "status": {
+                "enum": {
+                  "created": "ರಚಿಸಲಾಗಿದೆ",
+                  "submitted": "ಸಲ್ಲಿಸಲಾಗಿದೆ",
+                  "accepted": "ಸ್ವೀಕರಿಸಲಾಗಿದೆ",
+                  "completed": "ಪೂರ್ಣಗೊಂಡಿದೆ",
+                  "rejected": "ತಿರಸ್ಕರಿಸಲಾಗಿದೆ",
+                  "cancelled": "ರದ್ದುಗೊಳಿಸಲಾಗಿದೆ"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "connect": {
+      "description": "ಅರ್ಜಿ ಪ್ರಕ್ರಿಯೆಯ ಹೊರತಾಗಿ ಭಾಗವಹಿಸುವವರು ಪರಸ್ಪರ ಸಂಪರ್ಕಿಸಲು ಅವಕಾಶ ನೀಡುತ್ತದೆ: ಉದ್ಯೋಗದಾತರಿಂದ ಉದ್ಯೋಗದಾತರಿಗೆ (ಪಾಲುದಾರಿಕೆ / ರೆಫರಲ್), ಉದ್ಯೋಗದಾತರಿಂದ ಉದ್ಯೋಗಾಕಾಂಕ್ಷಿಗೆ (ಸಂದರ್ಶನದ ಆಹ್ವಾನ), ಉದ್ಯೋಗಾಕಾಂಕ್ಷಿಯಿಂದ ಸೇವಾ ಪೂರೈಕೆದಾರರಿಗೆ (ಸೇವೆಯ ವಿಚಾರಣೆ), ಸೇವಾ ಪೂರೈಕೆದಾರರಿಂದ ಉದ್ಯೋಗಾಕಾಂಕ್ಷಿಗೆ (ಕಾರ್ಯಕ್ರಮದ ಕೊಡುಗೆ), ಮತ್ತು ಉದ್ಯೋಗದಾತರು ಹಾಗೂ ಸೇವಾ ಪೂರೈಕೆದಾರರ ನಡುವೆ ಎರಡೂ ಕಡೆಯಿಂದ (ತರಬೇತಿ ಪಡೆದ ಅಭ್ಯರ್ಥಿಗಳನ್ನು ಪಡೆಯುವುದು). ಯಾರಾದರೂ ಆರಂಭಿಸಬಹುದು; ಸ್ವೀಕರಿಸುವವರು ಒಪ್ಪಬಹುದು ಅಥವಾ ತಿರಸ್ಕರಿಸಬಹುದು.",
+      "interactions": {
+        "provider->seeker": {
+          "event_schema": {
+            "title": "ಸಂದರ್ಶನ ಆಹ್ವಾನ ಈವೆಂಟ್",
+            "properties": {
+              "status": {
+                "enum": {
+                  "created": "ರಚಿಸಲಾಗಿದೆ",
+                  "invited": "ಆಹ್ವಾನಿಸಲಾಗಿದೆ",
+                  "accepted": "ಸ್ವೀಕರಿಸಲಾಗಿದೆ",
+                  "completed": "ಪೂರ್ಣಗೊಂಡಿದೆ",
+                  "rejected": "ತಿರಸ್ಕರಿಸಲಾಗಿದೆ",
+                  "cancelled": "ರದ್ದುಗೊಳಿಸಲಾಗಿದೆ"
+                }
+              }
+            }
+          }
+        },
+        "seeker->service_provider": {
+          "requirement_schema": {
+            "title": "ಸೇವಾ ವಿಚಾರಣೆಯ ಅಗತ್ಯತೆ"
+          },
+          "event_schema": {
+            "title": "ಸೇವಾ ವಿಚಾರಣೆ ಈವೆಂಟ್",
+            "properties": {
+              "status": {
+                "enum": {
+                  "created": "ರಚಿಸಲಾಗಿದೆ",
+                  "accepted": "ಸ್ವೀಕರಿಸಲಾಗಿದೆ",
+                  "completed": "ಪೂರ್ಣಗೊಂಡಿದೆ",
+                  "rejected": "ತಿರಸ್ಕರಿಸಲಾಗಿದೆ",
+                  "cancelled": "ರದ್ದುಗೊಳಿಸಲಾಗಿದೆ"
+                }
+              }
+            }
+          }
+        },
+        "service_provider->seeker": {
+          "requirement_schema": {
+            "title": "ಸೇವಾ ಕೊಡುಗೆಯ ಅಗತ್ಯತೆ",
+            "properties": {
+              "message": {
+                "title": "ಉದ್ಯೋಗಾಕಾಂಕ್ಷಿಗೆ ಸಂದೇಶ"
+              }
+            }
+          },
+          "event_schema": {
+            "title": "ಸೇವಾ ಕೊಡುಗೆ ಈವೆಂಟ್",
+            "properties": {
+              "status": {
+                "enum": {
+                  "created": "ರಚಿಸಲಾಗಿದೆ",
+                  "accepted": "ಸ್ವೀಕರಿಸಲಾಗಿದೆ",
+                  "completed": "ಪೂರ್ಣಗೊಂಡಿದೆ",
+                  "rejected": "ತಿರಸ್ಕರಿಸಲಾಗಿದೆ",
+                  "cancelled": "ರದ್ದುಗೊಳಿಸಲಾಗಿದೆ"
+                }
+              }
+            }
+          }
+        },
+        "provider->service_provider": {
+          "requirement_schema": {
+            "title": "ಉದ್ಯೋಗದಾತರಿಂದ ಸೇವಾ ಪೂರೈಕೆದಾರರಿಗೆ ಸಂಪರ್ಕದ ಅಗತ್ಯತೆ",
+            "properties": {
+              "message": {
+                "title": "ಸಂಸ್ಥೆಗೆ ಸಂದೇಶ"
+              }
+            }
+          },
+          "event_schema": {
+            "title": "ಉದ್ಯೋಗದಾತರಿಂದ ಸೇವಾ ಪೂರೈಕೆದಾರರಿಗೆ ಸಂಪರ್ಕ ಈವೆಂಟ್",
+            "properties": {
+              "status": {
+                "enum": {
+                  "created": "ರಚಿಸಲಾಗಿದೆ",
+                  "accepted": "ಸ್ವೀಕರಿಸಲಾಗಿದೆ",
+                  "completed": "ಪೂರ್ಣಗೊಂಡಿದೆ",
+                  "rejected": "ತಿರಸ್ಕರಿಸಲಾಗಿದೆ",
+                  "cancelled": "ರದ್ದುಗೊಳಿಸಲಾಗಿದೆ"
+                }
+              }
+            }
+          }
+        },
+        "service_provider->provider": {
+          "requirement_schema": {
+            "title": "ಸೇವಾ ಪೂರೈಕೆದಾರರಿಂದ ಉದ್ಯೋಗದಾತರಿಗೆ ಸಂಪರ್ಕದ ಅಗತ್ಯತೆ",
+            "properties": {
+              "message": {
+                "title": "ಉದ್ಯೋಗದಾತರಿಗೆ ಸಂದೇಶ"
+              }
+            }
+          },
+          "event_schema": {
+            "title": "ಸೇವಾ ಪೂರೈಕೆದಾರರಿಂದ ಉದ್ಯೋಗದಾತರಿಗೆ ಸಂಪರ್ಕ ಈವೆಂಟ್",
+            "properties": {
+              "status": {
+                "enum": {
+                  "created": "ರಚಿಸಲಾಗಿದೆ",
+                  "accepted": "ಸ್ವೀಕರಿಸಲಾಗಿದೆ",
+                  "completed": "ಪೂರ್ಣಗೊಂಡಿದೆ",
+                  "rejected": "ತಿರಸ್ಕರಿಸಲಾಗಿದೆ",
+                  "cancelled": "ರದ್ದುಗೊಳಿಸಲಾಗಿದೆ"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

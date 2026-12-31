@@ -1,0 +1,321 @@
+{
+  "_review": {
+    "pending": [
+      "/network",
+      "/domains",
+      "/schemas",
+      "/actions"
+    ]
+  },
+  "network": {
+    "display_name": "Purple Dot",
+    "description": "ವಿಕಲಚೇತನರಿಗಾಗಿ ಹುಡುಕಾಟ ಮತ್ತು ಸೇವೆಗಳ ನೆಟ್‌ವರ್ಕ್."
+  },
+  "domains": {
+    "seeker": {
+      "description": "ಸೇವೆಗಳು, ಸಾಧನಗಳು, ತರಬೇತಿ ಅಥವಾ ಇತರ ನೆರವು ಬಯಸುವ ವಿಕಲಚೇತನರು.",
+      "my_items_label": "ನನ್ನ ಕ್ರಿಯೆಗಳು",
+      "profile_completion_prompt": {
+        "heading": "ಸರಿಯಾದ ನೆರವು ಪಡೆಯಲು ನಿಮ್ಮ ಪ್ರೊಫೈಲ್ ಪೂರ್ಣಗೊಳಿಸಿ",
+        "body": "ನಿಮ್ಮ ಪ್ರೊಫೈಲ್ ಲೈವ್ ಆದ ನಂತರವೇ ಸೇವಾ ಪೂರೈಕೆದಾರರು ನಿಮ್ಮನ್ನು ಹುಡುಕಿ ಸಂಪರ್ಕಿಸಬಹುದು. ನಿಮಗೆ ಬೇಕಾದ ಸೇವೆಗಳು ಮತ್ತು ನೆರವಿನೊಂದಿಗೆ ಹೊಂದಾಣಿಕೆಯಾಗಲು ಕೆಳಗಿನ ವಿವರಗಳನ್ನು ತುಂಬಿ."
+      }
+    },
+    "provider": {
+      "description": "ವಿಕಲಚೇತನರಿಗೆ ಸೇವೆಗಳು, ಸಾಧನಗಳು, ತರಬೇತಿ ಅಥವಾ ಇತರ ನೆರವು ನೀಡುವ ಸಂಸ್ಥೆಗಳು ಮತ್ತು ವ್ಯಕ್ತಿಗಳು.",
+      "my_items_label": "ನನ್ನ ಸೇವೆಗಳು",
+      "profile_completion_prompt": {
+        "heading": "ನೆರವು ಬೇಕಾದವರನ್ನು ತಲುಪಲು ನಿಮ್ಮ ಪ್ರೊಫೈಲ್ ಪೂರ್ಣಗೊಳಿಸಿ",
+        "body": "ನಿಮ್ಮ ಪ್ರೊಫೈಲ್ ಲೈವ್ ಆದ ನಂತರವೇ ಸೇವೆ ಹುಡುಕುವವರು ನಿಮ್ಮನ್ನು ಕಂಡು ಸಂಪರ್ಕಿಸಬಹುದು. ನೆರವು ನೀಡಲು ಆರಂಭಿಸಲು ಕೆಳಗೆ ನಿಮ್ಮ ವಿವರಗಳನ್ನು ಸೇರಿಸಿ."
+      }
+    }
+  },
+  "schemas": {
+    "seeker/profile_1.0": {
+      "title": "ವಿಕಲಚೇತನ ಸೇವಾಕಾಂಕ್ಷಿ ಪ್ರೊಫೈಲ್ 1.0",
+      "sections": {
+        "Personal Details": "ವೈಯಕ್ತಿಕ ವಿವರಗಳು",
+        "Disability Profile": "ಅಂಗವೈಕಲ್ಯದ ವಿವರ",
+        "Location": "ಸ್ಥಳ",
+        "Documents & Education": "ದಾಖಲೆಗಳು ಮತ್ತು ಶಿಕ್ಷಣ"
+      },
+      "properties": {
+        "beneficiary_name": {
+          "title": "ಹೆಸರು"
+        },
+        "mobile_number": {
+          "title": "ಮೊಬೈಲ್"
+        },
+        "email": {
+          "title": "ಇಮೇಲ್"
+        },
+        "age": {
+          "title": "ವಯಸ್ಸು"
+        },
+        "gender": {
+          "title": "ಲಿಂಗ",
+          "enum": {
+            "Male": "ಪುರುಷ",
+            "Female": "ಮಹಿಳೆ",
+            "Other": "ಇತರೆ",
+            "Prefer not to say": "ಹೇಳಲು ಇಷ್ಟವಿಲ್ಲ"
+          }
+        },
+        "disability_type": {
+          "title": "ಅಂಗವೈಕಲ್ಯ",
+          "items": {
+            "enum": {
+              "Acid Attack Victim": "ಆಸಿಡ್ ದಾಳಿ ಸಂತ್ರಸ್ತರು",
+              "Autism Spectrum Disorder": "ಆಟಿಸಂ ಸ್ಪೆಕ್ಟ್ರಮ್ ಅಸ್ವಸ್ಥತೆ",
+              "Blindness": "ಅಂಧತ್ವ",
+              "Cerebral Palsy": "ಮಿದುಳಿನ ಪಾರ್ಶ್ವವಾಯು (ಸೆರೆಬ್ರಲ್ ಪಾಲ್ಸಿ)",
+              "Dwarfism": "ಕುಬ್ಜತೆ",
+              "Hearing Impairment": "ಶ್ರವಣ ದೋಷ",
+              "Hemophilia": "ಹಿಮೋಫಿಲಿಯಾ",
+              "Intellectual Disability": "ಬೌದ್ಧಿಕ ಅಂಗವೈಕಲ್ಯ",
+              "Leprosy Cured": "ಕುಷ್ಠರೋಗ ಗುಣಮುಖರು",
+              "Locomotor Disability": "ಚಲನ ಅಂಗವೈಕಲ್ಯ",
+              "Low Vision": "ಕಡಿಮೆ ದೃಷ್ಟಿ",
+              "Mental Illness": "ಮಾನಸಿಕ ಅಸ್ವಸ್ಥತೆ",
+              "Multiple Sclerosis": "ಮಲ್ಟಿಪಲ್ ಸ್ಕ್ಲೆರೋಸಿಸ್",
+              "Muscular Dystrophy": "ಸ್ನಾಯು ಕ್ಷೀಣತೆ (ಮಸ್ಕ್ಯುಲರ್ ಡಿಸ್ಟ್ರೋಫಿ)",
+              "Parkinson's Disease": "ಪಾರ್ಕಿನ್‌ಸನ್ ಕಾಯಿಲೆ",
+              "Sickle Cell Disease": "ಸಿಕಲ್ ಸೆಲ್ ಕಾಯಿಲೆ",
+              "Specific Learning Disabilities": "ನಿರ್ದಿಷ್ಟ ಕಲಿಕಾ ಅಂಗವೈಕಲ್ಯ",
+              "Speech and Language Disability": "ಮಾತು ಮತ್ತು ಭಾಷಾ ಅಂಗವೈಕಲ್ಯ",
+              "Thalassemia": "ಥಲಸ್ಸೆಮಿಯಾ",
+              "Chronic Neurological Conditions": "ದೀರ್ಘಕಾಲೀನ ನರಸಂಬಂಧಿ ಕಾಯಿಲೆಗಳು",
+              "Deaf": "ಶ್ರವಣದೋಷವುಳ್ಳವರು (ಕಿವುಡು)",
+              "Multiple Disabilities including deaf-blindness": "ಬಹು ಅಂಗವೈಕಲ್ಯ (ಕಿವುಡು-ಅಂಧತ್ವ ಸೇರಿ)",
+              "Mental Retardation": "ಬುದ್ಧಿಮಾಂದ್ಯತೆ"
+            }
+          }
+        },
+        "disability_percentage": {
+          "title": "ಅಂಗವೈಕಲ್ಯ %"
+        },
+        "looking_for": {
+          "title": "ಏನು ಬೇಕು",
+          "description": "ನೀವು ಏನನ್ನು ಹುಡುಕುತ್ತಿದ್ದೀರಿ?",
+          "items": {
+            "enum": {
+              "Assistive Devices": "ಸಹಾಯಕ ಸಾಧನಗಳು",
+              "Health & Rehabilitation": "ಆರೋಗ್ಯ ಮತ್ತು ಪುನರ್ವಸತಿ",
+              "Training & Skill Building": "ತರಬೇತಿ ಮತ್ತು ಕೌಶಲ ಅಭಿವೃದ್ಧಿ",
+              "Scheme Application Support": "ಯೋಜನೆಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಲು ನೆರವು",
+              "Counselling & Mentorship": "ಆಪ್ತಸಮಾಲೋಚನೆ ಮತ್ತು ಮಾರ್ಗದರ್ಶನ",
+              "Accessibility Support": "ಸುಗಮ್ಯತೆ ನೆರವು",
+              "Employment Opportunities": "ಉದ್ಯೋಗಾವಕಾಶಗಳು",
+              "Scholarships": "ವಿದ್ಯಾರ್ಥಿವೇತನ",
+              "Financial Products (Loans/Insurance)": "ಹಣಕಾಸು ಉತ್ಪನ್ನಗಳು (ಸಾಲ/ವಿಮೆ)",
+              "Education": "ಶಿಕ್ಷಣ",
+              "Screening": "ತಪಾಸಣೆ (ಸ್ಕ್ರೀನಿಂಗ್)",
+              "Pension": "ಪಿಂಚಣಿ",
+              "Documentation Support": "ದಾಖಲೆಗಳಿಗೆ ನೆರವು",
+              "Community Support": "ಸಮುದಾಯ ನೆರವು",
+              "Other": "ಇತರೆ"
+            }
+          }
+        },
+        "looking_for_details": {
+          "title": "ವಿವರಗಳು",
+          "description": "ನಿಮ್ಮ ಆಯ್ಕೆಯನ್ನು ವಿವರವಾಗಿ ತಿಳಿಸಿ"
+        },
+        "address": {
+          "title": "ವಿಳಾಸ",
+          "description": "ಪೂರ್ಣ ವಿಳಾಸ — ಮನೆ/ಫ್ಲಾಟ್, ರಸ್ತೆ, ಪ್ರದೇಶ, ನಗರ, ರಾಜ್ಯ ಮತ್ತು ಪಿನ್‌ಕೋಡ್"
+        },
+        "documents_available": {
+          "title": "ದಾಖಲೆಗಳು",
+          "description": "ನಿಮ್ಮ ಬಳಿ ಯಾವ ದಾಖಲೆಗಳಿವೆ?",
+          "items": {
+            "enum": {
+              "Aadhaar": "ಆಧಾರ್",
+              "Income Certificate": "ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ",
+              "Disability Certificate": "ಅಂಗವೈಕಲ್ಯ ಪ್ರಮಾಣಪತ್ರ",
+              "School ID": "ಶಾಲಾ ಗುರುತಿನ ಚೀಟಿ",
+              "Bank Account": "ಬ್ಯಾಂಕ್ ಖಾತೆ",
+              "Other": "ಇತರೆ"
+            }
+          }
+        },
+        "highest_qualification": {
+          "title": "ವಿದ್ಯಾರ್ಹತೆ",
+          "description": "ಅತ್ಯುನ್ನತ ವಿದ್ಯಾರ್ಹತೆ",
+          "enum": {
+            "10th Pass": "10ನೇ ತರಗತಿ ಉತ್ತೀರ್ಣ",
+            "12th Pass": "12ನೇ ತರಗತಿ ಉತ್ತೀರ್ಣ",
+            "Diploma Pass": "ಡಿಪ್ಲೊಮಾ ಉತ್ತೀರ್ಣ",
+            "ITI Graduate": "ITI ಉತ್ತೀರ್ಣ",
+            "College Graduate": "ಪದವೀಧರ",
+            "Post Graduate": "ಸ್ನಾತಕೋತ್ತರ",
+            "None of the above": "ಇವುಗಳಲ್ಲಿ ಯಾವುದೂ ಇಲ್ಲ"
+          }
+        }
+      }
+    },
+    "provider/profile_1.0": {
+      "title": "ವಿಕಲಚೇತನ ಸೇವಾ ಪೂರೈಕೆದಾರರ ಪ್ರೊಫೈಲ್ 1.0",
+      "sections": {
+        "Contact Details": "ಸಂಪರ್ಕ ವಿವರಗಳು",
+        "Organisation": "ಸಂಸ್ಥೆ",
+        "Services & Coverage": "ಸೇವೆಗಳು ಮತ್ತು ವ್ಯಾಪ್ತಿ",
+        "More Details": "ಇನ್ನಷ್ಟು ವಿವರಗಳು"
+      },
+      "properties": {
+        "contact_name": {
+          "title": "ಸಂಪರ್ಕ ವ್ಯಕ್ತಿಯ ಹೆಸರು"
+        },
+        "contact_phone": {
+          "title": "ಫೋನ್"
+        },
+        "contact_email": {
+          "title": "ಇಮೇಲ್"
+        },
+        "provider_category": {
+          "title": "ವರ್ಗ",
+          "description": "ನಿಮಗೆ ಅನ್ವಯಿಸುವ ವರ್ಗವನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+          "enum": {
+            "NGO / Trust": "NGO / ಟ್ರಸ್ಟ್",
+            "Government Body": "ಸರ್ಕಾರಿ ಸಂಸ್ಥೆ",
+            "Private Company": "ಖಾಸಗಿ ಕಂಪನಿ",
+            "Community Group": "ಸಮುದಾಯ ಗುಂಪು",
+            "Private Individual Practice": "ಖಾಸಗಿ ವೈಯಕ್ತಿಕ ಸೇವೆ",
+            "Hospital / Clinic": "ಆಸ್ಪತ್ರೆ / ಕ್ಲಿನಿಕ್",
+            "Educational Institution": "ಶೈಕ್ಷಣಿಕ ಸಂಸ್ಥೆ",
+            "Professional Network": "ವೃತ್ತಿಪರ ನೆಟ್‌ವರ್ಕ್",
+            "Digital Platform": "ಡಿಜಿಟಲ್ ವೇದಿಕೆ"
+          }
+        },
+        "organisation_name": {
+          "title": "ಸಂಸ್ಥೆ",
+          "description": "ನಿಮ್ಮ ಸಂಸ್ಥೆಯ ಹೆಸರು (ವೈಯಕ್ತಿಕವಾಗಿದ್ದರೆ ನಿಮ್ಮ ಹೆಸರು)"
+        },
+        "disabilities_served": {
+          "title": "ಸೇವೆ ನೀಡುವ ಅಂಗವೈಕಲ್ಯಗಳು",
+          "description": "ನೀವು ಯಾವ ರೀತಿಯ ಸೇವಾಕಾಂಕ್ಷಿಗಳನ್ನು ಹುಡುಕುತ್ತಿದ್ದೀರಿ?",
+          "items": {
+            "enum": {
+              "Acid Attack Victim": "ಆಸಿಡ್ ದಾಳಿ ಸಂತ್ರಸ್ತರು",
+              "Autism Spectrum Disorder": "ಆಟಿಸಂ ಸ್ಪೆಕ್ಟ್ರಮ್ ಅಸ್ವಸ್ಥತೆ",
+              "Blindness": "ಅಂಧತ್ವ",
+              "Cerebral Palsy": "ಮಿದುಳಿನ ಪಾರ್ಶ್ವವಾಯು (ಸೆರೆಬ್ರಲ್ ಪಾಲ್ಸಿ)",
+              "Dwarfism": "ಕುಬ್ಜತೆ",
+              "Hearing Impairment": "ಶ್ರವಣ ದೋಷ",
+              "Hemophilia": "ಹಿಮೋಫಿಲಿಯಾ",
+              "Intellectual Disability": "ಬೌದ್ಧಿಕ ಅಂಗವೈಕಲ್ಯ",
+              "Leprosy Cured": "ಕುಷ್ಠರೋಗ ಗುಣಮುಖರು",
+              "Locomotor Disability": "ಚಲನ ಅಂಗವೈಕಲ್ಯ",
+              "Low Vision": "ಕಡಿಮೆ ದೃಷ್ಟಿ",
+              "Mental Illness": "ಮಾನಸಿಕ ಅಸ್ವಸ್ಥತೆ",
+              "Multiple Sclerosis": "ಮಲ್ಟಿಪಲ್ ಸ್ಕ್ಲೆರೋಸಿಸ್",
+              "Muscular Dystrophy": "ಸ್ನಾಯು ಕ್ಷೀಣತೆ (ಮಸ್ಕ್ಯುಲರ್ ಡಿಸ್ಟ್ರೋಫಿ)",
+              "Parkinson's Disease": "ಪಾರ್ಕಿನ್‌ಸನ್ ಕಾಯಿಲೆ",
+              "Sickle Cell Disease": "ಸಿಕಲ್ ಸೆಲ್ ಕಾಯಿಲೆ",
+              "Specific Learning Disabilities": "ನಿರ್ದಿಷ್ಟ ಕಲಿಕಾ ಅಂಗವೈಕಲ್ಯ",
+              "Speech and Language Disability": "ಮಾತು ಮತ್ತು ಭಾಷಾ ಅಂಗವೈಕಲ್ಯ",
+              "Thalassemia": "ಥಲಸ್ಸೆಮಿಯಾ",
+              "Chronic Neurological Conditions": "ದೀರ್ಘಕಾಲೀನ ನರಸಂಬಂಧಿ ಕಾಯಿಲೆಗಳು",
+              "Deaf": "ಶ್ರವಣದೋಷವುಳ್ಳವರು (ಕಿವುಡು)",
+              "Multiple Disabilities including deaf-blindness": "ಬಹು ಅಂಗವೈಕಲ್ಯ (ಕಿವುಡು-ಅಂಧತ್ವ ಸೇರಿ)",
+              "Mental Retardation": "ಬುದ್ಧಿಮಾಂದ್ಯತೆ"
+            }
+          }
+        },
+        "services_offered": {
+          "title": "ನೀಡುವ ಸೇವೆಗಳು",
+          "description": "ನೀವು ಯಾವ ಸೇವೆಗಳು ಅಥವಾ ನೆರವು ನೀಡುತ್ತೀರಿ?",
+          "items": {
+            "enum": {
+              "Assistive Devices": "ಸಹಾಯಕ ಸಾಧನಗಳು",
+              "Health & Rehabilitation": "ಆರೋಗ್ಯ ಮತ್ತು ಪುನರ್ವಸತಿ",
+              "Training & Skill Building": "ತರಬೇತಿ ಮತ್ತು ಕೌಶಲ ಅಭಿವೃದ್ಧಿ",
+              "Scheme Application Support": "ಯೋಜನೆಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಲು ನೆರವು",
+              "Counselling & Mentorship": "ಆಪ್ತಸಮಾಲೋಚನೆ ಮತ್ತು ಮಾರ್ಗದರ್ಶನ",
+              "Accessibility Support": "ಸುಗಮ್ಯತೆ ನೆರವು",
+              "Employment Opportunities": "ಉದ್ಯೋಗಾವಕಾಶಗಳು",
+              "Scholarships": "ವಿದ್ಯಾರ್ಥಿವೇತನ",
+              "Financial Products (Loans/Insurance)": "ಹಣಕಾಸು ಉತ್ಪನ್ನಗಳು (ಸಾಲ/ವಿಮೆ)",
+              "Education": "ಶಿಕ್ಷಣ",
+              "Screening": "ತಪಾಸಣೆ (ಸ್ಕ್ರೀನಿಂಗ್)",
+              "Pension": "ಪಿಂಚಣಿ",
+              "Documentation Support": "ದಾಖಲೆಗಳಿಗೆ ನೆರವು",
+              "Community Support": "ಸಮುದಾಯ ನೆರವು",
+              "Other": "ಇತರೆ"
+            }
+          }
+        },
+        "service_cities": {
+          "title": "ಸೇವೆ ಲಭ್ಯವಿರುವ ನಗರಗಳು",
+          "description": "ಸೇವಾಕಾಂಕ್ಷಿಗಳು ನಿಮ್ಮ ಸೇವೆ ಪಡೆಯಬಹುದಾದ ನಗರಗಳು"
+        },
+        "official_address": {
+          "title": "ಸಂಸ್ಥೆಯ ವಿಳಾಸ",
+          "description": "ನಿಮ್ಮ ಸಂಸ್ಥೆಯ ಕಚೇರಿ ಅಥವಾ ಮುಖ್ಯ ಕಚೇರಿಯ ವಿಳಾಸ"
+        },
+        "service_details": {
+          "title": "ಸೇವೆಯ ವಿವರಗಳು",
+          "description": "ನೀಡುವ ಸೇವೆ, ಅವಕಾಶ ಅಥವಾ ನೆರವಿನ ಬಗ್ಗೆ ಇನ್ನಷ್ಟು ತಿಳಿಸಿ"
+        },
+        "catalog_url": {
+          "title": "ಕ್ಯಾಟಲಾಗ್ URL",
+          "description": "ನೀವು ನೀಡುವ ಕ್ಯಾಟಲಾಗ್ ಅಥವಾ ಸೇವಾ ಪಟ್ಟಿಯ URL"
+        }
+      }
+    }
+  },
+  "actions": {
+    "connect": {
+      "description": "ಸೇವಾಕಾಂಕ್ಷಿ ಮತ್ತು ಸೇವಾ ಪೂರೈಕೆದಾರರು ಪರಸ್ಪರ ಸಂಪರ್ಕ ವಿನಂತಿ ಕಳುಹಿಸಲು ಅವಕಾಶ ನೀಡುತ್ತದೆ. ಯಾರು ಬೇಕಾದರೂ ಆರಂಭಿಸಬಹುದು; ಸ್ವೀಕರಿಸುವವರು ಒಪ್ಪಬಹುದು ಅಥವಾ ತಿರಸ್ಕರಿಸಬಹುದು, ಅಥವಾ ಕಳುಹಿಸಿದವರು ಉತ್ತರ ಬರುವ ಮೊದಲು ರದ್ದುಮಾಡಬಹುದು.",
+      "interactions": {
+        "seeker->provider": {
+          "event_schema": {
+            "title": "ಸೇವಾಕಾಂಕ್ಷಿಯಿಂದ ಸೇವಾ ಪೂರೈಕೆದಾರರಿಗೆ ಸಂಪರ್ಕ ಈವೆಂಟ್",
+            "properties": {
+              "status": {
+                "enum": {
+                  "created": "ರಚಿಸಲಾಗಿದೆ",
+                  "accepted": "ಸ್ವೀಕರಿಸಲಾಗಿದೆ",
+                  "completed": "ಪೂರ್ಣಗೊಂಡಿದೆ",
+                  "rejected": "ತಿರಸ್ಕರಿಸಲಾಗಿದೆ",
+                  "cancelled": "ರದ್ದುಗೊಳಿಸಲಾಗಿದೆ"
+                }
+              }
+            }
+          }
+        },
+        "provider->seeker": {
+          "event_schema": {
+            "title": "ಸೇವಾ ಪೂರೈಕೆದಾರರಿಂದ ಸೇವಾಕಾಂಕ್ಷಿಗೆ ಸಂಪರ್ಕ ಈವೆಂಟ್",
+            "properties": {
+              "status": {
+                "enum": {
+                  "created": "ರಚಿಸಲಾಗಿದೆ",
+                  "accepted": "ಸ್ವೀಕರಿಸಲಾಗಿದೆ",
+                  "completed": "ಪೂರ್ಣಗೊಂಡಿದೆ",
+                  "rejected": "ತಿರಸ್ಕರಿಸಲಾಗಿದೆ",
+                  "cancelled": "ರದ್ದುಗೊಳಿಸಲಾಗಿದೆ"
+                }
+              }
+            }
+          }
+        },
+        "provider->provider": {
+          "event_schema": {
+            "title": "ಸೇವಾ ಪೂರೈಕೆದಾರರಿಂದ ಸೇವಾ ಪೂರೈಕೆದಾರರಿಗೆ ಸಂಪರ್ಕ ಈವೆಂಟ್",
+            "properties": {
+              "status": {
+                "enum": {
+                  "created": "ರಚಿಸಲಾಗಿದೆ",
+                  "accepted": "ಸ್ವೀಕರಿಸಲಾಗಿದೆ",
+                  "completed": "ಪೂರ್ಣಗೊಂಡಿದೆ",
+                  "rejected": "ತಿರಸ್ಕರಿಸಲಾಗಿದೆ",
+                  "cancelled": "ರದ್ದುಗೊಳಿಸಲಾಗಿದೆ"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

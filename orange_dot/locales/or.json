@@ -1,0 +1,116 @@
+{
+  "_review": {
+    "pending": [
+      "/network",
+      "/domains",
+      "/schemas"
+    ]
+  },
+  "network": {
+    "display_name": "Orange Dots",
+    "description": "ପର୍ଯ୍ୟଟନ, କଳା ଓ ସଂସ୍କୃତି ଖୋଜ ନେଟୱାର୍କ — ଉଡୁପି ଜିଲ୍ଲା (PWA + Tourist Saarthi ମାଧ୍ୟମରେ ଭଏସ୍)।"
+  },
+  "domains": {
+    "practitioner": {
+      "description": "ସେବା ଦେଉଥିବା ଲୋକ — ସର୍ଫ୍ ପ୍ରଶିକ୍ଷକ, ଗାଇଡ୍, କାରିଗର, ହୋମଷ୍ଟେ, GI ଉତ୍ପାଦ ଯୋଗାଣକାରୀ, ମନ୍ଦିର ଟ୍ରଷ୍ଟ, ବିଶେଷ ଅନୁଭବ। ପ୍ରତି ଯୋଗାଣକାରୀ / ଲିଷ୍ଟିଂ ପାଇଁ ଗୋଟିଏ Orange Dot।",
+      "profile_completion_prompt": {
+        "heading": "ଲୋକେ ଆପଣଙ୍କୁ ଖୋଜିପାଇବା ପାଇଁ ଆପଣଙ୍କ ଲିଷ୍ଟିଂ ପୂରଣ କରନ୍ତୁ",
+        "body": "ଆପଣଙ୍କ ଲିଷ୍ଟିଂ ଲାଇଭ୍ ହେବା ପରେ ହିଁ ଯାତ୍ରୀମାନେ ଆପଣଙ୍କ ଅନୁଭବ ଖୋଜି ବୁକ୍ କରିପାରିବେ। ପର୍ଯ୍ୟଟକଙ୍କ ପାଖରେ ପହଞ୍ଚିବା ପାଇଁ ତଳେ ବିବରଣୀ ଯୋଡ଼ନ୍ତୁ।"
+      }
+    }
+  },
+  "schemas": {
+    "practitioner/profile_1.0": {
+      "title": "Orange Dot ସେବା ଦେଉଥିବାଙ୍କ ଲିଷ୍ଟିଂ 1.0",
+      "properties": {
+        "product_name": {
+          "title": "ଉତ୍ପାଦର ନାମ",
+          "description": "ଆପଣଙ୍କ ଲିଷ୍ଟିଂ ବା ଅନୁଭବର ଦେଖାଯାଉଥିବା ନାମ।"
+        },
+        "category": {
+          "title": "ବର୍ଗ",
+          "description": "ଏହା କେଉଁ ପ୍ରକାରର ଲିଷ୍ଟିଂ।",
+          "enum": {
+            "Stay": "ରହିବା ସୁବିଧା",
+            "Artists": "କଳାକାର",
+            "Activities": "କାର୍ଯ୍ୟକଳାପ",
+            "GI Products": "GI ଉତ୍ପାଦ",
+            "Curated Experiences": "ବିଶେଷ ଅନୁଭବ"
+          }
+        },
+        "description": {
+          "title": "ବର୍ଣ୍ଣନା",
+          "description": "ଆପଣଙ୍କ ଲିଷ୍ଟିଂ କାର୍ଡରେ ଦେଖାଯାଉଥିବା ଛୋଟ ପରିଚୟ।"
+        },
+        "provider_name": {
+          "title": "ପ୍ରଦାତାଙ୍କ ନାମ",
+          "description": "ଆପଣଙ୍କ ବ୍ୟବସାୟ ବା ସଂଗଠନର ନାମ।"
+        },
+        "area": {
+          "title": "ଅଞ୍ଚଳ",
+          "description": "ଉଡୁପି ଜିଲ୍ଲା ଭିତରେ ଥିବା ଅଞ୍ଚଳ ବା ସହର।"
+        },
+        "contact_phone": {
+          "title": "ଯୋଗାଯୋଗ ଫୋନ୍",
+          "description": "ଆପଣଙ୍କ ଯୋଗାଯୋଗ ନମ୍ବର — ଯାତ୍ରୀମାନେ ସିଧାସଳଖ ଯୋଗାଯୋଗ କରିପାରିବା ପାଇଁ ସମସ୍ତଙ୍କୁ ଦେଖାଯିବ।"
+        },
+        "website": {
+          "title": "ୱେବସାଇଟ୍",
+          "description": "ଆପଣଙ୍କ ୱେବସାଇଟ୍, ଯଦି ଅଛି।"
+        },
+        "email": {
+          "title": "ଇମେଲ୍",
+          "description": "ଯୋଗାଯୋଗ ଇମେଲ୍ — ଯୋଗାଯୋଗ ଫୋନ୍ ନ ଥିଲେ ଏହା ଦିଅନ୍ତୁ।"
+        },
+        "services": {
+          "title": "ଦିଆଯାଉଥିବା ସେବା",
+          "description": "ଆପଣ କ'ଣ ଦିଅନ୍ତି।",
+          "items": {
+            "enum": {
+              "Nature & Outdoors": "ପ୍ରକୃତି ଓ ବାହାର ଜଗତ",
+              "Adventure": "ଦୁଃସାହସିକ କାର୍ଯ୍ୟକଳାପ",
+              "Food & Culinary": "ଖାଦ୍ୟ ଓ ରନ୍ଧନ",
+              "Culture & Heritage": "ସଂସ୍କୃତି ଓ ଐତିହ୍ୟ",
+              "Crafts & Artisan": "ହସ୍ତଶିଳ୍ପ ଓ କାରିଗରୀ"
+            }
+          }
+        },
+        "languages": {
+          "title": "ଭାଷା",
+          "description": "ଆପଣ କହିପାରୁଥିବା ଭାଷା।",
+          "items": {
+            "enum": {
+              "English": "ଇଂରାଜୀ",
+              "Hindi": "ହିନ୍ଦୀ",
+              "Kannada": "କନ୍ନଡ଼",
+              "Tulu": "ତୁଳୁ",
+              "Konkani": "କୋଙ୍କଣୀ",
+              "Others": "ଅନ୍ୟାନ୍ୟ"
+            }
+          }
+        },
+        "pricing": {
+          "title": "ମୂଲ୍ୟ",
+          "description": "ଆପଣଙ୍କ ସାଧାରଣ ମୂଲ୍ୟ ପରିସର।",
+          "enum": {
+            "Economical": "ଶସ୍ତା",
+            "Moderate": "ମଧ୍ୟମ",
+            "Premium": "ପ୍ରିମିୟମ୍"
+          }
+        },
+        "latitude": {
+          "title": "ଅକ୍ଷାଂଶ",
+          "description": "ଇଚ୍ଛାଧୀନ ଭୌଗୋଳିକ ସ୍ଥାନାଙ୍କ — ଅକ୍ଷାଂଶ।"
+        },
+        "longitude": {
+          "title": "ଦ୍ରାଘିମା",
+          "description": "ଇଚ୍ଛାଧୀନ ଭୌଗୋଳିକ ସ୍ଥାନାଙ୍କ — ଦ୍ରାଘିମା।"
+        },
+        "verified_by": {
+          "title": "କିଏ ଯାଞ୍ଚ କଲେ",
+          "description": "ଏହି ଲିଷ୍ଟିଂକୁ ଯାଞ୍ଚ କରିଥିବା କର୍ତ୍ତୃପକ୍ଷ, ସଂଗଠନ ବା ପଦ୍ଧତି।"
+        }
+      }
+    }
+  }
+}

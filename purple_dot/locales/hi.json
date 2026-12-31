@@ -1,0 +1,321 @@
+{
+  "_review": {
+    "pending": [
+      "/network",
+      "/domains",
+      "/schemas",
+      "/actions"
+    ]
+  },
+  "network": {
+    "display_name": "Purple Dot",
+    "description": "दिव्यांगजनों के लिए खोज और सेवाओं का नेटवर्क।"
+  },
+  "domains": {
+    "seeker": {
+      "description": "सेवाएँ, उपकरण, प्रशिक्षण या अन्य सहायता चाहने वाले दिव्यांगजन।",
+      "my_items_label": "मेरी क्रियाएं",
+      "profile_completion_prompt": {
+        "heading": "सही सहायता पाने के लिए अपनी प्रोफ़ाइल पूरी करें",
+        "body": "आपकी प्रोफ़ाइल लाइव होने के बाद ही सेवा प्रदाता आपको ढूँढ और आपसे जुड़ सकते हैं। ज़रूरी सेवाओं और सहायता से जुड़ने के लिए नीचे जानकारी भरें।"
+      }
+    },
+    "provider": {
+      "description": "दिव्यांगजनों को सेवाएँ, उपकरण, प्रशिक्षण या अन्य सहायता देने वाले संगठन और व्यक्ति।",
+      "my_items_label": "मेरी सेवाएँ",
+      "profile_completion_prompt": {
+        "heading": "सहायता चाहने वाले लोगों तक पहुँचने के लिए अपनी प्रोफ़ाइल पूरी करें",
+        "body": "आपकी प्रोफ़ाइल लाइव होने के बाद ही सेवा चाहने वाले लोग आपको ढूँढ और आपसे जुड़ सकते हैं। मदद शुरू करने के लिए नीचे अपनी जानकारी जोड़ें।"
+      }
+    }
+  },
+  "schemas": {
+    "seeker/profile_1.0": {
+      "title": "दिव्यांगजन सेवा चाहने वाले की प्रोफ़ाइल 1.0",
+      "sections": {
+        "Personal Details": "निजी जानकारी",
+        "Disability Profile": "दिव्यांगता की जानकारी",
+        "Location": "स्थान",
+        "Documents & Education": "दस्तावेज़ और शिक्षा"
+      },
+      "properties": {
+        "beneficiary_name": {
+          "title": "नाम"
+        },
+        "mobile_number": {
+          "title": "मोबाइल"
+        },
+        "email": {
+          "title": "ईमेल"
+        },
+        "age": {
+          "title": "उम्र"
+        },
+        "gender": {
+          "title": "लिंग",
+          "enum": {
+            "Male": "पुरुष",
+            "Female": "महिला",
+            "Other": "अन्य",
+            "Prefer not to say": "बताना नहीं चाहते"
+          }
+        },
+        "disability_type": {
+          "title": "दिव्यांगता",
+          "items": {
+            "enum": {
+              "Acid Attack Victim": "एसिड हमला पीड़ित",
+              "Autism Spectrum Disorder": "ऑटिज़्म स्पेक्ट्रम विकार",
+              "Blindness": "दृष्टिहीनता",
+              "Cerebral Palsy": "प्रमस्तिष्क पक्षाघात (सेरेब्रल पाल्सी)",
+              "Dwarfism": "बौनापन",
+              "Hearing Impairment": "श्रवण बाधित",
+              "Hemophilia": "हीमोफ़ीलिया",
+              "Intellectual Disability": "बौद्धिक दिव्यांगता",
+              "Leprosy Cured": "कुष्ठ रोग मुक्त",
+              "Locomotor Disability": "चलन दिव्यांगता",
+              "Low Vision": "अल्प दृष्टि",
+              "Mental Illness": "मानसिक रोग",
+              "Multiple Sclerosis": "मल्टीपल स्क्लेरोसिस",
+              "Muscular Dystrophy": "मांसपेशीय दुर्विकास (मस्कुलर डिस्ट्रॉफी)",
+              "Parkinson's Disease": "पार्किंसन रोग",
+              "Sickle Cell Disease": "सिकल सेल रोग",
+              "Specific Learning Disabilities": "विशिष्ट अधिगम दिव्यांगता",
+              "Speech and Language Disability": "वाक् और भाषा दिव्यांगता",
+              "Thalassemia": "थैलेसीमिया",
+              "Chronic Neurological Conditions": "दीर्घकालिक तंत्रिका संबंधी रोग",
+              "Deaf": "बधिर",
+              "Multiple Disabilities including deaf-blindness": "बहु-दिव्यांगता (बधिर-दृष्टिहीनता सहित)",
+              "Mental Retardation": "मानसिक मंदता"
+            }
+          }
+        },
+        "disability_percentage": {
+          "title": "दिव्यांगता %"
+        },
+        "looking_for": {
+          "title": "किसकी तलाश है",
+          "description": "आप क्या ढूँढ रहे हैं?",
+          "items": {
+            "enum": {
+              "Assistive Devices": "सहायक उपकरण",
+              "Health & Rehabilitation": "स्वास्थ्य और पुनर्वास",
+              "Training & Skill Building": "प्रशिक्षण और कौशल विकास",
+              "Scheme Application Support": "योजना आवेदन में सहायता",
+              "Counselling & Mentorship": "परामर्श और मार्गदर्शन",
+              "Accessibility Support": "सुगम्यता सहायता",
+              "Employment Opportunities": "रोज़गार के अवसर",
+              "Scholarships": "छात्रवृत्ति",
+              "Financial Products (Loans/Insurance)": "वित्तीय उत्पाद (ऋण/बीमा)",
+              "Education": "शिक्षा",
+              "Screening": "जाँच (स्क्रीनिंग)",
+              "Pension": "पेंशन",
+              "Documentation Support": "दस्तावेज़ बनवाने में सहायता",
+              "Community Support": "सामुदायिक सहायता",
+              "Other": "अन्य"
+            }
+          }
+        },
+        "looking_for_details": {
+          "title": "विवरण",
+          "description": "अपनी पसंद के बारे में विस्तार से बताएँ"
+        },
+        "address": {
+          "title": "पता",
+          "description": "पूरा पता — मकान/फ़्लैट, गली, इलाका, शहर, राज्य और पिनकोड"
+        },
+        "documents_available": {
+          "title": "दस्तावेज़",
+          "description": "आपके पास कौन-से दस्तावेज़ हैं?",
+          "items": {
+            "enum": {
+              "Aadhaar": "आधार",
+              "Income Certificate": "आय प्रमाण पत्र",
+              "Disability Certificate": "दिव्यांगता प्रमाण पत्र",
+              "School ID": "स्कूल पहचान पत्र",
+              "Bank Account": "बैंक खाता",
+              "Other": "अन्य"
+            }
+          }
+        },
+        "highest_qualification": {
+          "title": "योग्यता",
+          "description": "सबसे ऊँची योग्यता",
+          "enum": {
+            "10th Pass": "10वीं पास",
+            "12th Pass": "12वीं पास",
+            "Diploma Pass": "डिप्लोमा पास",
+            "ITI Graduate": "ITI पास",
+            "College Graduate": "कॉलेज स्नातक",
+            "Post Graduate": "स्नातकोत्तर",
+            "None of the above": "इनमें से कोई नहीं"
+          }
+        }
+      }
+    },
+    "provider/profile_1.0": {
+      "title": "दिव्यांगजन सेवा प्रदाता प्रोफ़ाइल 1.0",
+      "sections": {
+        "Contact Details": "संपर्क जानकारी",
+        "Organisation": "संगठन",
+        "Services & Coverage": "सेवाएँ और क्षेत्र",
+        "More Details": "और जानकारी"
+      },
+      "properties": {
+        "contact_name": {
+          "title": "संपर्क व्यक्ति का नाम"
+        },
+        "contact_phone": {
+          "title": "फ़ोन"
+        },
+        "contact_email": {
+          "title": "ईमेल"
+        },
+        "provider_category": {
+          "title": "श्रेणी",
+          "description": "अपने ऊपर लागू होने वाली श्रेणी चुनें",
+          "enum": {
+            "NGO / Trust": "NGO / ट्रस्ट",
+            "Government Body": "सरकारी संस्था",
+            "Private Company": "निजी कंपनी",
+            "Community Group": "सामुदायिक समूह",
+            "Private Individual Practice": "निजी व्यक्तिगत प्रैक्टिस",
+            "Hospital / Clinic": "अस्पताल / क्लिनिक",
+            "Educational Institution": "शैक्षणिक संस्थान",
+            "Professional Network": "पेशेवर नेटवर्क",
+            "Digital Platform": "डिजिटल प्लेटफ़ॉर्म"
+          }
+        },
+        "organisation_name": {
+          "title": "संगठन",
+          "description": "आपके संगठन का नाम (व्यक्तिगत हों तो आपका नाम)"
+        },
+        "disabilities_served": {
+          "title": "किन दिव्यांगताओं के लिए सेवा",
+          "description": "आप किस तरह के सेवा चाहने वालों को ढूँढ रहे हैं?",
+          "items": {
+            "enum": {
+              "Acid Attack Victim": "एसिड हमला पीड़ित",
+              "Autism Spectrum Disorder": "ऑटिज़्म स्पेक्ट्रम विकार",
+              "Blindness": "दृष्टिहीनता",
+              "Cerebral Palsy": "प्रमस्तिष्क पक्षाघात (सेरेब्रल पाल्सी)",
+              "Dwarfism": "बौनापन",
+              "Hearing Impairment": "श्रवण बाधित",
+              "Hemophilia": "हीमोफ़ीलिया",
+              "Intellectual Disability": "बौद्धिक दिव्यांगता",
+              "Leprosy Cured": "कुष्ठ रोग मुक्त",
+              "Locomotor Disability": "चलन दिव्यांगता",
+              "Low Vision": "अल्प दृष्टि",
+              "Mental Illness": "मानसिक रोग",
+              "Multiple Sclerosis": "मल्टीपल स्क्लेरोसिस",
+              "Muscular Dystrophy": "मांसपेशीय दुर्विकास (मस्कुलर डिस्ट्रॉफी)",
+              "Parkinson's Disease": "पार्किंसन रोग",
+              "Sickle Cell Disease": "सिकल सेल रोग",
+              "Specific Learning Disabilities": "विशिष्ट अधिगम दिव्यांगता",
+              "Speech and Language Disability": "वाक् और भाषा दिव्यांगता",
+              "Thalassemia": "थैलेसीमिया",
+              "Chronic Neurological Conditions": "दीर्घकालिक तंत्रिका संबंधी रोग",
+              "Deaf": "बधिर",
+              "Multiple Disabilities including deaf-blindness": "बहु-दिव्यांगता (बधिर-दृष्टिहीनता सहित)",
+              "Mental Retardation": "मानसिक मंदता"
+            }
+          }
+        },
+        "services_offered": {
+          "title": "दी जाने वाली सेवाएँ",
+          "description": "आप कौन-सी सेवाएँ या सहायता देते हैं?",
+          "items": {
+            "enum": {
+              "Assistive Devices": "सहायक उपकरण",
+              "Health & Rehabilitation": "स्वास्थ्य और पुनर्वास",
+              "Training & Skill Building": "प्रशिक्षण और कौशल विकास",
+              "Scheme Application Support": "योजना आवेदन में सहायता",
+              "Counselling & Mentorship": "परामर्श और मार्गदर्शन",
+              "Accessibility Support": "सुगम्यता सहायता",
+              "Employment Opportunities": "रोज़गार के अवसर",
+              "Scholarships": "छात्रवृत्ति",
+              "Financial Products (Loans/Insurance)": "वित्तीय उत्पाद (ऋण/बीमा)",
+              "Education": "शिक्षा",
+              "Screening": "जाँच (स्क्रीनिंग)",
+              "Pension": "पेंशन",
+              "Documentation Support": "दस्तावेज़ बनवाने में सहायता",
+              "Community Support": "सामुदायिक सहायता",
+              "Other": "अन्य"
+            }
+          }
+        },
+        "service_cities": {
+          "title": "सेवा वाले शहर",
+          "description": "वे शहर जहाँ सेवा चाहने वाले आपकी सेवाएँ ले सकते हैं"
+        },
+        "official_address": {
+          "title": "संगठन का पता",
+          "description": "आपके संगठन के कार्यालय या मुख्यालय का पता"
+        },
+        "service_details": {
+          "title": "सेवा का विवरण",
+          "description": "दी जाने वाली सेवा, अवसर या सहायता के बारे में और बताएँ"
+        },
+        "catalog_url": {
+          "title": "कैटलॉग URL",
+          "description": "आपके कैटलॉग या सेवा सूची का URL"
+        }
+      }
+    }
+  },
+  "actions": {
+    "connect": {
+      "description": "सेवा चाहने वाले और सेवा प्रदाता को एक-दूसरे से जुड़ने का अनुरोध भेजने देता है। कोई भी पक्ष शुरुआत कर सकता है; पाने वाला स्वीकार या अस्वीकार कर सकता है, या भेजने वाला जवाब मिलने से पहले रद्द कर सकता है।",
+      "interactions": {
+        "seeker->provider": {
+          "event_schema": {
+            "title": "सेवा चाहने वाले से सेवा प्रदाता जुड़ाव इवेंट",
+            "properties": {
+              "status": {
+                "enum": {
+                  "created": "बनाया गया",
+                  "accepted": "स्वीकृत",
+                  "completed": "पूर्ण",
+                  "rejected": "अस्वीकृत",
+                  "cancelled": "रद्द किया गया"
+                }
+              }
+            }
+          }
+        },
+        "provider->seeker": {
+          "event_schema": {
+            "title": "सेवा प्रदाता से सेवा चाहने वाले जुड़ाव इवेंट",
+            "properties": {
+              "status": {
+                "enum": {
+                  "created": "बनाया गया",
+                  "accepted": "स्वीकृत",
+                  "completed": "पूर्ण",
+                  "rejected": "अस्वीकृत",
+                  "cancelled": "रद्द किया गया"
+                }
+              }
+            }
+          }
+        },
+        "provider->provider": {
+          "event_schema": {
+            "title": "सेवा प्रदाता से सेवा प्रदाता जुड़ाव इवेंट",
+            "properties": {
+              "status": {
+                "enum": {
+                  "created": "बनाया गया",
+                  "accepted": "स्वीकृत",
+                  "completed": "पूर्ण",
+                  "rejected": "अस्वीकृत",
+                  "cancelled": "रद्द किया गया"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

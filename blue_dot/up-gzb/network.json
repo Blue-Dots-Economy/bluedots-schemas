@@ -1,6 +1,7 @@
 {
   "display_name": "Blue Dot",
   "description": "Jobs and hiring network.",
+  "languages": { "default": "en", "supported": ["en", "hi", "mr", "kn", "te", "or"] },
   "schema_standard": "https://json-schema.org/draft/2020-12/schema",
   "pause_enabled": true,
   "domains": [
@@ -219,12 +220,15 @@
               ],
               "enumNames": [
                 "School",
+                "PU College",
                 "College",
                 "ITI",
-                "Polytechnic / Diploma",
+                "Other Vocational Training",
+                "Polytechnic",
+                "Diploma",
                 "Certification",
                 "Learned Informally",
-                "Other Vocational Training"
+                "Not Available"
               ]
             },
             "schoolQualification": {
@@ -956,6 +960,7 @@
         }
       },
       "id": "seeker",
+      "label": "Seeker",
       "profile_limits": { "live": 200, "total": 300 },
       "my_items_label": "My Actions",
       "go_live_required": ["schema_required", "consent_required"],
@@ -1745,6 +1750,7 @@
         }
       },
       "id": "provider",
+      "label": "Provider",
       "profile_limits": { "live": 200, "total": 300 },
       "go_live_required": ["schema_required", "consent_required"],
       "my_items_label": "My Jobs",
@@ -2139,6 +2145,7 @@
         }
       },
       "id": "service_provider",
+      "label": "Service Provider",
       "profile_limits": { "live": 200, "total": 300 },
       "go_live_required": ["schema_required", "consent_required"],
       "my_items_label": "My Services",
