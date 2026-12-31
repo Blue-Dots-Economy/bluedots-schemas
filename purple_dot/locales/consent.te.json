@@ -1,4 +1,11 @@
 {
+  "_review": {
+    "pending": [
+      "/documents",
+      "/u18_documents",
+      "/actions"
+    ]
+  },
   "documents": {
     "terms": {
       "1": {
