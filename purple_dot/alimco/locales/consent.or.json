@@ -3,7 +3,8 @@
     "pending": [
       "/documents",
       "/u18_documents",
-      "/actions"
+      "/actions",
+      "/roles"
     ]
   },
   "documents": {
@@ -50,5 +51,9 @@
         }
       }
     }
+  },
+  "roles": {
+    "seeker": "ହିତାଧିକାରୀ",
+    "provider": "ସେବା ପ୍ରଦାନକାରୀ"
   }
 }

@@ -3,7 +3,8 @@
     "pending": [
       "/documents",
       "/u18_documents",
-      "/actions"
+      "/actions",
+      "/roles"
     ]
   },
   "documents": {
@@ -62,5 +63,9 @@
         }
       }
     }
+  },
+  "roles": {
+    "seeker": "లబ్ధిదారు",
+    "provider": "సేవా ప్రదాత"
   }
 }

@@ -3,7 +3,8 @@
     "pending": [
       "/documents",
       "/u18_documents",
-      "/actions"
+      "/actions",
+      "/roles"
     ]
   },
   "documents": {
@@ -62,5 +63,10 @@
         }
       }
     }
+  },
+  "roles": {
+    "seeker": "ಅಭ್ಯರ್ಥಿ",
+    "provider": "ಉದ್ಯೋಗದಾತ",
+    "service_provider": "ಸೇವಾ ಪೂರೈಕೆದಾರ"
   }
 }
