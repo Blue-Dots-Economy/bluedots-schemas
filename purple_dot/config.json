@@ -2,12 +2,31 @@
   "domains": {
     "seeker": {
       "verification": {
-        "enabled": false
+        "enabled": true,
+        "fields": {
+          "required": [
+            "beneficiary_name",
+            "mobile_number",
+            "address",
+            "email"
+          ],
+          "optional": []
+        }
       }
     },
     "provider": {
       "verification": {
-        "enabled": false
+        "enabled": true,
+        "fields": {
+          "required": [
+            "contact_name",
+            "official_address",
+            "contact_phone",
+            "organisation_name",
+            "contact_email"
+          ],
+          "optional": []
+        }
       }
     }
   }
