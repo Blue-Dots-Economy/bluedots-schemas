@@ -35,14 +35,16 @@
           "title": "Aggregator Type",
           "enum": [
             "seeker",
-            "provider"
+            "provider",
+            "service_provider"
           ],
           "x-rjsf": {
             "widget": "select",
             "placeholder": "Select aggregator type",
             "enumNames": [
               "Seeker",
-              "Provider"
+              "Provider",
+              "Service Provider"
             ]
           }
         },
